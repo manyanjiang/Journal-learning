@@ -252,11 +252,11 @@ def build_cards_page(cfg: dict, log, *, translate_missing: bool = False) -> int:
         project=cfg.get("project", {}).get("name", "文献日报"),
         topic_labels=topic_labels,
         journal_order=journal_order,
+        observations=observations,
+        observation_topics=observe.TOPICS,
         translations=translations,
         log=log,
     )
-    observe.render(cards_output_path(cfg).with_name("ai.html"), observations, translations,
-                   datetime.now().strftime("%Y-%m-%d %H:%M"))
     if written is None:
         log.warning("cards page not written: no reports found in %s", cfg["reports_dir"])
         return 1

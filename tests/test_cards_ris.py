@@ -90,7 +90,7 @@ class CardRisExportTests(unittest.TestCase):
 
     def test_modal_places_ris_download_with_read_and_favorite_actions(self):
         page = build_html([], [], [], project="Test", generated_at="2026-11-05 10:00")
-        actions = re.search(r'<div class="personal-actions">(.*?)</div>', page, re.DOTALL)
+        actions = re.search(r'<div class="actions">(<button id="mread".*?)</div>', page, re.DOTALL)
         self.assertIsNotNone(actions)
         self.assertIn('id="mread"', actions.group(1))
         self.assertIn('id="msave"', actions.group(1))
@@ -158,15 +158,16 @@ class ReadingNotesExportTests(unittest.TestCase):
         self.assertNotIn("No note", markdown)
 
     def test_places_notes_export_button_next_to_sort_controls(self):
-        controls = re.search(r'<div class="seg" id="sortseg">(.*?)</div>(.*?)<div class="count"', self.page, re.DOTALL)
-        self.assertIsNotNone(controls)
-        self.assertIn('id="export-notes"', controls.group(2))
-        self.assertIn("导出笔记", controls.group(2))
+        controls = self.page[self.page.index('filters.innerHTML='):self.page.index('filtered=list;')]
+        self.assertIn('排序方式', controls)
+        self.assertIn('id="exportBtn"', controls)
+        self.assertIn('toolsPanel()', controls)
+        self.assertIn('id="exportNotes"', self.page)
 
-    def test_updates_export_button_count_when_a_note_is_saved(self):
-        self.assertIn("id=\"note-count\"", self.page)
-        self.assertIn("updateNotesExportButton()", self.page)
-        self.assertIn("articleSnapshot(a)", self.page)
+    def test_counts_notes_on_open_and_saves_article_snapshot(self):
+        self.assertIn("Object.values(records).filter(r=>r.note?.trim()).length", self.page)
+        self.assertIn("阅读笔记 · ${count} 篇", self.page)
+        self.assertIn("article:articleSnapshot(x)", self.page)
 
     def test_exports_notes_for_articles_that_have_left_the_current_page(self):
         markdown = self.export_markdown([], {

@@ -44,17 +44,17 @@ class LocalArticleHidingTests(unittest.TestCase):
         self.assertEqual(restored, {"read": True, "saved": True, "note": "keep this", "hidden": False})
 
     def test_page_exposes_hidden_filter_and_recoverable_modal_action(self):
-        self.assertIn('data-state="hidden"', self.page)
+        self.assertIn("已隐藏", self.page)
         self.assertIn('id="mhide"', self.page)
         self.assertIn("从我的阅读中心移除", self.page)
         self.assertIn("恢复显示", self.page)
 
-    def test_page_exposes_topic_jump_select_and_keeps_topic_tabs(self):
-        self.assertIn('id="topic-jump"', self.page)
-        self.assertIn('aria-label="跳转到主题"', self.page)
-        self.assertIn('id="tabs"', self.page)
-        self.assertIn("topicJump.onchange", self.page)
-        self.assertIn("state.topic = d.k", self.page)
+    def test_page_exposes_sidebar_topics_with_custom_order_and_mobile_filter(self):
+        self.assertIn('id="side"', self.page)
+        self.assertIn('id="menu"', self.page)
+        self.assertIn('调整顺序', self.page)
+        self.assertIn('s.topics=order', self.page)
+        self.assertIn('s.topics[', self.page)
 
 
 if __name__ == "__main__":

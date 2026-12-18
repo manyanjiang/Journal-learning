@@ -1,0 +1,446 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>__PROJECT__</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f4;color:#233832;font:14px/1.6 "Microsoft YaHei",sans-serif;--ink:#35655a;--soft:#e0ebe5}body.ai{--ink:#526b87;--soft:#e4ebf2;background:#f5f7f9}button,input,select{font:inherit;color:inherit;cursor:pointer;border:none;background:none}button{padding:0}header{background:#fff;border-bottom:1px solid #dfe5e0;position:sticky;top:0;z-index:3}.bar,main{max-width:1440px;margin:auto;display:flex;padding:0 4vw;gap:3vw}.bar{height:76px;align-items:center}.brand{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:700;letter-spacing:1px}.brand svg{width:38px}nav{height:100%;display:flex;gap:32px}nav button{padding:4px 6px 0;border-bottom:3px solid transparent;font-size:16px;color:#63716d}nav .on{border-color:var(--ink);color:var(--ink);font-weight:bold}.search{margin-left:auto;display:flex;align-items:center;gap:9px;padding:9px 14px;background:#f3f5f3;border-radius:10px;width:29%;color:#71837c}.search input{width:100%;outline:none;cursor:text}.search:focus-within{outline:2px solid var(--ink)}aside{width:230px;flex:none;padding:30px 0}aside button{width:100%;display:flex;justify-content:space-between;padding:8px 12px;text-align:left;align-items:center;border-radius:8px;font-size:14px;color:#50615b}aside small{font:12px Arial;color:#71827a}aside button:hover,aside .on,.filters .on{background:var(--soft);color:var(--ink);font-weight:600}.label{font-size:12px;color:#6d8079;letter-spacing:2px;margin:18px 12px 10px;padding-top:18px;border-top:1px solid #dce3df}section{flex:1;min-width:0;padding:32px 0}h1{font-size:27px;letter-spacing:1px;margin:0}h1 span{color:#788782;font:15px Arial;padding-left:12px}.heading,.meta,.foot,.filters{display:flex;align-items:center;gap:10px}.heading,.foot,.meta{justify-content:space-between}.heading small,.foot,.meta{font-size:13px;color:#667974}.filters{margin:18px 0 22px;flex-wrap:wrap}.filters button,select{font-size:13px;padding:6px 13px;border-radius:7px;color:#576963}.filters button:hover{background:#e5ece8}select{margin-left:auto;background:white;border:1px solid #dce4df}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.ai .grid{grid-template-columns:1fr}article{display:flex;flex-direction:column;gap:12px;padding:22px 24px;background:white;border-radius:15px;border:1px solid #e0e6e1;cursor:pointer;transition:.16s}article:hover{border-color:#9cb4ac;box-shadow:0 6px 20px #314e4210;transform:translateY(-2px)}.meta b{background:#f4e9d9;color:#875c30;padding:3px 9px;border-radius:6px;font-weight:500}.meta b.low{background:var(--soft);color:var(--ink)}.meta span{flex:1}.star{font-size:22px;line-height:1;color:var(--ink)}h2{margin:0;font:600 20px/1.48 Georgia,"Microsoft YaHei",serif;color:#203631}p{margin:0;color:#61716e;font-size:14px;line-height:1.7}article p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.foot{margin-top:auto;border-top:1px solid #eef1ef;padding-top:14px}.foot strong{color:var(--ink);font:600 14px Georgia,sans-serif}.foot span{max-width:52%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.foot strong{max-width:52%}dialog{width:min(650px,94vw);border:none;border-radius:16px;padding:32px;color:inherit}dialog::backdrop{background:#132c2860}dialog p,dialog h2{margin:16px 0}dialog a,#more{color:var(--ink);font-weight:600}#more{margin:22px auto;display:block}#menu,#close{display:none}
+@media(max-width:1080px){.grid{grid-template-columns:1fr}aside{width:210px}.brand{font-size:16px}nav{gap:12px}}
+@media(max-width:780px){.bar{height:auto;flex-wrap:wrap;gap:8px;padding-top:12px}.brand{font-size:16px;gap:6px}.brand svg{width:29px}.search{width:42%;padding:6px 8px}.search input{font-size:12px}nav{order:3;width:100%;height:44px;gap:22px}nav button{font-size:15px}aside{display:none}aside.open{display:block;position:fixed;inset:0 auto 0 0;z-index:5;background:white;padding:18px;width:280px;overflow:auto;box-shadow:0 0 0 100vw #142d2855}#menu,#close{display:block;margin-left:auto}#menu{font-size:13px}section{padding:20px 0}h1{font-size:21px}.heading small{font-size:11px}.filters{gap:2px;margin:12px 0}.filters button,select{padding:6px;font-size:12px}article{padding:17px;gap:10px}h2{font-size:18px}.grid{gap:12px}.foot,.meta{font-size:12px}}
+.filters #exportBtn,.primary,.actions a.primary,.actions button.primary{background:var(--ink);color:white;border:1px solid var(--ink);padding:7px 14px;font-weight:500;border-radius:8px}
+.filters #exportBtn{margin-left:0;white-space:nowrap}
+.filters select{margin-left:auto;order:0}
+.filters #selectAll{border:1px solid #d5dfdb;background:white}
+button:disabled{opacity:.48;cursor:default}
+aside button.topic:before,.tags span:before{content:"";display:inline-block;background:hsl(var(--h) 33% 54%);width:7px;height:7px;border-radius:50%;margin-right:7px;flex:none}
+aside button.topic{justify-content:flex-start;padding-inline:8px}
+aside button.topic small{margin-left:auto}
+article{border:1px solid #24382314;position:relative;padding:19px 21px 18px 24px;gap:10px;overflow:hidden;--stripe:#93a0aa;--tone:#52616b}
+article.must_read{--stripe:#c48952;--tone:#834a20}
+article.worth_reading{--stripe:#60948a;--tone:#315f58}
+article:before{position:absolute;content:"";inset:0 auto 0 0;width:5px;background:var(--stripe)}
+.meta b{color:var(--tone);background:color-mix(in srgb,var(--stripe) 18%,white);font-weight:600}
+.meta{gap:6px}.meta span{margin-left:4px;font-size:12px;color:#536863}
+.check,.star{width:30px;height:30px;display:grid;place-items:center;cursor:pointer}
+.check input{width:16px;height:16px;accent-color:var(--ink);margin:0}
+article:has(:checked){outline:2px solid var(--ink);outline-offset:-2px}
+article h2 button{text-align:left}
+article p{color:#4d615e}
+article .foot{border-top:1px solid #2343381a;gap:10px;align-items:flex-start;flex-wrap:wrap;padding-top:12px}
+article .foot strong{max-width:none;line-height:24px}
+.tags{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.tags span{display:flex;align-items:center;max-width:none;white-space:normal;color:hsl(var(--h) 32% 28%);background:hsla(var(--h),40%,86%,.65);padding:3px 8px;border-radius:6px;font-size:12px}
+.tags span:before{width:6px;height:6px;margin-right:5px}
+body:has(dialog[open]){overflow:hidden}
+dialog{padding:0;width:min(780px,94vw);max-height:90dvh;overscroll-behavior:contain;overflow-wrap:anywhere}
+.dialogbar{position:sticky;top:0;background:white;display:flex;justify-content:space-between;align-items:center;padding:10px 26px;box-shadow:0 1px 0 #203d3214;z-index:1}
+.dialogbar button{font:25px Arial;width:32px;height:32px;border-radius:50%;background:#f1f5f2}
+.intro,.pad{padding:22px 28px}
+.intro h2{font-size:22px;margin:14px 0 8px}
+dialog p{font-size:15px;color:#445654;margin:6px 0;white-space:pre-line}
+dialog h3{font-size:16px;margin:20px 0 6px}
+.pad h3:first-child{margin-top:0}
+.facts,dialog small{font-size:13px;color:#556b64}.facts{margin-top:14px}
+.actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:17px 0}
+.actions button,.actions a{padding:7px 12px;background:white;border:1px solid #ccd9d3;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:500}
+.actions button:hover,.actions a:hover,#exportBtn:hover{box-shadow:0 0 0 1px var(--ink)}
+hr{border:0;border-top:1px solid #dfe6e2;margin:20px 0}
+textarea{width:100%;resize:vertical;min-height:115px;padding:13px;font:inherit;border:1px solid #ccd9d3;border-radius:10px;background:#f8faf8;margin-top:8px}
+#feedback{color:var(--ink);font-weight:bold}#feedback button{display:block;margin-top:10px}
+@media(max-width:1200px){.filters{gap:6px}.filters button,.filters select{padding:6px 9px}}
+@media(max-width:780px){.filters{gap:4px}.filters button, .filters select,.filters #exportBtn{font-size:12px;padding:6px 8px}.filters select{margin:0}.filters #exportBtn{margin-left:auto}.filters:before{content:'';order:1;flex-basis:100%;height:0}.filters #selectAll,.filters #exportBtn{order:2}article{padding:15px 14px 15px 18px}.pad,.intro{padding:18px}.dialogbar{padding:9px 17px}.intro h2{font-size:19px}dialog p{font-size:14px}.meta{gap:3px}article .foot{gap:6px}.tags span{font-size:11.5px}.heading small{flex:none}}
+body,body.ai{background:#fff}
+section>.heading{flex-wrap:wrap}
+section>.heading small{margin-left:auto}
+#views{display:flex;align-items:center;gap:2px;padding:3px;border:1px solid #dce4df;border-radius:10px}
+#views button{display:flex;align-items:center;gap:6px;line-height:1.5;font-size:13px;padding:5px 11px;border-radius:7px;color:#60726d}
+#views button[aria-pressed=true]{color:var(--ink);background:var(--soft);font-weight:bold}
+#views svg{width:15px;height:15px;fill:currentColor}
+aside .label{font-weight:700;font-size:16px;color:#243c35;letter-spacing:0;display:flex;align-items:center;justify-content:space-between;margin-inline:8px}
+aside .label button{padding:4px 6px;width:auto;font-size:13px;color:var(--ink);font-weight:500}
+.sorthelp{padding:13px 24px;color:#60706c}
+#rows{padding:0 20px}
+.reorder{display:flex;align-items:center;gap:9px;cursor:grab;padding:3px 6px;border-top:1px solid #edf1ee}
+.reorder:hover,.reorder.over,.reorder button:hover{background:var(--soft)}
+.reorder.over{box-shadow:inset 0 2px var(--ink)}
+.reorder span{font-size:20px;color:#7b938a}
+.reorder b{margin-right:auto;font-weight:500}
+.reorder b:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:hsl(var(--h) 33% 54%);margin-right:8px}
+.reorder button{font-size:19px;width:34px;flex:none;border:1px solid #dce5df;border-radius:6px}
+.orderbar{position:sticky;bottom:0;background:#fff;border-top:1px solid #dce3df;display:flex;align-items:center;gap:18px;padding:12px 24px}
+#resetTopics{margin-right:auto;color:var(--ink)}
+dialog:has(#rows){width:min(510px,94vw)}
+.byline{font-size:13px;line-height:1.55;color:#536660;overflow-wrap:anywhere;min-width:0}
+article{min-width:0;overflow-wrap:anywhere}
+article h2{line-height:1.4}
+.grid.compact{grid-template-columns:minmax(0,1fr);gap:9px}
+.compact article{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"title info" "authors info" "foot foot";padding:12px 18px 12px 20px;gap:4px 18px;border-radius:10px}
+.compact .meta{grid-area:info;align-self:start}
+.compact h2{grid-area:title;font:600 16px/1.45 "Microsoft YaHei",sans-serif}
+.compact article p{display:none}
+.compact .byline{grid-area:authors}
+.compact article .foot{grid-area:foot;margin:0;padding:0;border:0;justify-content:flex-start;gap:6px 12px}
+.compact article .foot strong{font-size:13px}
+.compact .tags span{font-size:11px;padding:1px 7px}
+@media(max-width:950px){
+.compact article{display:flex;padding:10px 14px 10px 17px;gap:4px}
+.compact .meta{width:100%}
+.compact .meta span{font-size:11px}
+}
+@media(max-width:780px){
+section>.heading{gap:6px}
+section>.heading small{display:none}
+#views{margin-left:auto;flex:none}
+#views button{padding:4px 7px;gap:4px;font-size:12px}
+#views svg{width:12px}
+.filters select{max-width:130px}
+.reorder{gap:4px;font-size:13px}
+#rows{padding:0 10px}
+}
+
+</style>
+<header><div class="bar"><div class="brand"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#386456"/><path d="M8 11q7 0 12 4 5-4 12-4v17q-7 0-12 3-5-3-12-3zM20 15v16" stroke="#fff" stroke-width="2" fill="none"/></svg>__PROJECT__</div><nav><button onclick="switchTo(0)">文献阅读</button><button onclick="switchTo(1)">AI 观察</button><button id="menu" onclick="side.classList.add('open')">☷ 筛选</button></nav><label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" placeholder="搜索文献或动态"></label></div></header>
+<main><aside id="side"></aside><section><div class="heading"><h1 id="heading"></h1><small>__DATE__ 更新</small><div id="views" role="group" aria-label="布局模式">
+<button onclick="layout(false)"><svg viewBox="0 0 16 16"><path d="M1 1h6v6H1zm8 0h6v6H9zM1 9h6v6H1zm8 0h6v6H9z"/></svg>卡片</button>
+<button onclick="layout(true)"><svg viewBox="0 0 16 16"><path d="M1 2h14v2H1zm0 5h14v2H1zm0 5h14v2H1z"/></svg>列表</button></div></div><div class="filters" id="filters"></div><div class="grid" id="grid"></div><button id="more">查看更多 ↓</button></section></main><dialog id="detail"></dialog>
+<script>
+const data=/*__DATA__*/
+  // LOCAL_HIDDEN_HELPERS_START
+  function recordMatchesReadingState(record, reading){
+    record = record || {};
+    if(reading==='hidden') return !!record.hidden;
+    if(record.hidden) return false;
+    if(reading==='unread') return !record.read;
+    if(reading==='read') return !!record.read;
+    if(reading==='saved') return !!record.saved;
+    return true;
+  }
+  function mergeArticleRecord(record, patch){
+    return Object.assign({}, record || {}, patch || {});
+  }
+  // LOCAL_HIDDEN_HELPERS_END
+  function articleSnapshot(a){
+    return {
+      title:a.title || '', authors:a.authors || [], journal:a.journal || '',
+      pubdate:a.pubdate || '', doi:a.doi || '', url:a.url || '', topics:a.topics || []
+    };
+  }
+  // NOTES_EXPORT_HELPERS_START
+  function notesText(value){
+    return String(value==null?'':value).replace(/\r\n?/g,'\n').trim();
+  }
+  function notesLine(label, value){
+    var text = notesText(value).replace(/\n/g,' ');
+    return text ? '- '+label+'：'+text+'\n' : '';
+  }
+  function buildNotesMarkdown(articles, records){
+    var current = {};
+    (articles||[]).forEach(function(article){ current[article.doi || article.url || article.title] = article; });
+    var entries = Object.keys(records||{}).map(function(key){
+      var record = records[key] || {};
+      var note = notesText(record.note);
+      if(!note) return null;
+      var article = current[key] || record.article || {title:'文献信息未收录'};
+      if(!article.doi && /^10\.\d{4,9}\//.test(key)) article.doi = key;
+      if(!article.url && /^https?:\/\//.test(key)) article.url = key;
+      return {article:article, note:note};
+    }).filter(Boolean);
+    entries.sort(function(x,y){
+      return notesText(y.article.pubdate).localeCompare(notesText(x.article.pubdate))
+        || notesText(x.article.journal).localeCompare(notesText(y.article.journal));
+    });
+    var lines = ['# 文献阅读笔记\n', '导出时间：'+new Date().toISOString()+'\n', '共 '+entries.length+' 篇\n'];
+    entries.forEach(function(entry, index){
+      var article = entry.article;
+      lines.push('\n## '+(index+1)+'. '+notesText(article.title)+'\n');
+      lines.push(notesLine('作者',(article.authors||[]).join('; ')));
+      lines.push(notesLine('期刊',article.journal));
+      lines.push(notesLine('发表日期',article.pubdate));
+      lines.push(notesLine('DOI',article.doi));
+      lines.push(notesLine('原文链接',article.url));
+      lines.push(notesLine('关注方向',(article.topics||[]).join(' / ')));
+      lines.push('\n### 我的笔记\n');
+      entry.note.split('\n').forEach(function(line){ lines.push('> '+line+'\n'); });
+    });
+    return lines.join('');
+  }
+  // NOTES_EXPORT_HELPERS_END
+  function localDateStamp(){
+    var date = new Date();
+    return [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+  }
+  // RIS_EXPORT_HELPERS_START
+  function risValue(value){
+    if(value==null) return '';
+    return String(value).replace(/\r\n?|\n/g,' ').trim();
+  }
+  function risField(tag, value){
+    var text = risValue(value);
+    return text ? tag+'  - '+text+'\r\n' : '';
+  }
+  function buildRis(article){
+    var lines = ['TY  - JOUR\r\n', risField('TI',article.title)];
+    (article.authors||[]).forEach(function(author){ lines.push(risField('AU',author)); });
+    lines.push(risField('JF',article.journal));
+    var date = risValue(article.pubdate);
+    var year = date.match(/^(\d{4})(?:-|$)/);
+    lines.push(risField('PY',year ? year[1] : ''));
+    lines.push(risField('DO',article.doi));
+    var abstract = risValue(article.abstract);
+    if(!article.abstractTruncated && !abstract.endsWith(' …')){
+      lines.push(risField('AB',abstract));
+    }
+    lines.push(risField('UR',article.url));
+    lines.push('ER  - \r\n');
+    return lines.join('');
+  }
+  function risFilename(article){
+    var base = risValue(article.doi || article.title || 'citation')
+      .replace(/[\\/:*?"<>|]+/g,'_')
+      .replace(/\s+/g,'_')
+      .replace(/[^A-Za-z0-9._-]/g,'_')
+      .replace(/_+/g,'_')
+      .replace(/^[_\.]+|[_\.]+$/g,'')
+      .slice(0,100);
+    return (base || 'citation')+'.ris';
+  }
+  // RIS_EXPORT_HELPERS_END
+const allItems=data.flatMap(d=>d.articles), selected=new Set()
+const storage='journal-alert-library-v1',key=x=>x.doi||x.url||x.title
+let records=Object.create(null), mode=0, states=[0,1].map(()=>({topic:'',tier:0,scope:0,q:'',sort:0,n:12})),s,a,labels,filtered
+try{Object.assign(records,JSON.parse(localStorage.getItem(storage)||'{}'))}catch{}
+function save(){
+ try{localStorage.setItem(storage,JSON.stringify(records));return true}catch{return false}
+}
+const rec=x=>records[key(x)]||{}
+function patch(x,changes){
+ records[key(x)]=mergeArticleRecord(rec(x),{...changes,article:articleSnapshot(x)})
+ return save()
+}
+const esc=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+function download(file,text){
+ const url=URL.createObjectURL(new Blob([text],{type:file.endsWith('.ris')?'application/x-research-info-systems;charset=utf-8':'text/markdown;charset=utf-8'}))
+ const link=document.createElement('a');link.href=url;link.download=file;link.click()
+ setTimeout(()=>URL.revokeObjectURL(url),1500)
+}
+function toolsPanel(){
+ const count=Object.values(records).filter(r=>r.note?.trim()).length
+ detail.innerHTML=topbar('导出与备份')+`<div class="pad">
+ <h3>阅读笔记 · ${count} 篇</h3><p>包含文献阅读和 AI 观察中的全部笔记，也包括已隐藏的条目。阅读记录仅保存在当前浏览器。</p>
+ <div class="actions"><button class="primary" id="exportNotes" ${count?'':'disabled'}>下载全部笔记 (.md)</button>
+ <button onclick="document.getElementById('importFile').click()">导入阅读笔记</button><input type="file" id="importFile" accept=".md,.markdown" hidden></div>
+ <p>可导入阅读中心导出的 Markdown 文件。优先按 DOI、原文链接匹配，已有笔记不会被覆盖。</p>
+ <div id="feedback" role="status"></div>
+ <hr><h3>文献引用 · 已选 ${selected.size} 篇</h3>
+ <p>勾选文献卡片后，将选中的论文合并为一个 RIS 文件，供 EndNote 等软件导入。</p>
+ <div class="actions"><button class="primary" id="batch" ${selected.size?'':'disabled'}>下载选中文献 RIS（${selected.size}）</button><button id="clearSel" ${selected.size?'':'disabled'}>清空选择</button></div></div>`
+ document.getElementById('exportNotes').onclick=()=>download('journal-reading-notes-'+localDateStamp()+'.md',buildNotesMarkdown(allItems,records))
+ document.getElementById('batch').onclick=()=>download('selected-'+selected.size+'.ris',data[0].articles.filter(x=>selected.has(key(x))).map(buildRis).join(''))
+ document.getElementById('clearSel').onclick=()=>{selected.clear();render();toolsPanel()}
+ document.getElementById('importFile').onchange=loadNotes
+ showDialog()
+}
+async function loadNotes(e){
+ const input=e.target, box=document.getElementById('feedback')
+ let raw
+ try{raw=(await input.files[0].text()).replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n')}catch{box.textContent='无法读取文件，请重试。';return}
+ input.value=''
+ if(!raw.startsWith('# 文献阅读笔记\n')){box.textContent='格式不匹配，请选择阅读中心导出的 .md 文件。';return}
+ const pending=new Map()
+ let skipped=0,missing=0
+ for(const part of raw.split(/^## \d+\. /m).slice(1)){
+  const [head,body]=part.split(/^### 我的笔记\n/m)
+  if(!body||!/^> /m.test(body)){missing++;continue}
+  const note=body.trimEnd().split('\n').filter(l=>l.startsWith('> ')).map(l=>l.slice(2)).join('\n')
+  const doi=head.match(/^- DOI：(.+)$/m)?.[1].trim().toLowerCase(),url=head.match(/^- 原文链接：(.+)$/m)?.[1].trim()
+  const title=head.split('\n')[0].trim()
+  const matches=allItems.filter(x=>doi?x.doi?.toLowerCase()===doi:url?x.url===url:x.title===title)
+  if(matches.length!==1||!note.trim()){missing++;continue}
+  const x=matches[0]
+  if(rec(x).note?.trim()||pending.has(key(x))){skipped++;continue}
+  pending.set(key(x),{note,article:articleSnapshot(x)})
+ }
+ box.textContent='可导入 '+pending.size+' 篇，跳过已有或重复 '+skipped+' 篇，未匹配或格式异常 '+missing+' 篇。'
+ if(!pending.size)return
+ const apply=document.createElement('button');apply.textContent='确认导入 '+pending.size+' 篇';apply.className='primary';box.append(apply)
+ apply.onclick=()=>{
+  for(const [id,entry] of pending)records[id]=mergeArticleRecord(records[id],entry)
+  const ok=save();render();toolsPanel()
+  document.getElementById('feedback').textContent='已导入 '+pending.size+' 篇。'+(ok?'':'当前浏览器无法保存，请立即下载备份。')
+ }
+}
+function topbar(title){return '<div class="dialogbar"><strong>'+esc(title)+'</strong><button aria-label="关闭" onclick="detail.close()">×</button></div>'}
+function showDialog(){if(!detail.open)detail.showModal();detail.scrollTop=0}
+function openItem(id){
+ const x=a[id],r=rec(x),doi=esc(x.doi),url=/^https?:\/\//i.test(x.url)?esc(x.url):'',title=x.titleZh
+ const authors=x.authors.join(' · ')+(x.authorMore?' 等':'')
+ detail.innerHTML=topbar(mode?'观察详情':'文献详情')+`
+ <div class="intro" style="background:${tint(x)}">
+ <div class="tags">${topicTags(x)}</div>
+ <h2>${esc(title||x.title)}</h2>${title?'<p>'+esc(x.title)+'</p>':''}
+ <div class="facts"><b>${esc(x.tierLabel)}</b> · 得分 ${esc(x.score)} · ${esc(x.journal)}<br>发表 ${esc(x.pubdate||'未收录')}　日报 ${esc(x.reportDate)}</div></div>
+ <div class="pad">${authors?'<h3>作者</h3><p>'+esc(authors)+'</p>':''}
+ <div class="actions">${url?'<a class="primary" target="_blank" rel="noopener" href="'+url+'">打开原文 ↗</a>':''}
+ ${doi?'<a href="https://doi.org/'+doi+'" target="_blank" rel="noopener" title="DOI 链接">DOI '+doi+'</a><button id="copyDoi">复制 DOI</button>':''}</div>
+ <hr><h3>摘要</h3>${x.abstractZh?'<p>'+esc(x.abstractZh)+'</p>':''}
+ <p>${esc(x.abstract||'数据源未提供摘要，请点击上方链接查看原文。')}</p>
+ ${x.matchWhere?'<h3>关键词命中</h3><p>'+esc(x.matchWhere)+'</p>':''}
+ <div class="actions"><button id="mread">${r.read?'标为待读':'标记已读'}</button>
+ <button id="msave">${r.saved?'取消收藏':'加入收藏'}</button>
+ ${mode?'':'<button id="mris">下载 RIS</button>'}
+ <button id="mhide">${r.hidden?'恢复显示':'从我的阅读中心移除'}</button></div>
+ <div class="heading"><label for="mnote"><b>阅读笔记</b></label><small id="savedHint">仅保存在此浏览器</small></div>
+ <textarea id="mnote" placeholder="记录关键方法、数据来源和待验证的问题…"></textarea></div>`
+ const find=id=>detail.querySelector('#'+id)
+ if(doi)find('copyDoi').onclick=async function(){
+  try{await navigator.clipboard.writeText(x.doi);this.textContent='已复制 ✓'}catch{this.textContent='请手动复制上方 DOI'}
+ }
+ if(!mode)find('mris').onclick=()=>download(risFilename(x),buildRis(x))
+ for(const [name,prop,yes,no] of [['mread','read','标为待读','标记已读'],['msave','saved','取消收藏','加入收藏']]){
+  find(name).onclick=function(){patch(x,{[prop]:!rec(x)[prop]});this.textContent=rec(x)[prop]?yes:no;render()}
+ }
+ find('mhide').onclick=()=>{patch(x,{hidden:!rec(x).hidden});selected.delete(key(x));detail.close();render()}
+ find('mnote').value=r.note||''
+ find('mnote').oninput=function(){find('savedHint').textContent=patch(x,{note:this.value})?'已保存到本浏览器':'暂存于本页，请下载备份'}
+ showDialog()
+}
+
+const prefsKey='journal-alert-views-v3'
+let prefs=[]
+try{prefs=JSON.parse(localStorage.getItem(prefsKey))||[]}catch{}
+states.forEach((v,i)=>{
+ const topics=data[i].topics.slice()
+ const saved=prefs[i]?.topics
+ v.topics=Array.isArray(saved)?[...new Set([...saved.filter(t=>topics.includes(t)),...topics])]:topics
+ v.compact=!!prefs[i]?.compact
+ v.sort=Number.isInteger(prefs[i]?.sort)&&prefs[i].sort>=0&&prefs[i].sort<5?prefs[i].sort:0
+})
+function savePrefs(){
+ try{localStorage.setItem(prefsKey,JSON.stringify(states.map(({topics,compact,sort})=>({topics,compact,sort}))))}catch{}
+}
+function layout(compact){s.compact=compact;savePrefs();render()}
+function applyLayout(){
+ grid.classList.toggle('compact',s.compact)
+ document.querySelectorAll('#views button').forEach((el,i)=>el.setAttribute('aria-pressed',i===Number(s.compact)))
+}
+const collator=new Intl.Collator('zh-Hans',{sensitivity:'base',numeric:true})
+function sortResults(list){
+ const byDate=(x,y)=>y.pubdate.localeCompare(x.pubdate)
+ const byReport=(x,y)=>y.reportDate.localeCompare(x.reportDate)
+ const byScore=(x,y)=>y.score-x.score
+ const byTitle=(x,y)=>collator.compare(x.title,y.title)
+ const byJournal=(x,y)=>collator.compare(x.journal,y.journal)
+ const primary=[byScore,byDate,byReport,byJournal,byTitle][s.sort]
+ list.sort((x,y)=>primary(x,y)||byScore(x,y)||byDate(x,y)||byTitle(x,y))
+}
+function topicPanel(){
+ const defaults=data[mode].topics.slice()
+ let order=s.topics.slice(),dragged=-1
+ detail.innerHTML=topbar('调整'+(mode?'观察栏目':'研究主题')+'顺序')+
+ '<div class="sorthelp">拖动名称或点击上下箭头，常看的内容可以移到前面。</div><div id="rows"></div><div class="orderbar"><button id="resetTopics">恢复默认</button><button onclick="detail.close()">取消</button><button id="saveTopics" class="primary">保存顺序</button></div>'
+ const rows=detail.querySelector('#rows')
+ function move(i,j){
+  if(j<0||j>=order.length||i===j||i<0)return
+  order.splice(j,0,order.splice(i,1)[0]);draw()
+  rows.children[j].scrollIntoView({block:'nearest'})
+ }
+ function draw(){
+  rows.innerHTML=order.map((t,i)=>`<div class="reorder" draggable="true"><span aria-hidden="true">⠿</span><b style="--h:${hue(t)}">${esc(t)}</b>
+   <button aria-label="上移${esc(t)}" ${i===0?'disabled':''}>↑</button><button aria-label="下移${esc(t)}" ${i===order.length-1?'disabled':''}>↓</button></div>`).join('')
+  Array.from(rows.children).forEach((row,i)=>{
+   const [up,down]=row.querySelectorAll('button')
+   up.onclick=()=>move(i,i-1);down.onclick=()=>move(i,i+1)
+   row.ondragstart=e=>{dragged=i;e.dataTransfer.setData('text/plain',order[i]);e.dataTransfer.effectAllowed='move'}
+   row.ondragover=e=>{if(dragged<0)return;e.preventDefault();row.classList.add('over')}
+   row.ondragleave=()=>row.classList.remove('over')
+   row.ondrop=e=>{e.preventDefault();row.classList.remove('over');move(dragged,i);dragged=-1}
+   row.ondragend=()=>{dragged=-1;rows.querySelectorAll('.over').forEach(r=>r.classList.remove('over'))}
+  })
+ }
+ detail.querySelector('#resetTopics').onclick=()=>{order=defaults.slice();draw()}
+ detail.querySelector('#saveTopics').onclick=()=>{s.topics=order;savePrefs();detail.close();render()}
+ draw();showDialog()
+}
+function authorLine(x){
+ if(!x.authors?.length)return mode?'':'<div class="byline">作者未收录</div>'
+ return `<div class="byline" data-id="${x.id}" title="${esc(x.authors.join(' · '))}${x.authorMore?' 等':''}"></div>`
+}
+const fitAuthors=new ResizeObserver(entries=>{
+ for(const {target,contentRect} of entries){
+  if(!target.isConnected||!contentRect.width)continue
+  const x=a[target.dataset.id],names=x.authors
+  target.style.whiteSpace='nowrap'
+  for(let n=Math.min(3,names.length);n>0;n--){
+   const suffix=x.authorMore?' 等':n<names.length?' 等 '+names.length+' 位':''
+   target.textContent=names.slice(0,n).join(' · ')+suffix
+   if(target.scrollWidth<=target.clientWidth)break
+  }
+  target.style.whiteSpace='normal'
+ }
+})
+
+const hues=[19,200,153,82,255,47,183,212,165,315,264,32,122,228]
+function hue(topic){let i=data[mode].topics.indexOf(topic);return mode?[167,222,32,258,345][i]??200:hues[i]??180}
+function tint(x){return 'hsl('+hue(x.topic)+' 46% 96%)'}
+function topicTags(x){
+ return x.topics.map(t=>`<span style="--h:${hue(t)}">${esc(t)}</span>`).join('')
+}
+function card(x){
+ const r=rec(x),title=x.titleZh
+ const date=x.pubdate.slice(0,10)>'__DATE__'?'在线预发表':x.pubdate.slice(0,10)
+ return `<article style="background:${tint(x)}" class="${x.tier}" onclick="openItem(${x.id})">
+ <div class="meta"><b>${esc(x.tierLabel)}${s.sort===0?" · "+x.score+" 分":""}</b><span>${esc(date)}${s.sort===2?" · 收录 "+esc(x.reportDate):""}${r.read?' · 已读':''}${r.note?.trim()?' · 有笔记':''}</span>
+ ${mode?'':`<label class="check" title="选择文献以批量下载 RIS" onclick="event.stopPropagation()"><input type="checkbox" aria-label="选择文献" onchange="pick(${x.id},this.checked)" ${selected.has(key(x))?'checked':''}></label>`}
+ <button class="star" aria-label="收藏" onclick="event.stopPropagation();toggle(${x.id})">${r.saved?'★':'☆'}</button></div>
+ <h2><button onclick="event.stopPropagation();openItem(${x.id})">${esc(title||x.title)}</button></h2>
+ ${title?'<p>'+esc(x.title)+'</p>':''}
+ ${authorLine(x)}
+ ${!title&&x.abstract?'<p>'+esc(x.abstract)+'</p>':''}
+ <div class="foot"><strong>${esc(x.jabbr)}</strong><div class="tags">${topicTags(x)}</div></div></article>`
+}
+function pick(id,on){
+ if(on)selected.add(key(a[id]));else selected.delete(key(a[id]))
+ syncCount()
+}
+function syncCount(){
+ const n=selected.size
+ document.getElementById('exportBtn').textContent='导出与备份'+(n?' · '+n:'')
+ if(!mode){
+  const full=filtered.length>0&&filtered.every(x=>selected.has(key(x)))
+  document.getElementById('selectAll').textContent=full?'取消全选':'全选结果'
+  document.getElementById('selectAll').disabled=!filtered.length
+ }
+}
+function selectResults(){
+ const full=filtered.every(x=>selected.has(key(x)))
+ for(const x of filtered)if(full)selected.delete(key(x));else selected.add(key(x))
+ render()
+}
+function toggle(id){const x=a[id];patch(x,{saved:!rec(x).saved});render()}
+detail.addEventListener('click',e=>{
+ if(e.target!==detail)return
+ const r=detail.getBoundingClientRect()
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)detail.close()
+})
+
+function switchTo(i){
+ if(s)s.scroll=scrollY
+ mode=i;s=states[i];a=data[i].articles;labels=i?['全部动态','重点关注','值得了解']:['全部文献','必读','值得一读','其他相关'];document.body.classList.toggle('ai',!!i);document.querySelectorAll('nav button').forEach((b,j)=>b.classList.toggle('on',i===j));query.value=s.q;render();scrollTo(0,s.scroll||0)
+ if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+location.search+(i?'#ai':''))
+}
+function change(k,v){s[k]=v;s.n=12;side.classList.remove('open');render();scrollTo(0,0)}
+function render(){
+let topics=s.topics,scopes=[labels[0],'我的收藏','待读','已读','已隐藏']
+const groups=['all','saved','unread','read','hidden'].map(group=>a.filter(x=>recordMatchesReadingState(rec(x),group)))
+const visible=groups[0]
+side.innerHTML='<button id="close" onclick="side.classList.remove(\'open\')">关闭 ×</button>'+scopes.map((t,i)=>'<button class="'+(!s.topic&&s.scope===i?'on':'')+'" onclick="s.topic=\'\';change(\'scope\','+i+')">'+t+'<small>'+groups[i].length+'</small></button>').join('')+'<div class="label">'+(mode?'观察栏目':'研究主题')+'<button onclick="topicPanel()">调整顺序</button></div>'+topics.map((t,i)=>'<button style="--h:'+hue(t)+'" class="topic '+(s.topic===t?'on':'')+'" onclick="s.scope=0;change(\'topic\',s.topics['+i+'])">'+esc(t)+'<small>'+visible.filter(x=>x.topics.includes(t)).length+'</small></button>').join('')
+let list=groups[s.scope].filter(x=>(!s.topic||x.topics.includes(s.topic))&&(!s.tier||labels[s.tier]===x.tierLabel)&&[x.title,x.titleZh,x.doi,x.journal,x.abstract,...x.authors].join(' ').toLowerCase().includes(s.q.toLowerCase()))
+sortResults(list)
+heading.innerHTML=esc(s.topic||scopes[s.scope])+'<span>'+list.length+'</span>'
+filters.innerHTML=labels.map((t,i)=>'<button onclick="change(\'tier\','+i+')" class="'+(i===s.tier?'on':'')+'">'+(i?t:'全部')+'</button>').join('')+'<select aria-label="排序方式" onchange="change(\'sort\',this.selectedIndex);savePrefs()"><option>得分从高到低</option><option>发表日期最新</option><option>收录日期最新</option><option>'+(mode?'来源':'期刊名')+' A–Z</option><option>原文标题 A–Z</option></select>';filters.lastChild.selectedIndex=s.sort
+filters.insertAdjacentHTML('beforeend',(mode?'':'<button id="selectAll" onclick="selectResults()"></button>')+'<button id="exportBtn" onclick="toolsPanel()">导出与备份</button>')
+filtered=list;syncCount()
+applyLayout()
+fitAuthors.disconnect()
+grid.innerHTML=list.slice(0,s.n).map(card).join('')||'<p>当前筛选下暂无内容</p>'
+grid.querySelectorAll('.byline[data-id]').forEach(el=>fitAuthors.observe(el))
+more.style.display=list.length<=s.n?'none':'block'
+}
+query.oninput=()=>change('q',query.value);more.onclick=()=>{s.n+=12;render()};switchTo(location.hash==="#ai"?1:0)
+</script></html>

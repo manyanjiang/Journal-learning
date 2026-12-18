@@ -6,7 +6,6 @@ from datetime import date, timedelta
 from urllib.parse import quote, urlsplit
 
 from .ai import application
-from .cards import build_html
 from .fetch import http_request, parse_feed
 
 TOPICS = ["能源与气候", "科学发现", "政策与社会", "科研实践", "重要进展"]
@@ -108,16 +107,6 @@ def update(path, day, log):
         path.write_text(json.dumps(new + archive, ensure_ascii=False, indent=2), encoding="utf8")
     log.info("AI观察新增 %d 条", len(new))
     return new
-
-
-def render(path, rows, translations, generated):
-    for i, row in enumerate(rows):
-        row["id"] = i
-        tr = translations.get(row["url"].lower(), {})
-        row.update(titleZh=tr.get("title", ""), abstractZh=tr.get("abstract", ""))
-    page = build_html(rows, sorted({r["reportDate"] for r in rows}), TOPICS,
-                      project="个人文献中心", generated_at=generated, observe=True)
-    path.write_text(page, encoding="utf8", newline="\n")
 
 
 def digest(title, body, rows, limit):
