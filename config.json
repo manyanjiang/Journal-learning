@@ -470,6 +470,11 @@
         "marine energy",
         "hydropower"
       ]
+    },
+    {
+      "label": "人工智能与科学应用",
+      "main": true,
+      "terms": ["AI for science", "AI for climate", "AI for energy", "AI for sustainability", "GeoAI", "AI scientist", "autonomous scientific discovery"]
     }
   ],
   "exclude_terms": [
@@ -677,6 +682,20 @@
       "rss": "https://www.nature.com/npjclimatsci.rss",
       "enabled": true,
       "priority": 26
+    },
+    {
+      "name": "Nature Machine Intelligence",
+      "issn": "2522-5839",
+      "rss": "https://www.nature.com/natmachintell.rss",
+      "enabled": true,
+      "priority": 27
+    },
+    {
+      "name": "Nature Computational Science",
+      "issn": "2662-8457",
+      "rss": "https://www.nature.com/natcomputsci.rss",
+      "enabled": true,
+      "priority": 28
     }
   ],
   "push": {

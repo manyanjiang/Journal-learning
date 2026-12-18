@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from .ai import LABEL, application
 from dataclasses import dataclass, field
 
 TITLE_MULTIPLIER = 3
@@ -75,6 +76,14 @@ class Scorer:
                 return result
 
         for label, weight, terms in self.groups:
+            if label == LABEL:
+                ai_match = application(title, abstract)
+                if ai_match:
+                    term, points = ai_match
+                    where = "title" if term.lower() in title.lower() else "abstract"
+                    result.matches.append(Match(label, term, where, points))
+                    result.score += points
+                    continue
             hit = None
             for term, pattern in terms:
                 if pattern.search(title):

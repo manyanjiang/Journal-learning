@@ -23,6 +23,7 @@ from datetime import datetime
 from pathlib import Path
 
 from .score import TIER_TITLES
+from .ai import LABEL, application
 
 #: Report section headings (``## 必读（16）``) keyed by tier id.
 TIER_SECTIONS = {title: tier for tier, title in TIER_TITLES.items()}
@@ -241,6 +242,8 @@ def collect(reports_dir: Path, topic_labels: list[str] | None = None,
             if key in seen:
                 continue
             seen.add(key)
+            if LABEL in topics and LABEL not in entry["topics"] and application(entry["title"], entry["abstract"]):
+                entry["topics"].append(LABEL)
             for label in entry["topics"]:
                 if label != "其他" and label not in topics:
                     topics.append(label)

@@ -23,6 +23,7 @@ from types import SimpleNamespace
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from jalert import push as push_module  # noqa: E402
+from jalert.ai import LABEL
 from jalert.cards import collect, parse_report, write_cards  # noqa: E402
 from jalert.config import describe_secret_sources, load_config  # noqa: E402
 from jalert.fetch import collect_items, http_request, make_uid  # noqa: E402
@@ -637,6 +638,8 @@ def run(args: argparse.Namespace) -> int:
     matched: list[dict] = []
     for item in items:
         scored = scorer.score(item)
+        if item.journal in {"Nature Machine Intelligence", "Nature Computational Science"} and LABEL not in scored.labels:
+            continue
         if scored.excluded or scored.score < min_score:
             continue
         matched.append({"item": item, "scored": scored})
