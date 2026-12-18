@@ -15,6 +15,7 @@ import argparse
 import json
 import logging
 import os
+import re
 import sys
 from datetime import date, datetime
 from pathlib import Path
@@ -24,6 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from jalert import push as push_module  # noqa: E402
 from jalert.ai import LABEL
+from jalert import observe
 from jalert.cards import collect, parse_report, write_cards  # noqa: E402
 from jalert.config import describe_secret_sources, load_config  # noqa: E402
 from jalert.fetch import collect_items, http_request, make_uid  # noqa: E402
@@ -230,12 +232,13 @@ def build_cards_page(cfg: dict, log, *, translate_missing: bool = False) -> int:
     journal_order = [j.get("name", "") for j in cfg.get("journals", [])
                      if j.get("enabled", True)]
     translation_cfg = cfg.get("translation", {})
+    observations = observe.read(Path(cfg["state_db"]).with_name("ai-observe.json"))
     translations = {}
     if translation_cfg.get("enabled", True):
         articles, _reports, _topics = collect(Path(cfg["reports_dir"]), topic_labels, journal_order)
         cache_path = Path(cfg["state_db"]).with_name("translations.json")
         translations = translate_articles(
-            articles,
+            articles + [row for row in observations if not re.search(r"[一-鿿]", row["title"])],
             cache_path,
             api_key=os.environ.get("DEEPL_AUTH_KEY", "").strip() if translate_missing else "",
             summary_chars=int(translation_cfg.get("summary_chars", 320)),
@@ -252,6 +255,8 @@ def build_cards_page(cfg: dict, log, *, translate_missing: bool = False) -> int:
         translations=translations,
         log=log,
     )
+    observe.render(cards_output_path(cfg).with_name("ai.html"), observations, translations,
+                   datetime.now().strftime("%Y-%m-%d %H:%M"))
     if written is None:
         log.warning("cards page not written: no reports found in %s", cfg["reports_dir"])
         return 1
@@ -728,10 +733,16 @@ def run(args: argparse.Namespace) -> int:
                     newline="\n",
                 )
 
+        observations = []
+        if not args.dry_run:
+            try:
+                observations = observe.update(Path(cfg["state_db"]).with_name("ai-observe.json"), day, log)
+            except Exception as exc:
+                log.warning("AI观察更新失败: %s", exc)
         pushed = 0
         if not args.dry_run and not args.no_push and cfg.get("push", {}).get("enabled", False):
             push_cfg = cfg["push"]
-            if new_entries or not push_cfg.get("skip_when_empty", True):
+            if new_entries or observations or not push_cfg.get("skip_when_empty", True):
                 title, body = build_digest(
                     day=day,
                     cfg=cfg,
@@ -741,6 +752,7 @@ def run(args: argparse.Namespace) -> int:
                     max_items=int(push_cfg.get("max_items", 6)),
                     max_chars=int(push_cfg.get("max_chars", 1800)),
                 )
+                title, body = observe.digest(title, body, observations, int(push_cfg.get("max_chars", 1800)))
                 results = push_module.dispatch(cfg, title, body, log)
                 pushed = sum(1 for r in results if r["ok"])
                 log.info("push results: %s", json.dumps(results, ensure_ascii=False))

@@ -1,0 +1,61 @@
+[
+  {
+    "title": "Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.27511v1 Announce Type: new Abstract: Autoregressive machine learning global climate model emulators can run large ensemble simulations on consumer grade hardware at a small fraction of the time and energy required by traditional models. We present SamudrACE2, a second generation coupled global climate model emulator trained on simulation outputs from NOAA Geophysical Fluid Dynamics Laboratory's CM4.0. SamudrACE2 can produce realistic trajectories under both pre-industrial control and 1%-increasing CO2 forcing scenarios and generalizes to periods of low and high CO2 concentrations that were held-out from its training set. In fully coupled abrupt 4xCO2 simulations we show that SamudrACE2 approximately matches CM4.0's atmosphere and ocean response in 90-day rollouts. This is enabled by three key updates in SamudrACE2: 1) Combined training on pre-industrial control and 1%-increasi",
+    "url": "https://arxiv.org/abs/2612.27511",
+    "pubdate": "2026-12-18",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-18",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "Improving AI forecasts through bias correction: Application to heatwaves",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.27690v1 Announce Type: cross Abstract: Recent years have seen rapid advances in artificial intelligence (AI)-based weather prediction (AIWP). However, these models are trained on geophysical datasets that may contain systematic data biases, potentially limiting their ability to predict high-impact weather events such as heatwaves. This study investigates the impact of bias correction on AI-based forecasts of global heatwaves. Using quality-controlled surface observations as a reference, we identify and mitigate biases in gridded reanalyses of daily minimum and maximum surface temperatures. We then train a deep learning autoregressive model in two otherwise identical experiments with one using original reanalyses and the other using the bias-corrected training data. Results show that bias correction substantially improves the spatial, temporal, and inter-variable dependencies o",
+    "url": "https://arxiv.org/abs/2612.27690",
+    "pubdate": "2026-12-18",
+    "authors": [
+      "Yan Xie, Amy McGovern, Ann Bostrom, Yuhan Rao"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-18",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "【新闻联播】 我国加速推进人工智能赋能科学研究",
+    "journal": "中国科学院",
+    "jabbr": "中国科学院",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fS2J4d3pwR1NHQl9hQW1DVnhtNXh0WDh4VnpOQ1lYWjBpNHNNQVgzUUE4cEpXenQzQ18xeGZySXltb0tkcmlKUHlFRU9ISzZHcnBuci1tbFdHYmlIb19SZXpSaw?oc=5",
+    "pubdate": "2026-12-15",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-18",
+    "topic": "科学发现",
+    "topics": [
+      "科学发现"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 1,
+    "tkey": "other"
+  }
+]

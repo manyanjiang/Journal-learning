@@ -267,7 +267,7 @@ def collect(reports_dir: Path, topic_labels: list[str] | None = None,
 
 def build_html(articles: list[dict], reports: list[dict], topics: list[str],
                *, project: str, generated_at: str,
-               journal_order: list[str] | None = None) -> str:
+               journal_order: list[str] | None = None, observe: bool = False) -> str:
     """Render the self-contained page."""
     payload = json.dumps(
         {
@@ -285,8 +285,17 @@ def build_html(articles: list[dict], reports: list[dict], topics: list[str],
     # Keep the payload safe to sit inside a <script> element.
     payload = payload.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
+    template = _TEMPLATE
+    if observe:
+        template = (template.replace("文献卡片墙", "AI观察")
+                    .replace('href="ai.html">AI观察', 'href="index.html">文献阅读')
+                    .replace("必读", "重点关注").replace("值得一读", "值得了解")
+                    .replace('data-t="other"', 'hidden data-t="other"')
+                    .replace('id="mris"', 'style="display:none" id="mris"')
+                    .replace("总文献", "总条目").replace("期刊", "来源")
+                    .replace("全部学科", "全部栏目"))
     return (
-        _TEMPLATE
+        template
         .replace("/*__DATA__*/", payload)
         .replace("__PROJECT__", html.escape(project))
         .replace("__GEN__", generated_at)
@@ -410,7 +419,9 @@ svg.ic{display:block;flex:none}
   box-shadow:0 3px 10px rgba(255,36,66,.32);
 }
 .brand h1{font-size:17px;margin:0;font-weight:800;letter-spacing:.2px}
-.brand .sub{font-size:12.5px;color:var(--ink3);margin-left:2px}
+.channel{color:white;background:#12675e;border-radius:20px;padding:7px 15px;font-size:14px;font-weight:700;text-decoration:none}
+.channel:hover{background:#084d46}
+.seg button[hidden]{display:none}
 .brand .spacer{flex:1}
 .kpi{display:flex;gap:6px;flex-wrap:wrap}
 .kpi span{font-size:12px;color:var(--ink2);background:#fff;border:1px solid var(--line);padding:3px 9px;border-radius:999px;white-space:nowrap}
@@ -587,7 +598,7 @@ svg.ic{display:block;flex:none}
     <div class="brand">
       <div class="logo">J</div>
       <h1>__PROJECT__ · 文献卡片墙</h1>
-      <span class="sub">journal-alert · 日报可视化</span>
+      <a class="channel" href="ai.html">AI观察</a>
       <div class="spacer"></div>
       <div class="kpi">
         <span>总文献 <b>__TOTAL__</b></span>
@@ -969,13 +980,13 @@ svg.ic{display:block;flex:none}
       + '<div class="body">'
       +   '<h3 class="title">'+esc(a.title)+'</h3>'
       +   ab
-      +   '<div class="translation">'
+      +   (/[一-鿿]/.test(a.title) ? '' : '<div class="translation">'
       +     '<div class="translation-label">中文速览</div>'
       +     (a.titleZh
               ? '<p class="translation-title">'+esc(a.titleZh)+'</p>'
                 + (a.abstractZh?'<p class="translation-abstract">'+esc(a.abstractZh)+'</p>':'')
               : '<p class="translation-pending">待运行 Actions 生成译文</p>')
-      +   '</div>'
+      +   '</div>')
       +   '<div class="tagrow">'+tags+'</div>'
       + '</div>'
       + '<div class="foot">'
