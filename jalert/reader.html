@@ -94,6 +94,11 @@ section>.heading small{display:none}
 #rows{padding:0 10px}
 }
 
+#reportTools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#reportTools select{margin:0;max-width:none}
+#latestReport{background:var(--ink);color:white;border-radius:8px;white-space:nowrap}
+#reportTools[hidden]{display:none}
+@media(max-width:780px){#reportTools{order:3;width:100%;gap:6px}.filters #latestReport{padding:6px 8px}}
 </style>
 <header><div class="bar"><div class="brand"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#386456"/><path d="M8 11q7 0 12 4 5-4 12-4v17q-7 0-12 3-5-3-12-3zM20 15v16" stroke="#fff" stroke-width="2" fill="none"/></svg>__PROJECT__</div><nav><button onclick="switchTo(0)">文献阅读</button><button onclick="switchTo(1)">AI 观察</button><button id="menu" onclick="side.classList.add('open')">☷ 筛选</button></nav><label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" placeholder="搜索文献或动态"></label></div></header>
 <main><aside id="side"></aside><section><div class="heading"><h1 id="heading"></h1><small>__DATE__ 更新</small><div id="views" role="group" aria-label="布局模式">
@@ -425,16 +430,36 @@ function switchTo(i){
  if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+location.search+(i?'#ai':''))
 }
 function change(k,v){s[k]=v;s.n=12;side.classList.remove('open');render();scrollTo(0,0)}
+function showReport(day){
+ switchTo(0)
+ Object.assign(s,{topic:'',scope:0,tier:0,q:'',day,n:12})
+ query.value=''
+ render()
+ scrollTo(0,0)
+}
+function reportControls(){
+ if(mode)return
+ const reports=data[0].reports.filter(r=>r.count>0)
+ if(!reports.length)return
+ const choices=reports.map(r=>`<option value="${esc(r.date)}">${esc(r.date)}（${r.count} 篇）</option>`).join('')
+ filters.insertAdjacentHTML('beforeend',`<div id="reportTools"><button type="button" id="latestReport">最新日报</button>
+ <select aria-label="查看每日日报" id="reportDate"><option value="">全部日期</option>${choices}</select></div>`)
+ document.getElementById('latestReport').onclick=()=>showReport(reports[0].date)
+ const dateSelect=document.getElementById('reportDate')
+ dateSelect.value=s.day||''
+ dateSelect.onchange=()=>showReport(dateSelect.value)
+}
 function render(){
 let topics=s.topics,scopes=[labels[0],'我的收藏','待读','已读','已隐藏']
 const groups=['all','saved','unread','read','hidden'].map(group=>a.filter(x=>recordMatchesReadingState(rec(x),group)))
 const visible=groups[0]
 side.innerHTML='<button id="close" onclick="side.classList.remove(\'open\')">关闭 ×</button>'+scopes.map((t,i)=>'<button class="'+(!s.topic&&s.scope===i?'on':'')+'" onclick="s.topic=\'\';change(\'scope\','+i+')">'+t+'<small>'+groups[i].length+'</small></button>').join('')+'<div class="label">'+(mode?'观察栏目':'研究主题')+'<button onclick="topicPanel()">调整顺序</button></div>'+topics.map((t,i)=>'<button style="--h:'+hue(t)+'" class="topic '+(s.topic===t?'on':'')+'" onclick="s.scope=0;change(\'topic\',s.topics['+i+'])">'+esc(t)+'<small>'+visible.filter(x=>x.topics.includes(t)).length+'</small></button>').join('')
-let list=groups[s.scope].filter(x=>(!s.topic||x.topics.includes(s.topic))&&(!s.tier||labels[s.tier]===x.tierLabel)&&[x.title,x.titleZh,x.doi,x.journal,x.abstract,...x.authors].join(' ').toLowerCase().includes(s.q.toLowerCase()))
+let list=groups[s.scope].filter(x=>(!s.day||(x.reportDates||[x.reportDate]).includes(s.day))&&(!s.topic||x.topics.includes(s.topic))&&(!s.tier||labels[s.tier]===x.tierLabel)&&[x.title,x.titleZh,x.doi,x.journal,x.abstract,...x.authors].join(' ').toLowerCase().includes(s.q.toLowerCase()))
 sortResults(list)
-heading.innerHTML=esc(s.topic||scopes[s.scope])+'<span>'+list.length+'</span>'
+heading.innerHTML=esc(s.day ? s.day+' 日报'+(s.topic?' · '+s.topic:'') : s.topic||scopes[s.scope])+'<span>'+list.length+'</span>'
 filters.innerHTML=labels.map((t,i)=>'<button onclick="change(\'tier\','+i+')" class="'+(i===s.tier?'on':'')+'">'+(i?t:'全部')+'</button>').join('')+'<select aria-label="排序方式" onchange="change(\'sort\',this.selectedIndex);savePrefs()"><option>得分从高到低</option><option>发表日期最新</option><option>收录日期最新</option><option>'+(mode?'来源':'期刊名')+' A–Z</option><option>原文标题 A–Z</option></select>';filters.lastChild.selectedIndex=s.sort
 filters.insertAdjacentHTML('beforeend',(mode?'':'<button id="selectAll" onclick="selectResults()"></button>')+'<button id="exportBtn" onclick="toolsPanel()">导出与备份</button>')
+reportControls()
 filtered=list;syncCount()
 applyLayout()
 fitAuthors.disconnect()

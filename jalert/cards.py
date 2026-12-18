@@ -205,7 +205,7 @@ def collect(reports_dir: Path, topic_labels: list[str] | None = None,
     by_day: dict[str, dict] = {}
     articles: list[dict] = []
     topics: list[str] = [t for t in (topic_labels or []) if t]
-    seen: set[str] = set()
+    seen: dict[str, dict] = {}
     allowed_journals = set(journal_order) if journal_order is not None else None
 
     for path in paths:
@@ -220,11 +220,16 @@ def collect(reports_dir: Path, topic_labels: list[str] | None = None,
         for entry in entries:
             if allowed_journals is not None and entry["journal"] not in allowed_journals:
                 continue
-            day["count"] += 1
             key = (entry["doi"] or entry["title"]).lower()
             if key in seen:
+                days = seen[key]["reportDates"]
+                if meta["date"] not in days:
+                    days.append(meta["date"])
+                    day["count"] += 1
                 continue
-            seen.add(key)
+            day["count"] += 1
+            entry["reportDates"] = [meta["date"]]
+            seen[key] = entry
             if LABEL in topics and LABEL not in entry["topics"] and application(entry["title"], entry["abstract"]):
                 entry["topics"].append(LABEL)
             for label in entry["topics"]:
@@ -291,14 +296,13 @@ def write_cards(reports_dir: Path, out_path: Path, *, project: str = "文献日�
             log.info("cards page skipped: no reports found in %s", reports_dir)
         return None
 
+    translated_titles = json.loads(Path(__file__).with_name("title_translations.json").read_text(encoding="utf-8"))
     for i, row in enumerate(observations or []):
         row["id"] = i
     for article in articles + (observations or []):
-        translation = (translations or {}).get(
-            str(article.get("doi") or article.get("url") or article.get("title") or "").lower(), {}
-        )
-        article["titleZh"] = translation.get("title") or TITLE_TRANSLATIONS.get(
-            article.get("doi") or article.get("url"), "")
+        key = str(article.get("doi") or article.get("url") or article.get("title") or "").lower()
+        translation = (translations or {}).get(key, {})
+        article["titleZh"] = TITLE_TRANSLATIONS.get(key) or translated_titles.get(key) or translation.get("title", "")
         article["abstractZh"] = translation.get("abstract", "")
 
     out_path = Path(out_path)

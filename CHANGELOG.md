@@ -2,6 +2,11 @@
 
 按发布日期倒序记录页面、阅读功能和数据来源的变化。点击每条记录中的提交编号，可以查看当次修改的文件和代码。日常新增论文见[文献日报](reports/)，完整记录见[提交历史](https://github.com/manyanjiang/Journal-learning/commits/main/)。
 
+## 2026-12-19 · 日报入口与历史中文译名
+
+- 文献阅读新增「最新日报」和日期下拉菜单，可按收录日浏览现有日报。同一篇论文仍只显示一张卡片，并可在各自收录的日报中查看。
+- 为 1,057 篇历史论文补充中文标题，加上已有译名，发布时的 1,064 篇论文均可显示中文标题。详情保留英文原题，RIS 仍使用原始书目信息。
+
 ## 2026-12-19 · 第三版正式上线
 
 [打开正式网站](https://manyanjiang.github.io/Journal-learning/) · [上线提交 a17cf3d](https://github.com/manyanjiang/Journal-learning/commit/a17cf3d69964897423ba9ef37d8d3902868c89c3)
