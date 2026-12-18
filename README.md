@@ -1,5 +1,7 @@
 # 个人文献中心（journal-learning）
 
+[打开文献中心](https://manyanjiang.github.io/Journal-learning/) · **[网站更新日志](CHANGELOG.md)** · [全部提交记录](https://github.com/manyanjiang/Journal-learning/commits/main/)
+
 参考 Journal-alert 建立的个人文献阅读中心，从期刊 RSS、OpenAlex 与 Crossref 获取文献，按你的研究方向评分和去重，并生成每日 Markdown 报告及可本地查看的网页。
 
 把期刊 RSS、OpenAlex 与 Crossref 的新文献汇总为**每日 Markdown 阅读报 + 文献卡片网页**，通过 GitHub Actions 自动更新。个人研究假设和阅读笔记以 Markdown 保存在私有仓库中。
