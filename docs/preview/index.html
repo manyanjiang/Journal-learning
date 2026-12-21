@@ -95,7 +95,7 @@ section>.heading small{display:none}
 }
 
 </style>
-<header><div class="bar"><div class="brand"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#386456"/><path d="M8 11q7 0 12 4 5-4 12-4v17q-7 0-12 3-5-3-12-3zM20 15v16" stroke="#fff" stroke-width="2" fill="none"/></svg>个人文献中心</div><nav><button onclick="switchTo(0)">文献阅读</button><button onclick="switchTo(1)">AI 观察</button><button id="menu" onclick="side.classList.add('open')">☷ 筛选</button></nav><label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" placeholder="搜索文献或动态"></label></div></header>
+<header><div class="bar"><div class="brand"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#386456"/><path d="M8 11q7 0 12 4 5-4 12-4v17q-7 0-12 3-5-3-12-3zM20 15v16" stroke="#fff" stroke-width="2" fill="none"/></svg>个人文献中心</div><nav><button onclick="switchTo(0)">文献阅读</button><button onclick="switchTo(1)">AI 观察</button><a href="policy/" style="align-self:center;color:#635576;text-decoration:none;white-space:nowrap">政策追踪</a><button id="menu" onclick="side.classList.add('open')">☷ 筛选</button></nav><label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" placeholder="搜索文献或动态"></label></div></header>
 <main><aside id="side"></aside><section><div class="heading"><h1 id="heading"></h1><small>12 月 18 日更新</small><div id="views" role="group" aria-label="布局模式">
 <button onclick="layout(false)"><svg viewBox="0 0 16 16"><path d="M1 1h6v6H1zm8 0h6v6H9zM1 9h6v6H1zm8 0h6v6H9z"/></svg>卡片</button>
 <button onclick="layout(true)"><svg viewBox="0 0 16 16"><path d="M1 2h14v2H1zm0 5h14v2H1zm0 5h14v2H1z"/></svg>列表</button></div></div><div class="filters" id="filters"></div><div class="grid" id="grid"></div><button id="more">查看更多 ↓</button></section></main><dialog id="detail"></dialog>
@@ -424,5 +424,5 @@ grid.innerHTML=list.slice(0,s.n).map(card).join('')||'<p>当前筛选下暂无�
 grid.querySelectorAll('.byline[data-id]').forEach(el=>fitAuthors.observe(el))
 more.style.display=list.length<=s.n?'none':'block'
 }
-query.oninput=()=>change('q',query.value);more.onclick=()=>{s.n+=12;render()};switchTo(0)
+query.oninput=()=>change('q',query.value);more.onclick=()=>{s.n+=12;render()};switchTo(location.hash==="#ai"?1:0)
 </script></html>
