@@ -4,7 +4,7 @@
 
 ## 2026-12-21 · CEPE tracker 与国内外政策追踪上线
 
-[打开正式网站](https://manyanjiang.github.io/Journal-learning/) · [打开政策追踪](https://manyanjiang.github.io/Journal-learning/policy/)
+[打开正式网站](https://manyanjiang.github.io/Journal-learning/) · [打开政策追踪](https://manyanjiang.github.io/Journal-learning/policy/) · [上线提交 3a44fe8](https://github.com/manyanjiang/Journal-learning/commit/3a44fe8)
 
 - 网站名称由「个人文献中心」改为「Jane气候能源政策经济文献追踪（CEPE tracker）」。文献阅读、AI 观察和政策追踪页头使用同一书本标志。
 - 顶部新增「国内外政策追踪」。页面区分全部、国内和国际政策，并提供在实施的历史政策、收藏、已读、卡片/列表和主题筛选。
