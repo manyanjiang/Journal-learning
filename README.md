@@ -1,4 +1,4 @@
-# 个人文献中心（journal-learning）
+# Jane气候能源政策经济文献追踪（CEPE tracker）
 
 [打开文献中心](https://manyanjiang.github.io/Journal-learning/) · **[网站更新日志](CHANGELOG.md)** · [全部提交记录](https://github.com/manyanjiang/Journal-learning/commits/main/)
 

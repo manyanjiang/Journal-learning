@@ -2,6 +2,15 @@
 
 按发布日期倒序记录页面、阅读功能和数据来源的变化。点击每条记录中的提交编号，可以查看当次修改的文件和代码。日常新增论文见[文献日报](reports/)，完整记录见[提交历史](https://github.com/manyanjiang/Journal-learning/commits/main/)。
 
+## 2026-12-21 · CEPE tracker 与国内外政策追踪上线
+
+[打开正式网站](https://manyanjiang.github.io/Journal-learning/) · [打开政策追踪](https://manyanjiang.github.io/Journal-learning/policy/)
+
+- 网站名称由「个人文献中心」改为「Jane气候能源政策经济文献追踪（CEPE tracker）」。文献阅读、AI 观察和政策追踪页头使用同一书本标志。
+- 顶部新增「国内外政策追踪」。页面区分全部、国内和国际政策，并提供在实施的历史政策、收藏、已读、卡片/列表和主题筛选。
+- 本次上线收录国内政策 22 份、国际政策 68 份，其中 15 份为 2015 年以来仍有实施记录的历史机制。详情可追溯官方原文；可核对的量化参数单独列出。
+- 预览地址仍保留，便于对照。日常阅读请使用正式网站。
+
 ## 2026-12-19 · 国内外政策追踪设计预览
 
 [打开政策追踪预览](https://manyanjiang.github.io/Journal-learning/preview/policy/)。预览提供国内、国际及在实施的历史政策视图，支持按主题、地区、工具和文件性质筛选，并可从详情追溯官方原文。本次展示 9 条样例。
