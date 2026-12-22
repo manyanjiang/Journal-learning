@@ -1,5 +1,87 @@
 [
   {
+    "title": "Representational Similarity Across AI Weather Models",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.30599v1 Announce Type: new Abstract: AI weather models produce skilful forecasts competitive with traditional Numerical Weather Prediction, but it remains unclear whether these independently developed models learn similar internal representations. We investigate representational similarity across six AI weather models, which comprise three variants of WeatherNext 1 Graph (GraphCast), AIFS-CRPS, Aurora and ArchesWeather, using five similarity metrics which include CKA and orthogonal Procrustes. Spatial and temporal variability in the atmosphere is often dominated by climatological latitude and seasonal variations that obscure the effects of synoptic weather systems. To account for this, we construct a null calibration of the metrics that preserves the large-scale structure, making the metrics more responsive to similarity in the representation of weather systems. We find non-ze",
+    "url": "https://arxiv.org/abs/2612.30599",
+    "pubdate": "2026-12-21",
+    "authors": [
+      "Kirsten I. Tempest, Matthias Beylich, Luis Peralt, George C. Craig"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-22",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "An Evaluation of Hot and Dry Compound Extremes in AI Climate Models",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.31133v1 Announce Type: new Abstract: Hot and dry extremes that occur at the same time, in the same place, have long garnered attention due to their potential to significantly impact the environment, agriculture, and human health. Here, we provide a first look at their simulation in five AI climate models, as part of the first AI Model Intercomparison Project (AIMIP). We evaluate the simulated monthly frequencies in their raw form compared to observational products over the last 45 years, as well as after applying a simple bias correction. When analyzing raw frequencies, the AIMIP models better agree with observed frequencies compared to a subset of dynamical models from the Atmospheric Model Intercomparison Project due to reduced mean biases in the AI models. When bias corrected, both sets of models largely agree with observational frequencies. The AI models demonstrate realis",
+    "url": "https://arxiv.org/abs/2612.31133",
+    "pubdate": "2026-12-21",
+    "authors": [
+      "Ashley E. Dwyer, Elizabeth A. Barnes"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-22",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.31163v1 Announce Type: new Abstract: Regional climate models (RCMs) remain too coarse for local impact assessments, while km-scale dynamical ensembles remain expensive to run routinely. Machine-learning super-resolution (SR) could bridge this gap, but SR is mostly evaluated in idealised 'paired' settings, with coarse inputs derived from fine-scale observations. However, climate projections often require applying SR to bias-corrected (BC) runs with no daily correspondence to observations ('unpaired' setup). It is unclear what BC, SR and their interaction each contribute, and how the result compares with gridwise BC methods. Our ALP-FINEv1.0 framework separates the two: BC of RCM projections at their native ~12 km resolution, followed by SR trained on 1 km MeteoSwiss Spatial Analysis. For daily temperature and precipitation over Switzerland, we demonstrate our approach using thr",
+    "url": "https://arxiv.org/abs/2612.31163",
+    "pubdate": "2026-12-21",
+    "authors": [
+      "Shivanshi Asthana, Erwan Koch, Sven Kotlarski, Tom Beucler"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-22",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "我校《信息技术与 AI 应用》课程入选首批吉林省高等教育人工智能示范课",
+    "journal": "长春光华学院",
+    "jabbr": "长春光华学院",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySUdxY290Y3lCcmFhZUhyYXdDQlQxQlBlY01MUHVVbWYyOFp0Vm5PSW44Nk94aGNYUWFsRVlmZzQxREZQYTl5U0lFTENaWURkWkdMZw?oc=5",
+    "pubdate": "2026-12-21",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-22",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
     "title": "AI走进课堂，白云如何作答 ——首届AI教育研讨会暨人工智能教育研究中心揭牌仪式举行",
     "journal": "广东白云学院",
     "jabbr": "广东白云学院",
