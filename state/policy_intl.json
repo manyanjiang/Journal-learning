@@ -2,23 +2,24 @@
   {
     "area": "国际",
     "region": "韩国",
-    "issuer": "韩国政府门户 Korea.net",
+    "issuer": "韩国文化体育观光部（Korea.net）",
     "topics": [
       "核能与核电"
     ],
     "tool": "电力规划",
-    "kind": "官方解读",
+    "kind": "官方报道",
     "status": "已发布",
-    "date": "2026-12-21",
+    "date": "2026-01-27",
     "title": "韩国第十一次电力供需基本计划：两座核电站建设安排",
-    "summary": "Construction of two nuclear power plants is slated for completion in 2037 and 2038. Shown are Shin-Hanul nuclear reactors Nos. 1 and 2 in Uljin-gun County, Gyeongsangbuk-do Province. (Korea Hydro & Nuclear Power)",
+    "summary": "韩国气候能源环境部长于2026年1月26日表示，将按第十一次电力供需基本计划推进两座核电站。项目先进行选址评估，计划于2030年代初完成建设许可，两座电站预计分别于2037年和2038年建成。",
     "url": "https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406",
     "attachments": [],
     "paragraphs": [
-      "Construction of two nuclear power plants is slated for completion in 2037 and 2038. Shown are Shin-Hanul nuclear reactors Nos. 1 and 2 in Uljin-gun County, Gyeongsangbuk-do Province. (Korea Hydro & Nuclear Power)",
       "By Margareth Theresia Construction of two nuclear power plants is slated for completion by 2037 and 2038. Minister of Climate, Energy and Environment Kim Sungwhan on Jan. 26 told a briefing at Government Complex-Sejong in Sejong that the project will proceed as planned under the 11th basic plan for electricity supply and demand. The venture will begin with an evaluation and selection process by Korea Hydro & Nuclear Power spanning five to six months. Construction permits will be finalized in the early 2030s, with completion expected in 2037 and 2038 and grid integration thereafter.",
       "In two discussions on government policy and two public opinion polls, renewable energy and nuclear power were both mentioned as resources needing expansion. Over 80% of respondents said nuclear energy is necessary, while 60% backed plans to build more nuclear plants, indicating strong public support for a return to nuclear power. The Ministry of Climate, Energy and Environment will focus on maximizing operational efficiency as well as expanding power generation facilities. To this end, the plan is to expand energy storage systems and pumped storage hydroelectricity to supplement intermittent generation of renewable energy due to the weather. The idea is to resolve the rigidity of nuclear power plants through measures such as flexible operations that adjust output according to demand. \"We must reduce carbon emissions in all sectors to respond to the climate crisis,\" Minister Kim said. \"We will cut our dependence on fossil fuels while firmly pursuing power operations focused on renewable and nuclear energy.\" margareth@korea.kr"
-    ]
+    ],
+    "field_reviewed": true,
+    "summary_source": "https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406"
   },
   {
     "area": "国际",
@@ -30,7 +31,7 @@
     "tool": "税收抵免",
     "kind": "官方指南",
     "status": "已发布",
-    "date": "2026-12-21",
+    "date": "",
     "title": "碳氧化物封存税收抵免（45Q）",
     "summary": "The Credit for Carbon Oxide Sequestration is a credit for qualified carbon oxide captured at a qualified facility using certain carbon capture equipment, which is disposed of in secure geological storage, used as a tertiary injectant in a qualified enhanced oil or natural gas recovery project and disposed of in secure geological storage, or utilized for certain purposes.",
     "url": "https://www.irs.gov/credits-deductions/credit-for-carbon-oxide-sequestration",
@@ -44,7 +45,8 @@
       "These dollar amounts are increased by 5 times for qualified facilities and carbon capture equipment meeting prevailing wage and registered apprenticeship requirements.",
       "The applicable dollar amounts are different for qualified carbon oxide that is captured using carbon capture equipment that is originally placed in service at a qualified facility before the enactment of the Bipartisan Budget Act of 2018.",
       "The Credit for Carbon Oxide Sequestration is eligible for direct payment or transfer ."
-    ]
+    ],
+    "summary_source": "https://www.irs.gov/credits-deductions/credit-for-carbon-oxide-sequestration"
   },
   {
     "area": "国际",
@@ -56,7 +58,7 @@
     "tool": "碳边境调节",
     "kind": "官方指南",
     "status": "已发布",
-    "date": "2026-12-21",
+    "date": "",
     "title": "欧盟碳边境调节机制（CBAM）",
     "summary": "The Carbon Border Adjustment Mechanism (CBAM) is the EU’s tool to address carbon leakage by ensuring that the price of imports reflects their embedded carbon emissions. CBAM complements the EU Emissions Trading System (EU ETS) and supports the EU’s climate objectives while encouraging cleaner industrial production in non-EU countries.",
     "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
@@ -70,26 +72,29 @@
       "CBAM applies to imports of selected goods in the following carbon-intensive sectors: cement, iron and steel, aluminium, fertilisers, electricity and hydrogen.",
       "This section provides information on the verification rules and accreditation framework for verifiers responsible for checking embedded emissions under the CBAM definitive regime.",
       "The price of CBAM certificates is calculated based on EU Emissions Trading System (EU ETS) allowance auction prices and is published regularly in accordance with the applicable rules."
-    ]
+    ],
+    "summary_source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en"
   },
   {
     "area": "国际",
     "region": "德国",
-    "issuer": "德国联邦法律数据库",
+    "issuer": "",
     "topics": [
       "电价与可再生能源支持机制"
     ],
     "tool": "可再生能源支持",
     "kind": "正式文件",
     "status": "已发布",
-    "date": "2026-12-21",
+    "date": "",
     "title": "德国可再生能源法（EEG）合并文本",
-    "summary": "\"Erneuerbare-Energien-Gesetz vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 23 des Gesetzes vom 18. Dezember 2025 (BGBl. 2025 I Nr. 347) geändert worden ist\"",
+    "summary": "德国《可再生能源法》合并文本规定可再生能源发电的并网、市场溢价及招标等制度。",
     "url": "https://www.gesetze-im-internet.de/eeg_2014/BJNR106610014.html",
     "attachments": [],
     "paragraphs": [
       "\"Erneuerbare-Energien-Gesetz vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 23 des Gesetzes vom 18. Dezember 2025 (BGBl. 2025 I Nr. 347) geändert worden ist\""
-    ]
+    ],
+    "field_reviewed": true,
+    "summary_source": "https://www.gesetze-im-internet.de/eeg_2014/BJNR106610014.html"
   },
   {
     "area": "国际",
@@ -111,7 +116,8 @@
       "The Renewables Obligation scheme places an annual obligation on UK electricity suppliers to present to Ofgem (the scheme’s administrator) a specified number of Renewables Obligation Certificates ( ROCs ) per megawatt hour of electricity supplied to their customers during each obligation period.",
       "The Secretary of State is required to publish the level of the obligation (in ROCs per megawatt hour) 6 months before the start of each obligation period (which runs from April to March).",
       "This note sets out the level of the obligation for the 2027 to 2028 period and explains the underpinning methodology. It also gives an indication of what the level of the obligation for Great Britain may be once the exemption for certain manufacturing businesses is implemented under the British Industrial Competitiveness Scheme."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/renewables-obligation-level-calculations-2027-to-2028"
   },
   {
     "area": "国际",
@@ -121,8 +127,8 @@
       "电力系统与电力市场"
     ],
     "tool": "容量市场",
-    "kind": "执行文件",
-    "status": "已发布",
+    "kind": "征求意见稿",
+    "status": "征求意见",
     "date": "2026-09-02",
     "title": "Capacity Market: new technologies 2026",
     "summary": "We are seeking views on whether technologies capable of contributing to electricity security of supply could enter future Capacity Market auctions.",
@@ -133,7 +139,8 @@
       "Rule 2.4 of the Capacity Market Rules requires the Secretary of State to consult interested parties each year to determine whether any generating technologies are capable of contributing to security of supply. This open letter seeks views on whether such technologies exist.",
       "The government encourages respondents to provide evidence on any generating technologies that have emerged since the 2025 review and which are capable of: contributing to security of supply; are not already a Generating Technology Class; and may be eligible to participate in future Capacity Market auctions.",
       "This may be of interest to energy suppliers, aggregators, developers of emerging technologies, consumer-led flexibility providers, other Capacity Market participants, academics, think tanks and organisations with an interest in security of electricity supply."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/consultations/capacity-market-new-technologies-2026"
   },
   {
     "area": "国际",
@@ -160,7 +167,8 @@
       "When you contact your regulator, you will need to provide the following information:",
       "The Environment Agency also serves as the registry administrator of the UK ETS Registry for the UK on behalf of all regulators. Contact the registry administrator at etregistryhelp@environment-agency.gov.uk .",
       "Under the UK ETS , you are a maritime operator of a ship if you are performing maritime activities in that ship and one of the following applies. You are either the registered owner of the ship or the International Safety Management ( ISM ) company that has taken on responsibility from the registered owner for:"
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/guidance/uk-emissions-trading-scheme-for-maritime-how-to-comply"
   },
   {
     "area": "国际",
@@ -199,7 +207,8 @@
       "This document lists the successful applicants for the seventh allocation round and contains the following information about the projects:",
       "There will be no information published on detail of bids (other than that set out above) or on unsuccessful projects.",
       "The information relating to successful applicants refers to contracts that have been offered. The contracts will be signed between developers and the Low Carbon Contracts Company (the CfD Counterparty)."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-7-results"
   },
   {
     "area": "国际",
@@ -221,7 +230,8 @@
       "The Renewables Obligation scheme places an annual obligation on UK electricity suppliers to present to Ofgem (the scheme’s administrator) a specified number of Renewables Obligation Certificates ( ROCs ) per megawatt hour of electricity supplied to their customers during each obligation period.",
       "The Secretary of State is required to publish the level of the obligation (in ROCs per megawatt hour) 6 months before the start of each obligation period (which runs from April to March).",
       "This note sets out the level of the obligation for the 2026 to 2027 period and explains the underpinning methodology."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/renewables-obligation-level-calculations-2026-to-2027"
   },
   {
     "area": "国际",
@@ -244,7 +254,8 @@
       "The scheme incentivises investment in decarbonisation in line with climate targets across the UK, by setting a cap on emissions from these sectors and creating a carbon price.",
       "The UK ETS Authority (consisting of the UK, Scottish, and Welsh Governments, and the Northern Ireland Department of Agriculture, Environment and Rural Affairs) is working to expand and develop the scheme to incentivise additional sectors of the economy.",
       "We will update the content as further policy updates are published."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview"
   },
   {
     "area": "国际",
@@ -268,7 +279,8 @@
       "This document provides guidance only and should not be relied on as a substitute for reading the Principal Regulations, the Rules, or obtaining independent legal advice.",
       "The government publishes amendments to the Capacity Market Rules on its website",
       "The government also publishes amendments to the Principal Regulations ."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/capacity-market-guidance-concerning-the-definition-of-capital-expenditure"
   },
   {
     "area": "国际",
@@ -291,7 +303,8 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00196.pdf"
       }
     ],
-    "documentNumber": "2025-00196"
+    "summary_source": "https://www.federalregister.gov/documents/2025/01/15/2025-00196/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit",
+    "doc_no": "2025-00196"
   },
   {
     "area": "国际",
@@ -313,7 +326,8 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-13/pdf/2025-00331.pdf"
       }
     ],
-    "documentNumber": "2025-00331"
+    "summary_source": "https://www.federalregister.gov/documents/2025/01/13/2025-00331/guidance-on-clean-electricity-low-income-communities-bonus-credit-amount-program",
+    "doc_no": "2025-00331"
   },
   {
     "area": "国际",
@@ -337,7 +351,10 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-10/pdf/2024-31513.pdf"
       }
     ],
-    "documentNumber": "2024-31513"
+    "summary_source": "https://www.federalregister.gov/documents/2025/01/10/2024-31513/credit-for-production-of-clean-hydrogen-and-energy-credit",
+    "doc_no": "2024-31513",
+    "policy_group": "美国 45V 清洁氢生产税收抵免",
+    "version_label": "正式规则"
   },
   {
     "area": "国际",
@@ -359,7 +376,8 @@
       "The Renewables Obligation scheme places an annual obligation on UK electricity suppliers to present to Ofgem (the scheme’s administrator) a specified number of Renewables Obligation Certificates ( ROCs ) per megawatt hour of electricity supplied to their customers during each obligation period.",
       "The Secretary of State is required to publish the level of the obligation (in ROCs per megawatt hour) 6 months before the start of each obligation period (which runs from April to March).",
       "This note sets out the level of the obligation for the 2025 to 2026 period and explains the underpinning methodology."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/renewables-obligation-level-calculations-2025-to-2026"
   },
   {
     "area": "国际",
@@ -381,7 +399,8 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2024-09-03/pdf/2024-19617.pdf"
       }
     ],
-    "documentNumber": "2024-19617"
+    "summary_source": "https://www.federalregister.gov/documents/2024/09/03/2024-19617/guidance-on-clean-electricity-low-income-communities-bonus-credit-amount-program",
+    "doc_no": "2024-19617"
   },
   {
     "area": "国际",
@@ -412,7 +431,8 @@
       "This document lists the successful applicants for the sixth allocation round and contains the following information about the projects:",
       "There will be no information published on detail of bids (other than that set out above) or on unsuccessful projects.",
       "The information relating to successful applicants refers to contracts that have been offered. The contracts will be signed between developers and the Low Carbon Contracts Company (the CfD Counterparty)."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-6-results"
   },
   {
     "area": "国际",
@@ -434,7 +454,8 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2024-07-18/pdf/2024-15718.pdf"
       }
     ],
-    "documentNumber": "2024-15718"
+    "summary_source": "https://www.federalregister.gov/documents/2024/07/18/2024-15718/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit",
+    "doc_no": "2024-15718"
   },
   {
     "area": "国际",
@@ -457,7 +478,8 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2024-06-03/pdf/2024-11719.pdf"
       }
     ],
-    "documentNumber": "2024-11719"
+    "summary_source": "https://www.federalregister.gov/documents/2024/06/03/2024-11719/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit",
+    "doc_no": "2024-11719"
   },
   {
     "area": "国际",
@@ -479,7 +501,10 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-11/pdf/2024-07644.pdf"
       }
     ],
-    "documentNumber": "2024-07644"
+    "summary_source": "https://www.federalregister.gov/documents/2024/04/11/2024-07644/section-45v-credit-for-production-of-clean-hydrogen-section-48a15-election-to-treat-clean-hydrogen",
+    "doc_no": "2024-07644",
+    "policy_group": "美国 45V 清洁氢生产税收抵免",
+    "version_label": "征求意见补充通知"
   },
   {
     "area": "国际",
@@ -501,7 +526,10 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2024-03-04/pdf/2024-04304.pdf"
       }
     ],
-    "documentNumber": "2024-04304"
+    "summary_source": "https://www.federalregister.gov/documents/2024/03/04/2024-04304/section-45v-credit-for-production-of-clean-hydrogen-section-48a15-election-to-treat-clean-hydrogen",
+    "doc_no": "2024-04304",
+    "policy_group": "美国 45V 清洁氢生产税收抵免",
+    "version_label": "征求意见稿更正"
   },
   {
     "area": "国际",
@@ -524,7 +552,10 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2023-12-26/pdf/2023-28359.pdf"
       }
     ],
-    "documentNumber": "2023-28359"
+    "summary_source": "https://www.federalregister.gov/documents/2023/12/26/2023-28359/section-45v-credit-for-production-of-clean-hydrogen-section-48a15-election-to-treat-clean-hydrogen",
+    "doc_no": "2023-28359",
+    "policy_group": "美国 45V 清洁氢生产税收抵免",
+    "version_label": "征求意见稿"
   },
   {
     "area": "国际",
@@ -534,8 +565,8 @@
       "核能与核电"
     ],
     "tool": "受监管资产基础",
-    "kind": "执行文件",
-    "status": "已发布",
+    "kind": "征求意见稿",
+    "status": "征求意见",
     "date": "2023-11-06",
     "title": "Modifications to the Sizewell C Regulated Asset Base licence",
     "summary": "We're seeking views on proposed modifications to Sizewell C Limited Company’s electricity generation licence.",
@@ -559,7 +590,8 @@
       "This consultation seeks views on proposed modifications to Sizewell C Limited Company’s electricity generation licence. In line with duties in the Nuclear Energy (Financing) Act 2022, the Secretary of State is required to consult on any proposed modifications.",
       "These modifications seek to allow Sizewell C Limited to collect revenue through the Regulated Asset Base ( RAB ) model and puts in place a series of incentives and penalties to drive the efficient construction, commissioning and operation of the planned Sizewell C nuclear power plant in Suffolk.",
       "In line with the provisions of the Nuclear Energy (Financing) Act 2022, the Secretary of State is consulting with:"
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/consultations/modifications-to-the-sizewell-c-regulated-asset-base-licence"
   },
   {
     "area": "国际",
@@ -569,8 +601,8 @@
       "核能与核电"
     ],
     "tool": "受监管资产基础",
-    "kind": "执行文件",
-    "status": "已发布",
+    "kind": "征求意见稿",
+    "status": "征求意见",
     "date": "2023-10-24",
     "title": "Nuclear Regulated Asset Base (RAB): industry code and licence modifications",
     "summary": "We're seeking views on the proposed modifications to industry codes and licences so that the nuclear RAB revenue stream can function as intended.",
@@ -617,7 +649,8 @@
       "Before making modifications using the powers in section 29(1) of the Act, the Secretary of State is required to consult with the persons named in section 29(4):",
       "The Act also makes provision for the Secretary of State to consult any other persons it considers appropriate, so we are also consulting:",
       "Although only the above bodies are being consulted, we have made this publicly available on the grounds of transparency."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/consultations/nuclear-regulated-asset-base-rab-industry-code-and-licence-modifications"
   },
   {
     "area": "国际",
@@ -627,8 +660,8 @@
       "电力系统与电力市场"
     ],
     "tool": "容量市场",
-    "kind": "执行文件",
-    "status": "已发布",
+    "kind": "征求意见稿",
+    "status": "征求意见",
     "date": "2023-10-16",
     "title": "Capacity Market 2023: Phase 2 proposals and 10 year review",
     "summary": "We're seeking views on the Electricity Capacity Market.",
@@ -654,7 +687,8 @@
       "The Capacity Market Rules and Regulations contain a requirement to carry out a review every 5 years and publish a report. The next full review of the market (the 10-year review) is due to be published by Summer 2024.",
       "This part of the consultation is a call for evidence to help inform this review.",
       "Respondents can choose to answer one or both parts of the consultation."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/consultations/capacity-market-2023-phase-2-proposals-and-10-year-review"
   },
   {
     "area": "国际",
@@ -685,7 +719,8 @@
       "This document lists the successful applicants for the fifth allocation round and contains the following information about the projects:",
       "There will be no information published on detail of bids (other than that set out above) or on unsuccessful projects.",
       "The information relating to successful applicants refers to contracts that have been offered. The contracts will be signed between developers and the Low Carbon Contracts Company (the CfD Counterparty)."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-5-results"
   },
   {
     "area": "国际",
@@ -712,7 +747,8 @@
       "The nuclear Regulated Asset Base ( RAB ) model is a method of funding future nuclear projects, providing support for their design, construction, commissioning, and operation.",
       "In order to bring a nuclear project to the point of entering construction, the company must invest significantly in the project’s development. This could include, for example:",
       "If, following this investment, a project is taken forward under the nuclear RAB model, appropriately incurred development costs can be added to the RAB . This guidance sets out the criteria and process for doing so."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/development-costs-and-the-nuclear-regulated-asset-base-rab-model"
   },
   {
     "area": "国际",
@@ -739,7 +775,8 @@
       "This document lists the successful applicants for the fourth allocation round and contains the following information about the projects:",
       "There will be no information published on detail of bids (other than that set out above) or on unsuccessful projects.",
       "The information relating to successful applicants refers to contracts that have been offered. The contracts will be signed between developers and the Low Carbon Contracts Company (the CfD Counterparty)."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-4-results"
   },
   {
     "area": "国际",
@@ -749,8 +786,8 @@
       "核能与核电"
     ],
     "tool": "受监管资产基础",
-    "kind": "执行文件",
-    "status": "已发布",
+    "kind": "征求意见稿",
+    "status": "征求意见",
     "date": "2022-06-14",
     "title": "Revenue stream for the nuclear regulated asset base (RAB) model",
     "summary": "We're seeking views on the revenue regulations for the implementation of the nuclear RAB model revenue stream.",
@@ -779,7 +816,8 @@
       "The Act gives the Secretary of State powers to make ‘revenue regulations’ in order to set out the detailed mechanics of how the revenue stream would operate under the RAB model. The Act also places a statutory obligation on the Secretary of State to consult with the persons specified in section 25 of the Act before making revenue regulations. As the consultation will inform drafting of revenue regulations that could support multiple nuclear projects benefiting from the RAB model, responses are also welcomed from any persons with an interest in this policy area.",
       "The consultation document sets out government’s proposals regarding how the revenue mechanics would work under the nuclear RAB model. It is proposed that revenue regulations would largely replicate the provisions of the contracts for difference ( CfD ) revenue regime primarily set out in The Contracts for Difference (Electricity Supplier Obligations) Regulations 2014 (as amended). As a result, one of the primary focuses of the consultation and accompanying questions is on how it is proposed that the revenue regulations would differ from the CfD revenue regime to account for nuclear RAB specific design mechanics. These matters relate to:",
       "The purpose of this consultation is to seek views on the proposals set out in the document to inform the policy behind the revenue regulations. It is expected that the consultation will be of particular interest to the statutory consultees named in section 25 of the Act as well as nuclear developers and other stakeholders who would be directly affected by the proposals for the revenue regulations."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/consultations/revenue-stream-for-the-nuclear-regulated-asset-base-rab-model"
   },
   {
     "area": "国际",
@@ -809,7 +847,8 @@
       "It includes some of the factors the Secretary of State is likely to take into account when assessing the maturity of the projects of prospective nuclear companies, and whether designating a company for the purposes of the RAB model is likely to result in value for money for consumers and taxpayers. Prospective applicants should have regard to this statement, and other relevant guidance as mentioned in the statement, as these will be considered when deciding whether to accept applications for assessment.",
       "The Statement also sets out the procedure that nuclear companies should follow in order to apply to be designated, having assessed themselves as compatible with the criteria.",
       "If you have any questions or would like to liaise regarding the nuclear RAB designation process, then please contact rabdesignation@beis.gov.uk ."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/nuclear-regulated-asset-base-rab-model-statement-on-procedure-and-criteria-for-designation"
   },
   {
     "area": "国际",
@@ -836,7 +875,8 @@
       "The Renewables Obligation scheme places an annual obligation on UK electricity suppliers to present to Ofgem (the scheme’s administrator) a specified number of Renewables Obligation Certificates ( ROCs ) per megawatt hour of electricity supplied to their customers during each obligation period.",
       "The Renewables Obligation Order 2015 requires the Secretary of State to publish the level of the obligation (in ROCs per megawatt hour) 6 months before the start of each obligation period (which runs from April to March).",
       "This note sets out the level of the obligation for the 2022 to 2023 period and explains the underpinning methodology."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/renewables-obligation-level-calculations-2022-to-2023"
   },
   {
     "area": "国际",
@@ -858,7 +898,8 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2021-03-30/pdf/2021-05156.pdf"
       }
     ],
-    "documentNumber": "2021-05156"
+    "summary_source": "https://www.federalregister.gov/documents/2021/03/30/2021-05156/credit-for-carbon-oxide-sequestration-correction",
+    "doc_no": "2021-05156"
   },
   {
     "area": "国际",
@@ -885,7 +926,8 @@
       "If you do not comply with the UK ETS requirements you may have to pay significant civil penalties .",
       "If you are not sure about your obligations, or any aspect of this guidance, please contact your regulator .",
       "If you are (or expect to be) regulated by the UK under the Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA) , you should also refer to the guidance for the CORSIA ."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/guidance/uk-emissions-trading-scheme-for-aviation-how-to-comply"
   },
   {
     "area": "国际",
@@ -907,7 +949,8 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2021-01-15/pdf/2021-00302.pdf"
       }
     ],
-    "documentNumber": "2021-00302"
+    "summary_source": "https://www.federalregister.gov/documents/2021/01/15/2021-00302/credit-for-carbon-oxide-sequestration",
+    "doc_no": "2021-00302"
   },
   {
     "area": "国际",
@@ -934,7 +977,8 @@
       "Tonne-kilometres = distance × payload, where ‘distance’ is the great circle distance between the aerodrome of departure and the aerodrome of arrival plus an additional fixed factor of 95 km and ‘payload’ is the total mass of freight, mail and passengers carried.",
       "You can apply for a free allocation by submitting verified 2010 tkm data.",
       "You can apply with verified 2014 tkm data if you successfully applied for an allocation from the EU ETS Special Reserve as a new entrant."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/guidance/uk-ets-apply-for-free-allocation"
   },
   {
     "area": "国际",
@@ -961,7 +1005,8 @@
       "All applications to your regulator must take place through ETSWAP (unless you have agreed a separate arrangement with your regulator).",
       "England or outside the UK: the Environment Agency (EA) etaviationhelp@environment-agency.gov.uk",
       "Scotland: the Scottish Environment Protection Agency (SEPA) emission.trading@sepa.org.uk"
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/guidance/uk-ets-apply-for-an-emissions-monitoring-plan-emp"
   },
   {
     "area": "国际",
@@ -988,7 +1033,8 @@
       "The renewables obligation scheme places an annual obligation on UK electricity suppliers to present to Ofgem (the scheme’s administrator) a specified number of Renewables Obligation Certificates ( ROCs ) per megawatt hour of electricity supplied to their customers during each obligation period.",
       "The Renewables Obligation Order 2015 requires the Secretary of State to publish the level of the obligation (in ROCs per megawatt hour) 6 months before the start of each obligation period (which runs from April to March).",
       "This note sets out the level of the obligation for the 2021 to 2022 period and explains the underpinning methodology."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/renewables-obligation-level-calculations-2021-to-2022"
   },
   {
     "area": "国际",
@@ -1042,7 +1088,8 @@
     "paragraphs": [
       "This guidance is for CM participants and covers the reporting and verification mechanism process for carbon emissions introduced by:",
       "Guidance should be read in conjunction with the rules and regulations, and where necessary CM participants should seek independent legal advice to establish the obligations in respect of carbon emissions which are applicable."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/carbon-emissions-limits-in-the-capacity-market"
   },
   {
     "area": "国际",
@@ -1064,7 +1111,8 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2020-07-22/pdf/2020-15237.pdf"
       }
     ],
-    "documentNumber": "2020-15237"
+    "summary_source": "https://www.federalregister.gov/documents/2020/07/22/2020-15237/credit-for-carbon-oxide-sequestration-hearing",
+    "doc_no": "2020-15237"
   },
   {
     "area": "国际",
@@ -1086,7 +1134,8 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2020-06-30/pdf/2020-14033.pdf"
       }
     ],
-    "documentNumber": "2020-14033"
+    "summary_source": "https://www.federalregister.gov/documents/2020/06/30/2020-14033/credit-for-carbon-oxide-sequestration-correction",
+    "doc_no": "2020-14033"
   },
   {
     "area": "国际",
@@ -1108,7 +1157,8 @@
         "url": "https://www.govinfo.gov/content/pkg/FR-2020-06-02/pdf/2020-11907.pdf"
       }
     ],
-    "documentNumber": "2020-11907"
+    "summary_source": "https://www.federalregister.gov/documents/2020/06/02/2020-11907/credit-for-carbon-oxide-sequestration",
+    "doc_no": "2020-11907"
   },
   {
     "area": "国际",
@@ -1128,7 +1178,8 @@
     "updated": "2020-03-11",
     "paragraphs": [
       "This measure provides a charging power for HM Treasury to establish a UK Emissions Trading System ( ETS ) linked to the EU ETS , or a standalone UK ETS ."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/legislation-for-a-uk-emissions-trading-system"
   },
   {
     "area": "国际",
@@ -1156,7 +1207,8 @@
       "This document lists the successful applicants for the third allocation round, and contains the following information about the projects:",
       "There will be no information published on detail of bids (other than that set out above), or on unsuccessful projects.",
       "The information relating to successful applicants refers to contracts that have been offered. The contracts will be signed between developers and the Low Carbon Contracts Company (the CfD Counterparty)."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-3-results"
   },
   {
     "area": "国际",
@@ -1166,8 +1218,8 @@
       "核能与核电"
     ],
     "tool": "受监管资产基础",
-    "kind": "执行文件",
-    "status": "已发布",
+    "kind": "征求意见稿",
+    "status": "征求意见",
     "date": "2019-07-22",
     "title": "Regulated Asset Base (RAB) model for nuclear",
     "summary": "We're seeking views from stakeholders on a proposed Regulated Asset Base (RAB) model for new nuclear power projects and its high-level design principles.",
@@ -1187,7 +1239,8 @@
       "In June 2018, the Secretary of State for Business, Energy and Industrial Strategy announced that the government would review the viability of a ‘Regulated Asset Base’ ( RAB ) model for new nuclear projects and committed in January 2019 to publishing an assessment of this model by the summer.",
       "Our assessment has concluded that, by providing regulated returns to investors, a RAB model has the potential to reduce the cost of raising private finance for new nuclear projects, thereby reducing consumer bills and maximising value for money for consumers and taxpayers.",
       "This consultation sets out the basis for our assessment and seeks views from interested parties on how a Nuclear RAB model could be implemented within the current energy system in a way that allows new nuclear to be built at low cost to consumers. It includes a set of suggested core principles that have resulted from our feasibility assessment, and considers important issues such as the possible approaches to risk-sharing under such a model."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/consultations/regulated-asset-base-rab-model-for-nuclear"
   },
   {
     "area": "国际",
@@ -1197,8 +1250,8 @@
       "电力系统与电力市场"
     ],
     "tool": "容量市场",
-    "kind": "执行文件",
-    "status": "已发布",
+    "kind": "征求意见稿",
+    "status": "征求意见",
     "date": "2019-07-22",
     "title": "Capacity Market: carbon dioxide emissions limits",
     "summary": "We're seeking views on proposals for making changes to the Capacity Market Rules in order to comply with new EU carbon dioxide emissions limits.",
@@ -1214,7 +1267,8 @@
       "On 4 July 2019, the Recast EU Electricity Regulation came into effect as part of the EU’s Clean Energy Package. The Regulation introduced a requirement for capacity mechanisms to put carbon dioxide emissions limits in place.",
       "In order to comply with these limits in respect of new-build capacity and unproven DSR seeking to prequalify for the capacity auctions in early 2020, amendments to the Capacity Market Rules came into force on 18 July 2019. The government is now seeking views on how to most effectively implement the remainder of the provisions, in respect of existing capacity.",
       "The proposed changes are intended to ensure existing capacity or DSR components that do not comply with the limits (such as coal, diesel, and possibly some inefficient gas generation) cannot receive capacity payments from the date of 1 July 2025."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/consultations/capacity-market-carbon-dioxide-emissions-limits"
   },
   {
     "area": "国际",
@@ -1235,7 +1289,8 @@
     "paragraphs": [
       "The government has committed to publishing a list of those companies receiving compensation or relief for the indirect costs of CfD , RO and FIT .",
       "The list covers companies which have been awarded an exemption up until 15 October 2026 or compensation up until the end of 2018."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/renewables-obligation-and-small-scale-feed-in-tariffs-companies-awarded-compensation"
   },
   {
     "area": "国际",
@@ -1312,7 +1367,8 @@
       "The generic CFD Agreement forms the front section of the CFD Contract and contains project-specific information that tailors the application of the Standard Terms and Conditions. CFD Applicants should select this CFD Agreement, unless one of the other published variations is required, i.e. the phased (apportioned and single metering) terms and private network terms.",
       "Changes have been made to the versions used in the first allocation round following the public consultations in 2016 and 2015 .",
       "We have also published a note explaining the changes to the CFD Standard Terms further to regulation 4(i) of the Contracts for Difference (Standard Terms) Regulations 2014 (as amended)."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/contracts-for-difference-standard-terms-and-conditions-version-2-march-2017"
   },
   {
     "area": "国际",
@@ -1337,7 +1393,8 @@
     "updated": "2015-07-27",
     "paragraphs": [
       "Capacity Market will ensure security of electricity supply by providing a payment for reliable sources of capacity."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/roles-and-responsibilities-under-the-capacity-market"
   },
   {
     "area": "国际",
@@ -1363,7 +1420,8 @@
     "paragraphs": [
       "This guidance gives a summary of the scheme’s new community provisions from 1 April 2015, and an assessment of how they apply to the main types of community and shared ownership models.",
       "It also signposts other guidance on partnership working between commercial and community organisations relevant to applying for support under the FITs scheme."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/publications/guidance-on-community-ownership-models-under-the-feed-in-tariffs-scheme"
   },
   {
     "area": "国际",
@@ -1373,8 +1431,8 @@
       "电价与可再生能源支持机制"
     ],
     "tool": "可再生能源义务",
-    "kind": "执行文件",
-    "status": "已发布",
+    "kind": "征求意见稿",
+    "status": "征求意见",
     "date": "2015-03-24",
     "title": "Draft Renewables Obligation Order 2015",
     "summary": "Technical consultation on the draft Renewables Obligation Order 2015.",
@@ -1408,7 +1466,8 @@
     "updated": "2015-07-22",
     "paragraphs": [
       "DECC has published the draft Renewables Obligation Order 2015 for a technical consultation. The changes in the draft legislation are intended to (i) consolidate and update the Renewables Obligation Order 2009 and (ii) introduce changes to biomass sustainability and reporting criteria and outstanding RO transition measures previously consulted on in 2013 and 2014. We intend to lay the draft Order in Parliament in Spring 2015 with a view, subject to parliamentary approval, to bringing the draft Order into force on 1 September 2015 (1 October 2015 for the changes to the biomass sustainability changes)."
-    ]
+    ],
+    "summary_source": "https://www.gov.uk/government/consultations/draft-renewables-obligation-order-2015"
   },
   {
     "area": "国际",
@@ -1434,7 +1493,8 @@
         "title": "The 7th Strategic Energy Plan (Outline)",
         "url": "https://www.enecho.meti.go.jp/en/category/others/basic_plan/pdf/7th_outline.pdf"
       }
-    ]
+    ],
+    "summary_source": "https://www.enecho.meti.go.jp/en/category/others/basic_plan/"
   },
   {
     "area": "国际",
@@ -1451,7 +1511,8 @@
     "title": "法国第三份能源多年期规划（PPE3）",
     "summary": "法国政府于2026年2月13日发布PPE3，作为2026—2035年能源战略，并衔接2050年碳中和路径。该页同时提供2019—2028年PPE文本及已失效的2016—2023年PPE。",
     "url": "https://www.ecologie.gouv.fr/politiques-publiques/programmations-pluriannuelles-lenergie-ppe",
-    "attachments": []
+    "attachments": [],
+    "summary_source": "https://www.ecologie.gouv.fr/politiques-publiques/programmations-pluriannuelles-lenergie-ppe"
   },
   {
     "area": "国际",
@@ -1468,7 +1529,8 @@
     "title": "加拿大清洁电力法规（Clean Electricity Regulations）",
     "summary": "法规于2024年12月最终确定。自2035年起，对几乎所有使用化石燃料、装机不低于25兆瓦且接入北美可靠性标准电网的发电机组设定二氧化碳排放限值，目标是到2050年实现净零电力系统。",
     "url": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/clean-electricity.html",
-    "attachments": []
+    "attachments": [],
+    "summary_source": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/clean-electricity.html"
   },
   {
     "area": "国际",
@@ -1485,6 +1547,7 @@
     "title": "澳大利亚容量投资计划（Capacity Investment Scheme）",
     "summary": "联邦收入承保机制，支持可再生能源发电与可调度清洁容量。官方说明目标为2030年电网可再生能源电力占比82%，并在2030年前新增40吉瓦容量，其中发电26吉瓦、可调度容量14吉瓦。招标安排延续至2027年。",
     "url": "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme",
-    "attachments": []
+    "attachments": [],
+    "summary_source": "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme"
   }
 ]

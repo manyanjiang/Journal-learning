@@ -2,6 +2,12 @@
 
 按发布日期倒序记录页面、阅读功能和数据来源的变化。点击每条记录中的提交编号，可以查看当次修改的文件和代码。日常新增论文见[文献日报](reports/)，完整记录见[提交历史](https://github.com/manyanjiang/Journal-learning/commits/main/)。
 
+## 2026-12-23 · 政策追踪数据复核
+
+- 分列发文机关和文号，修正通知收件单位、附件名称和图片说明被用作政策摘要的问题，并保留摘要出处。
+- 国际历史库只收录实施中和存量履约的政策。15 条记录补充官方效力依据、核验说明和日期。
+- 美国 45V 清洁氢生产税收抵免的正式规则与三份征求意见阶段文件可以从详情查看。
+
 ## 2026-12-21 · CEPE tracker 与国内外政策追踪上线
 
 [打开正式网站](https://manyanjiang.github.io/Journal-learning/) · [打开政策追踪](https://manyanjiang.github.io/Journal-learning/policy/) · [上线提交 41670c1](https://github.com/manyanjiang/Journal-learning/commit/41670c1)

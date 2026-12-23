@@ -1,8 +1,10 @@
 """Render the policy tracker page from domestic, international and historical records."""
 from __future__ import annotations
 
+from datetime import date
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = Path(__file__).with_name("policy.html")
@@ -11,6 +13,30 @@ SOURCES = [
     ROOT / "state/policy_intl.json",
     ROOT / "state/policy_history.json",
 ]
+HISTORY_STATUSES = {"实施中", "存量履约"}
+HISTORY_EVIDENCE_HOSTS = {
+    "ofgem.gov.uk", "gov.uk", "legislation.gov.uk", "ec.europa.eu", "eur-lex.europa.eu",
+    "irs.gov", "canada.ca", "cer.gov.au", "gesetze-im-internet.de", "meti.go.jp",
+}
+
+
+def history_eligible(row: dict) -> bool:
+    if (row.get("area") != "国际" or row.get("status") not in HISTORY_STATUSES
+            or row.get("kind") in {"征求意见稿", "征求意见", "新闻报道", "官方报道"}
+            or not row.get("history") or not (row.get("evidence_note") or "").strip()):
+        return False
+    try:
+        evidence = urlsplit(row.get("evidence") or "")
+        verified = date.fromisoformat(row.get("verified") or "")
+    except ValueError:
+        return False
+    host = evidence.hostname or ""
+    return (
+        date(2015, 1, 1) <= verified <= date.today()
+        and evidence.scheme == "https" and evidence.username is None and evidence.password is None
+        and bool(evidence.path.strip("/"))
+        and any(host == domain or host.endswith("." + domain) for domain in HISTORY_EVIDENCE_HOSTS)
+    )
 
 
 def load_rows() -> list[dict]:
@@ -22,11 +48,13 @@ def load_rows() -> list[dict]:
             url = row.get("url")
             if not url:
                 continue
+            row["history_eligible"] = path == SOURCES[-1] and history_eligible(row)
+            row.setdefault("summary_source", url if row.get("summary") else "")
+            row.pop("field_reviewed", None)
             previous = rows.get(url)
             if previous:
                 topics = list(dict.fromkeys((previous.get("topics") or []) + (row.get("topics") or [])))
-                merged = {**previous, **row, "topics": topics}
-                rows[url] = merged
+                rows[url] = {**previous, **row, "topics": topics}
             else:
                 rows[url] = row
     return sorted(rows.values(), key=lambda r: (r.get("date") or "", r.get("title") or ""), reverse=True)
@@ -43,5 +71,5 @@ def render(out_path: Path) -> Path:
 
 
 if __name__ == "__main__":
-    target = ROOT / "docs/preview/policy/index.html"
+    target = ROOT / "docs/policy/index.html"
     print(render(target), "records", len(load_rows()))

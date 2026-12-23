@@ -28,7 +28,6 @@ function store(r,patch){
  personal[key(r)]={...record(r),...patch}
  try{localStorage.setItem('cepe-policy-library-v1',JSON.stringify(personal));return true}catch{return false}
 }
-function historyEligible(r){return r.area==='国际'&&list(r.history).length&&r.verified&&safe(r.evidence)&&!['待核验','已废止','已到期'].includes(r.status)}
 function choose(next,scope='all'){
  area=next;view=scope;controls={};limit=24;el('q').value=''
  history.replaceState(null,'',location.pathname+(scope==='history'?'#history':next==='国际'?'#international':next==='国内'?'#domestic':''))
@@ -37,7 +36,7 @@ function choose(next,scope='all'){
 function render(){
  const foreign=area==='国际'
  const base=area==='全部'?rows:rows.filter(r=>r.area===area)
- const collections=[['all',area==='全部'?'全部政策文件':'全部'+area+'文件',base],...(area!=='国内'?[['history','在实施的历史政策',base.filter(historyEligible)]]:[]),['saved','我的收藏',base.filter(r=>record(r).saved)],['read','已读',base.filter(r=>record(r).read)]]
+ const collections=[['all',area==='全部'?'全部政策文件':'全部'+area+'文件',base],...(area!=='国内'?[['history','在实施的历史政策',base.filter(r=>r.history_eligible)]]:[]),['saved','我的收藏',base.filter(r=>record(r).saved)],['read','已读',base.filter(r=>record(r).read)]]
  const current=collections.find(c=>c[0]===view)||collections[0]
  el('allArea').className=area==='全部'?'active':'';el('cn').className=area==='国内'?'active':'';el('intl').className=foreign?'active':''
  el('cardView').className=layout==='card'?'active':'';el('listView').className=layout==='list'?'active':''
@@ -54,18 +53,21 @@ function render(){
   select.onchange=()=>{controls[field]=select.value;limit=24;render()};el('filters').append(select)
  }
  const query=el('q').value.trim().toLowerCase()
- const matches=pool.filter(r=>Object.entries(controls).every(([k,v])=>!v||list(r[k]).includes(v))&&[r.title,r.issuer,r.summary,r.region,r.topics,r.tool,r.doc_no,r.number].join(' ').toLowerCase().includes(query))
+ const matches=pool.filter(r=>Object.entries(controls).every(([k,v])=>!v||list(r[k]).includes(v))&&[r.title,r.issuer,r.summary,r.region,r.topics,r.tool,r.doc_no,r.number,r.policy_group].join(' ').toLowerCase().includes(query))
  el('count').textContent=matches.length+' 份文件'
  el('grid').className='grid'+(layout==='list'?' list':'')
- el('grid').innerHTML=matches.slice(0,limit).map(r=>`<article class="card" data-i="${rows.indexOf(r)}"><div class="meta"><b>${esc(r.region)}</b> · ${esc(r.kind)} <span class="status">${esc(r.status)}</span>${record(r).saved?' ★':''}${record(r).read?' · 已读':''}</div><h3><button>${esc(r.title)}</button></h3><p>${esc((r.summary||'').slice(0,180))}</p><div class="bottom"><div class="tags">${[...new Set([...list(r.topics),...list(r.tool)])].filter(Boolean).map(t=>'<span>'+esc(t)+'</span>').join('')}</div><small>${esc(r.issuer)} · ${esc(r.date)}${r.doc_no?' · '+esc(r.doc_no):''}</small></div></article>`).join('')||'<div class="empty">当前筛选下暂无文件。</div>'
+ el('grid').innerHTML=matches.slice(0,limit).map(r=>`<article class="card" data-i="${rows.indexOf(r)}"><div class="meta"><b>${esc(r.region)}</b> · ${esc(r.kind)} <span class="status">${esc(r.status)}</span>${record(r).saved?' ★':''}${record(r).read?' · 已读':''}</div><h3><button>${esc(r.title)}</button></h3><p>${esc((r.summary||'摘要待核验').slice(0,180))}</p><div class="bottom"><div class="tags">${[...new Set([...list(r.topics),...list(r.tool)])].filter(Boolean).map(t=>'<span>'+esc(t)+'</span>').join('')}</div><small>${[r.issuer||'发文机关待核验',r.date,r.doc_no].filter(Boolean).map(esc).join(' · ')}</small></div></article>`).join('')||'<div class="empty">当前筛选下暂无文件。</div>'
  el('grid').querySelectorAll('article').forEach(card=>card.onclick=()=>openRow(rows[Number(card.dataset.i)]))
  if(matches.length>limit){const more=document.createElement('button');more.textContent='查看更多 ↓';more.onclick=()=>{limit+=24;render()};el('grid').append(more)}
 }
 function openRow(r){
  const dlg=el('dlg'),body=list(r.body||r.paragraphs).join('\n\n')
  const sources=[link(r.url,'官方原文'),...list(r.attachments).map(a=>link(a.url,a.title||'附件'))]
- dlg.innerHTML=`<button aria-label="关闭" onclick="this.closest('dialog').close()">×</button><small>${esc(r.region)} · ${esc(r.kind)} · ${esc(r.status)}</small><h2>${esc(r.title)}</h2><p>${esc(r.issuer)}　${esc(r.date)}</p><p>${esc(r.summary)}</p><div class="links">${sources.join('')}</div>`+
- (r.history?.length?'<h3>实施沿革</h3><ul>'+list(r.history).map(v=>'<li>'+esc(v)+'</li>').join('')+'</ul><p>核验 '+esc(r.verified)+'</p>'+link(r.evidence,'实施状态依据'):'')+
+ if(r.summary_source&&r.summary_source!==r.url) sources.push(link(r.summary_source,'摘要来源'))
+ const versions=r.policy_group?rows.filter(v=>v.policy_group===r.policy_group):[]
+ dlg.innerHTML=`<button aria-label="关闭" onclick="this.closest('dialog').close()">×</button><small>${esc(r.region)} · ${esc(r.kind)} · ${esc(r.status)}</small><h2>${esc(r.title)}</h2><p>发文机关 ${esc(r.issuer||'待核验')}</p>${r.date?'<p>'+ (r.history?.length?'记录日期 ':'发布日期 ')+esc(r.date)+'</p>':''}${r.effective_date?'<p>实施日期 '+esc(r.effective_date)+'</p>':''}${r.doc_no?'<p>文号 '+esc(r.doc_no)+'</p>':''}<p>${esc(r.summary||'摘要待核验')}</p><div class="links">${sources.join('')}</div>`+
+ (r.history?.length?'<h3>实施沿革</h3><ul>'+list(r.history).map(v=>'<li>'+esc(v)+'</li>').join('')+'</ul><p>'+esc(r.evidence_note)+'</p><p>核验日期 '+esc(r.verified)+'</p>'+link(r.evidence,'实施状态依据'):'')+
+ (versions.length>1?'<h3>相关版本</h3><ul>'+versions.map(v=>'<li>'+esc(v.date)+' '+(v===r?esc(v.version_label)+'（当前文件）':link(v.url,v.version_label))+'</li>').join('')+'</ul>':'')+
  (list(r.params).length?'<h3>可追溯参数</h3><table class="params">'+list(r.params).map(p=>'<tr><td>'+esc(p.name)+'</td><td>'+esc(p.value)+'<br><small>'+esc(p.source||'')+'</small></td></tr>').join('')+'</table>':'')+
  (body?'<h3>收录正文</h3><details><summary>展开阅读</summary><p class="sourceText">'+esc(body)+'</p></details>':'')+
  '<h3>阅读记录</h3><button class="saveBtn" id="fav"></button> <button class="saveBtn" id="readBtn"></button><h3><label for="policyNote">我的笔记</label></h3><textarea id="policyNote"></textarea><small id="noteHint">保存在此浏览器</small>'

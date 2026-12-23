@@ -5,6 +5,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
@@ -25,10 +26,10 @@ SEEDS = [
  ("日本","经济产业省资源能源厅",PLAN,"国家能源规划","正式文件","日本战略能源计划：历次规划与第七次规划正文","https://www.enecho.meti.go.jp/en/category/others/basic_plan/"),
  ("加拿大","加拿大政府",SYSTEM,"排放标准","官方解读","加拿大清洁电力法规与清洁电力转型","https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/clean-electricity.html"),
  ("澳大利亚","DCCEEW",SYSTEM,"收入保障","执行文件","容量投资计划：项目和招标进展","https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme/progress-projects-tenders"),
- ("德国","德国联邦法律数据库",POWER,"可再生能源支持","正式文件","德国可再生能源法（EEG）合并文本","https://www.gesetze-im-internet.de/eeg_2014/BJNR106610014.html"),
+ ("德国","",POWER,"可再生能源支持","正式文件","德国可再生能源法（EEG）合并文本","https://www.gesetze-im-internet.de/eeg_2014/BJNR106610014.html"),
  ("法国","法国生态转型主管部门",PLAN,"能源规划","正式文件","法国能源多年期规划（PPE）及附件","https://www.ecologie.gouv.fr/politiques-publiques/programmations-pluriannuelles-lenergie-ppe"),
  ("印度","新能源和可再生能源部",H2,"国家产业计划","官方指南","印度国家绿色氢能任务","https://nghm.mnre.gov.in/overviews?language=en"),
- ("韩国","韩国政府门户 Korea.net","核能与核电","电力规划","官方解读","韩国第十一次电力供需基本计划：两座核电站建设安排","https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406"),
+ ("韩国","韩国文化体育观光部（Korea.net）","核能与核电","电力规划","官方报道","韩国第十一次电力供需基本计划：两座核电站建设安排","https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406","2026-01-27"),
  ("美国","美国国税局",CCUS,"税收抵免","官方指南","碳氧化物封存税收抵免（45Q）","https://www.irs.gov/credits-deductions/credit-for-carbon-oxide-sequestration"),
 ]
 UK_TERMS = [
@@ -58,20 +59,66 @@ def text(value):
 
 
 def record(region,issuer,topic,tool,kind,title,url,stamp="",summary=""):
+    summary = text(summary)
     return dict(area="国际",region=region,issuer=issuer,topics=[topic],tool=tool,kind=kind,
                 status="征求意见" if kind=="征求意见稿" else "已发布",
-                date=stamp,title=title,summary=text(summary),url=url,attachments=[])
+                date=stamp,title=title,summary=summary,summary_source=url if summary else "",
+                url=url,attachments=[])
+
+
+class Prose(HTMLParser):
+    excluded_tags = {"figure", "figcaption", "aside", "nav", "footer", "header", "script", "style", "noscript"}
+    void_tags = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+    excluded_classes = re.compile(r"caption|(?:photo|image)[-_ ]credit|breadcrumb|related[-_ ]|cookie|attachments?", re.I)
+
+    def __init__(self):
+        super().__init__()
+        self.ignored = []
+        self.paragraphs = []
+        self.current = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        label = " ".join(attrs.get(key) or "" for key in ("class", "id"))
+        if self.ignored or tag in self.excluded_tags or self.excluded_classes.search(label):
+            if tag not in self.void_tags:
+                self.ignored.append(tag)
+            return
+        if tag == "p":
+            self.handle_endtag("p")
+            self.current = []
+        elif tag == "br" and self.current is not None:
+            self.current.append(" ")
+
+    def handle_endtag(self, tag):
+        if self.ignored:
+            if tag == self.ignored[-1]:
+                self.ignored.pop()
+            return
+        if tag == "p" and self.current is not None:
+            self.paragraphs.append(" ".join("".join(self.current).split()))
+            self.current = None
+
+    def handle_data(self, data):
+        if not self.ignored and self.current is not None:
+            self.current.append(data)
 
 
 def extract(row, html):
     html = re.sub(r"<(script|style|nav|footer|header)\b[^>]*>.*?</\1>", "", html, flags=re.I|re.S)
     main = re.search(r"<main\b[^>]*>(.*?)</main>",html,re.I|re.S)
     fragment = main[1] if main else html
-    pars = [text(p) for p in re.findall(r"<p\b[^>]*>(.*?)</p>",fragment,re.I|re.S)]
-    pars = [p for p in pars if len(p)>65 and not re.search(r"cookie|javascript|browser does not|skip to|your feedback|enable JavaScript",p,re.I)]
+    prose = Prose()
+    prose.feed(fragment)
+    prose.close()
+    prose.handle_endtag("p")
+    pars = [p for p in prose.paragraphs if len(p)>65 and not re.search(
+        r"cookie|javascript|browser does not|skip to|your feedback|\bshown (?:are|is)\b|^(?:photo|image)[: ]|\.(?:pdf|docx?|xlsx?)$", p, re.I)]
     if pars:
         row["paragraphs"]=list(dict.fromkeys(pars))[:8]
-        if not row["summary"]:row["summary"]=pars[0][:650]
+        if not row["summary"]:
+            row["summary"]=pars[0][:650]
+            row["summary_source"]=row["url"]
     for href, label in re.findall(r'<a\b[^>]*?href=["\']([^"\']+)["\'][^>]*>(.*?)</a>',fragment,re.I|re.S):
         url=urljoin(row["url"],unescape(href)); path=urlsplit(url).path
         if url.startswith(("http://","https://")) and re.search(r"\.(pdf|docx?|xlsx?|csv)$",path,re.I):
@@ -86,10 +133,6 @@ def seeded(args):
     if "access denied" in html[:300].lower() or "just a moment" in html[:500].lower():
         raise ValueError("source blocked")
     extract(row,html)
-    if not row.get("paragraphs") and not row["attachments"] and not row.get("summary"):
-        row["summary"]=row["title"]
-    if not row.get("date"):
-        row["date"]=str(date.today())
     return [row]
 
 
@@ -107,8 +150,8 @@ def uk(args):
             d=json.loads(get(UK+"/api/content"+urlsplit(url).path))
             details=d.get("details",{});stamp=(d.get("first_published_at") or x.get("public_timestamp") or "")[:10]
             if not stamp or stamp<"2015" or stamp>str(date.today()):continue
-            kind="征求意见稿" if d.get("document_type") in {"open_consultation","closed_consultation"} else "官方指南" if "guid" in d.get("document_type","") else "执行文件"
-            row=record("英国","、".join(o["title"] for o in x.get("organisations",[]) if o.get("title")) or "英国政府",topic,tool,kind,title,url,stamp,d.get("description") or x.get("description"))
+            kind="征求意见稿" if fmt == "consultation" or d.get("document_type") in {"open_consultation","closed_consultation"} else "官方指南" if "guid" in d.get("document_type","") else "执行文件"
+            row=record("英国","、".join(o["title"] for o in x.get("organisations",[]) if o.get("title")),topic,tool,kind,title,url,stamp,d.get("description") or x.get("description"))
             row["updated"]=(d.get("public_updated_at") or "")[:10]
             for a in details.get("attachments") or []:
                 if str(a.get("url","")).startswith("https://"):row["attachments"].append({"title":a.get("title") or "官方附件","url":a["url"]})
@@ -128,7 +171,7 @@ def us(args):
         if not re.search(r"sequestration|clean hydrogen|clean electricity|energy credit",x["title"],re.I):continue
         if not any("revenue service" in a["name"].lower() or "treasury" in a["name"].lower() for a in x["agencies"]):continue
         row=record("美国","、".join(a["name"] for a in x["agencies"]),topic,"税收抵免","征求意见稿" if x["type"]=="Proposed Rule" else "正式文件",x["title"],x["html_url"],x["publication_date"],x["abstract"])
-        row["documentNumber"]=x["document_number"]
+        row["doc_no"]=x["document_number"]
         if x["pdf_url"]:row["attachments"].append(dict(title="Federal Register 官方文件 PDF",url=x["pdf_url"]))
         rows.append(row)
         if len(rows)>=10:break
@@ -147,7 +190,12 @@ def main():
         for group in pool.map(run,tasks):
             for row in group:
                 if row["url"] in rows:
-                    row["topics"]=list(dict.fromkeys(rows[row["url"]]["topics"]+row["topics"]))
+                    previous = rows[row["url"]]
+                    row["topics"]=list(dict.fromkeys(previous["topics"]+row["topics"]))
+                    for key in ("issuer", "summary", "summary_source", "date"):
+                        if previous.get(key) and (previous.get("field_reviewed") or not row[key]):
+                            row[key]=previous[key]
+                    row={**previous, **row}
                 rows[row["url"]]=row
     if rows:
         tmp=OUT.with_suffix(".tmp")

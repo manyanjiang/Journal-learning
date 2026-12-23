@@ -103,7 +103,7 @@ CURATED = [
         "status": "已发布",
         "date": "2021-10-26",
         "title": "国务院关于印发2030年前碳达峰行动方案的通知",
-        "summary": "国发〔2021〕23号。部署能源绿色低碳转型等碳达峰十大行动，明确2025、2030年非化石能源消费比重和单位GDP二氧化碳排放下降目标。",
+        "summary": "部署能源绿色低碳转型等碳达峰十大行动，明确2025年、2030年非化石能源消费比重和单位GDP二氧化碳排放下降目标。",
         "url": "https://www.gov.cn/zhengce/zhengceku/2021-10/26/content_5644984.htm",
         "attachments": [],
         "doc_no": "国发〔2021〕23号",
@@ -116,7 +116,7 @@ def tidy_cn() -> None:
     rows = json.loads(CN.read_text(encoding="utf-8"))
     by_url = {row["url"]: row for row in rows}
     for row in CURATED:
-        by_url[row["url"]] = row
+        by_url[row["url"]] = {**by_url.get(row["url"], {}), **row}
     cleaned = []
     seen_titles = set()
     for row in sorted(by_url.values(), key=lambda r: (r.get("date") or "", r.get("title") or ""), reverse=True):
