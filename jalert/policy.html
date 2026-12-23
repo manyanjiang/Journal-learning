@@ -83,6 +83,11 @@ textarea{width:100%;min-height:78px;border:1px solid var(--line);border-radius:7
 .sourceText{white-space:pre-line;color:#475b51}
 .params{width:100%;border-collapse:collapse;font-size:13px}
 .params td{border-top:1px solid var(--line);padding:5px 4px;vertical-align:top}
+.reading{margin-top:16px}.reading .tools{margin-bottom:12px}.reading .tools button,.reading form button{border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 10px}
+.reading-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.reading h2{font-size:18px;margin-bottom:8px}
+.reading article,.reading form{background:white;border:1px solid var(--line);border-radius:9px;padding:12px;margin-bottom:8px;overflow-wrap:anywhere}
+.reading article p{white-space:pre-wrap}.reading article small{display:block}.reading form label{display:block;margin-bottom:6px}.reading form input{display:block;width:100%}
+@media(max-width:720px){.reading-grid{grid-template-columns:1fr}}
 @media(max-width:950px){.grid{grid-template-columns:1fr}}
 @media(max-width:780px){
  .bar{height:auto;min-height:76px;flex-wrap:wrap;gap:8px;padding-top:12px}.brand{flex:1;gap:6px}.brand svg{display:none}
@@ -103,8 +108,8 @@ textarea{width:100%;min-height:78px;border:1px solid var(--line);border-radius:7
 <header><div class="bar"><a class="brand" href="../"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#386456"/><path d="M8 11q7 0 12 4 5-4 12-4v17q-7 0-12 3-5-3-12-3zM20 15v16" stroke="#fff" stroke-width="2" fill="none"/></svg><span class="brandtype"><b><em>Jane</em>气候能源政策经济文献追踪</b><small>CEPE tracker</small></span></a><nav aria-label="主导航"><a href="../">文献阅读</a><a href="../#ai">AI 观察</a><strong aria-current="page">国内外政策追踪</strong></nav><label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="搜索政策" placeholder="搜索政策、机构或文号"></label></div></header>
 <main>
  <h1>国内外政策追踪</h1>
- <div class="segment areas" role="group" aria-label="政策地区"><button data-area="全部" id="allArea">全部政策</button><button data-area="国内" id="cn">国内政策</button><button data-area="国际" id="intl">国际政策</button></div>
- <div class="wrap">
+ <div class="segment areas" role="group" aria-label="政策与阅读记录"><button data-area="全部" id="allArea">全部政策</button><button data-area="国内" id="cn">国内政策</button><button data-area="国际" id="intl">国际政策</button><button id="readingTab" aria-pressed="false">阅读记录</button></div>
+ <div class="wrap" id="policyBrowse">
   <aside aria-label="浏览范围与筛选">
    <div class="segment" id="side" role="group" aria-label="浏览范围">
     <button data-view="all">文件 <small></small></button><button data-view="history">机制沿革 <small></small></button><button data-view="saved">收藏 <small></small></button><button data-view="read">已读 <small></small></button>
@@ -118,6 +123,17 @@ textarea{width:100%;min-height:78px;border:1px solid var(--line);border-radius:7
    <p class="hint" id="hint" hidden></p><div class="grid" id="grid"></div>
   </section>
  </div>
+ <section class="reading" id="reading" hidden>
+  <div class="tools"><button id="backupJson">备份 JSON</button><button id="restoreJson">恢复 JSON</button><button id="exportMd">导出 Markdown</button><input id="backupFile" type="file" accept=".json,application/json" hidden></div>
+  <p class="hint" id="readingStatus" role="status"></p>
+  <div class="reading-grid">
+   <section><h2>政策笔记</h2><div id="readingNotes"></div></section>
+   <section><h2>即时想法</h2><form id="thoughtForm"><label>想法<textarea id="thoughtText" required></textarea></label><label>关联政策（选填）<input id="thoughtPolicy" list="readingPolicies"></label><button>保存想法</button><button id="cancelThought" type="button" hidden>取消编辑</button></form><div id="readingThoughts"></div></section>
+  </div>
+  <h2>政策关联</h2>
+  <form id="relationForm"><label>来源政策<input id="relationFrom" list="readingPolicies" required></label><label>关联政策<input id="relationTo" list="readingPolicies" required></label><label>关系说明<input id="relationLabel" placeholder="例如：地方落实" required></label><button>添加关联</button></form>
+  <datalist id="readingPolicies"></datalist><div id="readingRelations"></div>
+ </section>
 </main><dialog id="dlg" aria-labelledby="policyTitle"></dialog>
 <script type="application/json" id="policyData">__POLICIES__</script>
 <script>
@@ -137,8 +153,8 @@ try{
 const key=r=>r.url
 const record=r=>personal[key(r)]||{}
 function store(r,patch){
- personal[key(r)]={...record(r),...patch}
- try{localStorage.setItem('cepe-policy-library-v1',JSON.stringify(personal));return true}catch{return false}
+ const next={...personal,[key(r)]:{...record(r),...patch},[readingKey]:{...readingData(),dirty:true}}
+ try{localStorage.setItem('cepe-policy-library-v1',JSON.stringify(next));personal=next;return true}catch{return false}
 }
 const pressed=(button,on)=>{
  button.classList.toggle('active',on)
@@ -149,6 +165,7 @@ function collections(){
  return {all:base,history:base.filter(r=>r.history_eligible),saved:base.filter(r=>record(r).saved),read:base.filter(r=>record(r).read)}
 }
 function choose(next,scope='all'){
+ el('reading').hidden=true;el('policyBrowse').hidden=false;pressed(el('readingTab'),false)
  area=scope==='history'?'国际':next
  view=scope;controls={};limit=24
  history.replaceState(null,'',location.pathname+location.search+(scope==='history'?'#history':area==='国际'?'#international':area==='国内'?'#domestic':''))
@@ -195,14 +212,16 @@ function openRow(r){
  const sources=[link(r.url,'官方原文'),...list(r.attachments).map(a=>link(a.url,a.title||'附件'))]
  if(r.summary_source&&r.summary_source!==r.url) sources.push(link(r.summary_source,'摘要来源'))
  const versions=r.policy_group?rows.filter(v=>v.policy_group===r.policy_group):[]
+ const related=readingData().relations.filter(v=>v.from===r.url||v.to===r.url)
  dlg.innerHTML=`<button class="close" aria-label="关闭" onclick="this.closest('dialog').close()">×</button><small>${esc(r.region)} · ${esc(r.kind)} · ${esc(r.status)}</small><h2 id="policyTitle">${esc(r.title)}</h2><p>发文机关 ${esc(r.issuer||'待核验')}</p>${r.date?'<p>'+ (r.history?.length?'记录日期 ':'发布日期 ')+esc(r.date)+'</p>':''}${r.effective_date?'<p>实施日期 '+esc(r.effective_date)+'</p>':''}${r.doc_no?'<p>文号 '+esc(r.doc_no)+'</p>':''}<p class="summary">${esc(r.summary||'摘要待核验')}</p><div class="links">${sources.join('')}</div>`+
  (r.history?.length?'<h3>实施沿革</h3><ul>'+list(r.history).map(v=>'<li>'+esc(v)+'</li>').join('')+'</ul><p>'+esc(r.evidence_note)+'</p><p>核验日期 '+esc(r.verified)+'</p>'+link(r.evidence,'实施状态依据'):'')+
  (versions.length>1?'<h3>相关版本</h3><ul>'+versions.map(v=>'<li>'+esc(v.date)+' '+(v===r?esc(v.version_label)+'（当前文件）':link(v.url,v.version_label))+'</li>').join('')+'</ul>':'')+
+ (related.length?'<h3>我的政策关联</h3>'+related.map(v=>'<p>'+esc(v.label)+' · '+policyReference(v.from===r.url?v.to:v.from)+'</p>').join(''):'')+
  (list(r.params).length?'<h3>可追溯参数</h3><table class="params">'+list(r.params).map(p=>'<tr><td>'+esc(p.name)+'</td><td>'+esc(p.value)+'<br><small>'+esc(p.source||'')+'</small></td></tr>').join('')+'</table>':'')+
  (body?'<h3>收录正文</h3><details><summary>展开阅读</summary><p class="sourceText">'+esc(body)+'</p></details>':'')+
  '<h3>阅读记录</h3><button class="saveBtn" id="fav"></button> <button class="saveBtn" id="readBtn"></button><h3><label for="policyNote">我的笔记</label></h3><textarea id="policyNote"></textarea><small id="noteHint">保存在此浏览器</small>'
  for(const [id,field,yes,no] of [['fav','saved','取消收藏','收藏政策'],['readBtn','read','标为待读','标为已读']]){
-  const b=el(id);b.textContent=record(r)[field]?yes:no;b.onclick=()=>{store(r,{[field]:!record(r)[field]});b.textContent=record(r)[field]?yes:no;render()}
+  const b=el(id);b.textContent=record(r)[field]?yes:no;b.onclick=()=>{store(r,{[field]:!record(r)[field]});b.textContent=record(r)[field]?yes:no;if(el('reading').hidden)render()}
  }
  el('policyNote').value=record(r).note||'';el('policyNote').oninput=e=>el('noteHint').textContent=store(r,{note:e.target.value})?'已保存到此浏览器':'浏览器存储不可用'
  dlg.showModal()
@@ -220,5 +239,132 @@ el('order').onchange=e=>{order=e.target.value;limit=24;preference('cepe-policy-o
 el('filterPanel').open=!matchMedia('(max-width: 720px)').matches
 el('clearFilters').onclick=()=>{controls={};limit=24;buildFilters(collections()[view]);render();el('filterSummary').focus()}
 el('q').oninput=()=>{limit=24;render()}
-choose(location.hash==='#history'||location.hash==='#international'?'国际':location.hash==='#domestic'?'国内':'全部',location.hash==='#history'?'history':'all')
+const readingKey='__reading'
+let editingThought=''
+function readingData(){return personal[readingKey]||{thoughts:[],relations:[],backedUp:''}}
+function saveReading(next){
+ try{localStorage.setItem('cepe-policy-library-v1',JSON.stringify(next));personal=next;return true}
+ catch{el('readingStatus').textContent='保存失败。请检查浏览器存储空间。';return false}
+}
+const byUrl=new Map(rows.map(r=>[r.url,r]))
+const policyOptions=new Map(rows.map((r,i)=>[`${r.title} · ${r.region} · ${i+1}`,r.url]))
+el('readingPolicies').innerHTML=[...policyOptions.keys()].map(title=>`<option value="${esc(title)}"></option>`).join('')
+function policyReference(url){return url?link(url,byUrl.get(url)?.title||url):''}
+function noteEntries(){return Object.entries(personal).filter(([url,r])=>safe(url)&&r?.note?.trim())}
+function renderReading(){
+ const {thoughts,relations,backedUp,dirty}=readingData()
+ const query=el('q').value.trim().toLowerCase()
+ const matches=(...parts)=>parts.join(' ').toLowerCase().includes(query)
+ const title=url=>byUrl.get(url)?.title||url||''
+ el('readingStatus').textContent='仅保存在此浏览器。'+(backedUp?'上次导出 JSON '+new Date(backedUp).toLocaleString()+'。'+(dirty?'此后有更新。':''):'尚未导出 JSON 备份。')
+ el('readingNotes').innerHTML=noteEntries().filter(([u,r])=>matches(title(u),r.note)).map(([u,r])=>`<article><p>${esc(r.note)}</p><small>${policyReference(u)}</small>${byUrl.has(u)?`<button data-note="${esc(u)}">打开笔记</button>`:''}</article>`).join('')||'<p class="hint">暂无匹配笔记。</p>'
+ el('readingThoughts').innerHTML=thoughts.filter(t=>matches(t.text,title(t.policy))).map(t=>`<article><p>${esc(t.text)}</p><small>${policyReference(t.policy)}</small><button data-edit="${esc(t.id)}">编辑</button><button data-delete="${esc(t.id)}">删除</button></article>`).join('')||'<p class="hint">暂无匹配想法。</p>'
+ el('readingRelations').innerHTML=relations.filter(r=>matches(title(r.from),title(r.to),r.label)).map(r=>`<article>${policyReference(r.from)} → ${policyReference(r.to)} <small>${esc(r.label)}</small><button data-unlink="${esc(r.id)}">移除关联</button></article>`).join('')||'<p class="hint">暂无匹配关联。</p>'
+}
+function updateReading(patch){
+ if(!saveReading({...personal,[readingKey]:{...readingData(),dirty:true,...patch}}))return false
+ renderReading();return true
+}
+function openReading(){
+ el('reading').hidden=false;el('policyBrowse').hidden=true;pressed(el('readingTab'),true)
+ document.querySelectorAll('[data-area]').forEach(b=>pressed(b,false))
+ history.replaceState(null,'',location.pathname+location.search+'#reading')
+ renderReading()
+}
+function clearThought(){editingThought='';el('thoughtForm').reset();el('cancelThought').hidden=true}
+el('readingTab').onclick=openReading
+el('cancelThought').onclick=clearThought
+el('thoughtForm').onsubmit=e=>{
+ e.preventDefault()
+ const text=el('thoughtText').value.trim(), input=el('thoughtPolicy').value
+ const policy=policyOptions.get(input)||''
+ if(!text||input&&!policy){el('readingStatus').textContent='请输入想法，并从候选列表选择关联政策。';return}
+ const item={id:editingThought||crypto.randomUUID(),text,policy}
+ if(updateReading({thoughts:[item,...readingData().thoughts.filter(t=>t.id!==item.id)]}))clearThought()
+}
+el('relationForm').onsubmit=e=>{
+ e.preventDefault()
+ const from=policyOptions.get(el('relationFrom').value),to=policyOptions.get(el('relationTo').value),label=el('relationLabel').value.trim()
+ const {relations}=readingData()
+ if(!from||!to||from===to||!label||relations.some(r=>r.from===from&&r.to===to&&r.label===label)){
+  el('readingStatus').textContent='请选择两份不同的政策，填写尚未添加的关系。';return
+ }
+ if(updateReading({relations:[{id:crypto.randomUUID(),from,to,label},...relations]}))el('relationForm').reset()
+}
+el('reading').onclick=e=>{
+ const {note,edit,delete:remove,unlink}=e.target.dataset
+ if(note&&byUrl.has(note))openRow(byUrl.get(note))
+ if(edit){
+  const t=readingData().thoughts.find(item=>item.id===edit)
+  if(t){editingThought=edit;el('thoughtText').value=t.text;el('thoughtPolicy').value=[...policyOptions].find(([,u])=>u===t.policy)?.[0]||'';el('cancelThought').hidden=false;el('thoughtText').focus()}
+ }
+ if(remove&&confirm('删除这条想法？')){
+  if(updateReading({thoughts:readingData().thoughts.filter(t=>t.id!==remove)})&&editingThought===remove)clearThought()
+ }
+ if(unlink&&confirm('移除这条政策关联？'))updateReading({relations:readingData().relations.filter(r=>r.id!==unlink)})
+}
+el('dlg').addEventListener('close',()=>{if(!el('reading').hidden)renderReading()})
+function download(name,content,type){
+ const url=URL.createObjectURL(new Blob([content],{type}))
+ const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+}
+const fileDate=()=>new Date().toISOString().slice(0,10)
+function readingBackup(){
+ return {version:1,records:Object.fromEntries(Object.entries(personal).filter(([url])=>safe(url))),thoughts:readingData().thoughts,relations:readingData().relations}
+}
+el('backupJson').onclick=()=>{
+ download(`政策阅读记录-${fileDate()}.json`,JSON.stringify(readingBackup(),null,2),'application/json')
+ updateReading({backedUp:new Date().toISOString(),dirty:false})
+}
+el('restoreJson').onclick=()=>el('backupFile').click()
+function mergeBackup(data){
+ const validUrl=url=>typeof url==='string'&&safe(url)
+ const isText=v=>typeof v==='string'
+ if(data?.version!==1||!data.records||Array.isArray(data.records)||typeof data.records!=='object'||!Array.isArray(data.thoughts)||!Array.isArray(data.relations))throw Error()
+ const entries=Object.entries(data.records)
+ if(entries.some(([u,r])=>!validUrl(u)||!r||typeof r!=='object'||(r.note!==undefined&&!isText(r.note))||(r.saved!==undefined&&typeof r.saved!=='boolean')||(r.read!==undefined&&typeof r.read!=='boolean')))throw Error()
+ if(data.thoughts.some(t=>!t||!isText(t.id)||!t.id||!isText(t.text)||!t.text.trim()||!(t.policy===''||validUrl(t.policy))))throw Error()
+ if(data.relations.some(r=>!r||!isText(r.id)||!r.id||!validUrl(r.from)||!validUrl(r.to)||r.from===r.to||!isText(r.label)||!r.label.trim()))throw Error()
+ let conflicts=0,added=0
+ const next={...personal}
+ for(const [url,r] of entries){
+  const current=next[url]||{}, restored={...current}
+  for(const field of ['note','saved','read']){
+   if(r[field]===undefined)continue
+   if(current[field]!==undefined&&current[field]!==''&&current[field]!==r[field])conflicts++
+   else if(current[field]!==r[field]){restored[field]=r[field];added++}
+  }
+  next[url]=restored
+ }
+ function mergeItems(current,incoming,fields){
+  const merged=new Map(current.map(r=>[r.id,r]))
+  for(const item of incoming){
+   const clean=Object.fromEntries(fields.map(f=>[f,item[f]])), old=merged.get(item.id)
+   if(old){if(fields.some(f=>old[f]!==clean[f]))conflicts++}
+   else{merged.set(item.id,clean);added++}
+  }
+  return [...merged.values()]
+ }
+ const current=readingData()
+ next[readingKey]={...current,dirty:true,thoughts:mergeItems(current.thoughts,data.thoughts,['id','text','policy']),relations:mergeItems(current.relations,data.relations,['id','from','to','label'])}
+ return {next,added,conflicts}
+}
+el('backupFile').onchange=async e=>{
+ const file=e.target.files[0];e.target.value='';if(!file)return
+ try{
+  const {next,added,conflicts}=mergeBackup(JSON.parse(await file.text()))
+  if(confirm(`将合并 ${added} 个新字段或条目，保留 ${conflicts} 处本机冲突内容。继续恢复？`)&&saveReading(next)){
+   clearThought();renderReading();el('readingStatus').textContent=`恢复完成。已合并 ${added} 个新字段或条目。`
+  }
+ }catch{el('readingStatus').textContent='无法读取备份。请选择有效的政策阅读记录 JSON 文件。'}
+}
+el('exportMd').onclick=()=>{
+ const ref=u=>u?`[${(byUrl.get(u)?.title||u).replace(/[\[\]]/g,'\\$&')}](<${encodeURI(u)}>)`:''
+ const {thoughts,relations}=readingData()
+ const lines=['# 政策阅读记录','## 政策笔记',...noteEntries().map(([u,r])=>r.note+'\n\n来源 '+ref(u)),'## 即时想法',...thoughts.map(t=>t.text+(t.policy?'\n\n关联 '+ref(t.policy):'')),'## 政策关联',...relations.map(r=>'- '+ref(r.from)+' → '+ref(r.to)+' '+r.label)]
+ download(`政策阅读记录-${fileDate()}.md`,lines.join('\n\n')+'\n','text/markdown;charset=utf-8')
+}
+el('q').oninput=()=>{if(el('reading').hidden){limit=24;render()}else renderReading()}
+if(location.hash==='#reading')openReading()
+else choose(location.hash==='#history'||location.hash==='#international'?'国际':location.hash==='#domestic'?'国内':'全部',location.hash==='#history'?'history':'all')
 </script></html>
