@@ -267,10 +267,10 @@
     "url": "https://www.enecho.meti.go.jp/category/saving_and_new/saiene/kaitori/fit_kakaku.html",
     "attachments": [],
     "history": ["2012 年 FIT 启动", "2022 年起引入 FIP", "2026 年度价格表已公布，部分地面光伏后续不再接受新认定"],
-    "summary_source": "https://www.enecho.meti.go.jp/category/saving_and_new/saiene/kaitori/fit_kakaku.html",
-    "evidence_note": "日本资源能源厅公布 2026 年度及后续年度分技术的采购价格、基准价格和适用期间。",
+    "summary_source": "https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html",
+    "evidence_note": "日本经济产业省于 2026 年 3 月公布并设定 2026 年度以后的 FIT/FIP 采购价格、基准价格和适用期间。",
     "verified": "2026-12-23",
-    "evidence": "https://www.enecho.meti.go.jp/category/saving_and_new/saiene/kaitori/fit_kakaku.html",
+    "evidence": "https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html",
     "params": [
       {"name": "2026 年度 10kW 以上 50kW 未満事业用光伏", "value": "9.9 日元/kWh", "source": "资源能源厅 FIT·FIP 价格表"},
       {"name": "光伏采购/交付期间", "value": "多数区分为 20 年，10kW 未満为 10 年", "source": "资源能源厅 FIT·FIP 价格表"}
@@ -309,9 +309,9 @@
     "url": "https://www.gov.uk/government/collections/regulated-asset-base-rab-model-for-nuclear",
     "attachments": [],
     "history": ["2019 年政府就核电 RAB 模式征求意见", "2022 年 Nuclear Energy (Financing) Act 确立法律框架", "Sizewell C 采用 RAB 融资"],
-    "summary_source": "https://www.legislation.gov.uk/ukpga/2022/15/contents",
-    "evidence_note": "英国国家统计局确认，Sizewell C 发电许可证的 RAB 修改已于 2025 年 11 月 4 日生效。",
+    "summary_source": "https://www.gov.uk/government/collections/sizewell-c",
+    "evidence_note": "Ofgem 在 2026 年发布最终决定，依据 Sizewell C 现行发电许可证的特别条件修改其价格管制模型与手册。",
     "verified": "2026-12-23",
-    "evidence": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/articles/developmentofpublicsectorfinances/november2026"
+    "evidence": "https://www.ofgem.gov.uk/consultation/consultation-and-notice-proposed-modifications-sizewell-c-regulatory-framework"
   }
 ]
