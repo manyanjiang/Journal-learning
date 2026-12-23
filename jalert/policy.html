@@ -1,35 +1,36 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>政策追踪 · Jane气候能源政策经济文献追踪（CEPE tracker）</title>
 <style>
-:root{--ink:#263832;--muted:#596d64;--green:#315e4e;--line:#dce6df;--soft:#f1f6f2;--white:#fff}
+:root{--ink:#302e39;--muted:#665d70;--green:#315e4e;--accent:#644f73;--line:#e5ddea;--soft:#eee8f3;--white:#fff}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{margin:0;background:var(--white);color:var(--ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+body{margin:0;background:#f7f4fa;color:var(--ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
 button,input,select,textarea{font:inherit;color:inherit}
 button,summary,select{cursor:pointer}
 button{border:0;background:none}
 a{color:var(--green)}
 button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 h1,h2,h3,p{margin:0}
-header{border-bottom:1px solid var(--line)}
-.bar,main{width:min(1320px,100%);margin:auto;padding-inline:clamp(16px,4vw,54px)}
-.bar{min-height:68px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
-.brand svg{width:36px;flex:none}
-.brandtype{display:grid;gap:2px;line-height:1.2}
+header{background:var(--white);border-bottom:1px solid #dae2de}
+.bar{max-width:1440px;height:76px;margin:auto;padding:0 4vw;display:flex;align-items:center;gap:3vw}
+main{width:min(1320px,100%);margin:auto;padding-inline:clamp(16px,4vw,54px)}
+.brand{display:flex;align-items:center;gap:12px;color:#263832;text-decoration:none}
+.brand svg{width:38px;flex:none}
+.brandtype{display:grid;gap:2px;line-height:1.25}
 .brandtype b{font-size:16px;font-weight:680}
 .brandtype em{font:italic 700 21px Georgia,serif;color:var(--green);margin-right:6px}
-.brandtype small{font-size:11px;letter-spacing:1.2px;color:var(--muted)}
-nav{display:flex;gap:20px;align-items:center;font-weight:600;font-size:14px}
-nav a,nav strong{padding:20px 0;text-decoration:none;white-space:nowrap}
-nav strong{box-shadow:inset 0 -3px var(--green);color:var(--green)}
+.brandtype small{font:600 11px/1.2 system-ui;letter-spacing:1.5px;color:#61756c}
+nav{display:flex;height:100%;gap:32px}
+nav a,nav strong{display:flex;align-items:center;padding:4px 6px 0;border-bottom:3px solid transparent;text-decoration:none;white-space:nowrap;font-size:16px;color:#63716d}
+nav strong{padding:0;border-color:var(--accent);color:var(--accent);font-size:15px}
 main{padding-top:22px;padding-bottom:56px}
-.pagehead{display:flex;align-items:center;justify-content:space-between;gap:20px}
 h1{font-size:clamp(22px,3vw,31px);letter-spacing:.01em}
-.search{width:min(100%,350px);border:1px solid var(--line);border-radius:9px;background:var(--soft);padding:8px 12px;min-height:42px}
+.search{margin-left:auto;display:flex;align-items:center;gap:9px;width:29%;min-width:0;padding:9px 14px;background:#f3f5f3;border-radius:10px;color:#71837c}
+.search svg{flex:none}.search input{width:100%;min-width:0;border:0;background:none;color:#263832;font-size:14px}
+.search:focus-within{outline:2px solid var(--green)}.search input:focus-visible{outline:0}
 .segment{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .segment button,.layout button{border:1px solid transparent;border-radius:8px;padding:6px 12px;min-height:36px;white-space:nowrap}
 .segment button:hover,.layout button:hover{background:var(--soft)}
-.segment .active,.layout .active{border-color:#bdd2c4;background:#e7f1ea;color:#244e3e;font-weight:650}
+.segment .active,.layout .active{border-color:#d8cbe4;background:#ece4f3;color:var(--accent);font-weight:650}
 .areas{margin-top:16px;padding-bottom:11px;border-bottom:1px solid var(--line)}
 .wrap{display:grid;grid-template-columns:220px minmax(0,1fr);gap:26px;margin-top:15px}
 aside{align-self:start;position:sticky;top:12px;min-width:0}
@@ -50,8 +51,8 @@ small,.count,.sort{color:var(--muted)}
 .layout{display:flex;border:1px solid var(--line);border-radius:9px;padding:2px;gap:2px}
 .layout button{font-size:13px;padding:3px 8px;min-height:30px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.card{min-width:0;overflow-wrap:anywhere;border:1px solid var(--line);border-left:3px solid #9db4a6;border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:5px}
-.card:hover,.card:focus-within{border-color:#719782;background:#f8fbf8}
+.card{min-width:0;overflow-wrap:anywhere;border:1px solid var(--line);border-left:3px solid #b3a0c4;border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:5px;background:var(--white)}
+.card:hover,.card:focus-within{border-color:#9982ae;background:#fcfaff}
 .card h3{font-size:16px;line-height:1.45}
 .card h3 button{padding:0;text-align:left;font-weight:inherit}
 .card p{color:#475b51;font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -83,10 +84,14 @@ textarea{width:100%;min-height:78px;border:1px solid var(--line);border-radius:7
 .params{width:100%;border-collapse:collapse;font-size:13px}
 .params td{border-top:1px solid var(--line);padding:5px 4px;vertical-align:top}
 @media(max-width:950px){.grid{grid-template-columns:1fr}}
+@media(max-width:780px){
+ .bar{height:auto;min-height:76px;flex-wrap:wrap;gap:8px;padding-top:12px}.brand{flex:1;gap:6px}.brand svg{display:none}
+ .brandtype b{font-size:13px}.brandtype em{font-size:17px}.brandtype small{font-size:10px}
+ nav{order:3;width:100%;height:44px;gap:12px}nav a,nav strong{font-size:13px}
+ .search{min-width:70px;padding:6px 8px}.search input{font-size:12px}
+}
 @media(max-width:720px){
- .bar{flex-wrap:wrap;gap:2px;padding-top:8px;min-height:auto}.brand svg{width:29px}.brandtype b{font-size:13px}.brandtype em{font-size:17px}
- nav{width:100%;gap:16px;font-size:13px}nav a,nav strong{padding:6px 0}
- main{padding-top:10px}.pagehead{display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;gap:6px}.search{width:100%;min-height:39px;padding:6px 10px}
+ main{padding-top:10px}
  .areas{margin-top:8px;padding-bottom:5px}.wrap{display:block;margin-top:6px}aside{position:static;margin-bottom:7px}
  aside .segment{display:flex;gap:4px}aside .segment button{gap:4px}
  .segment button{padding:4px 7px;min-height:34px;font-size:13px}
@@ -95,9 +100,9 @@ textarea{width:100%;min-height:78px;border:1px solid var(--line);border-radius:7
  .titleline,.tools{gap:5px}.sort select{font-size:13px;padding:4px}.card{padding:9px 11px}
 }
 </style>
-<header><div class="bar"><a class="brand" href="../"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#386456"/><path d="M8 11q7 0 12 4 5-4 12-4v17q-7 0-12 3-5-3-12-3zM20 15v16" stroke="#fff" stroke-width="2" fill="none"/></svg><span class="brandtype"><b><em>Jane</em>气候能源政策经济文献追踪</b><small>CEPE tracker</small></span></a><nav aria-label="主导航"><a href="../">文献阅读</a><a href="../#ai">AI 观察</a><strong aria-current="page">国内外政策追踪</strong></nav></div></header>
+<header><div class="bar"><a class="brand" href="../"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#386456"/><path d="M8 11q7 0 12 4 5-4 12-4v17q-7 0-12 3-5-3-12-3zM20 15v16" stroke="#fff" stroke-width="2" fill="none"/></svg><span class="brandtype"><b><em>Jane</em>气候能源政策经济文献追踪</b><small>CEPE tracker</small></span></a><nav aria-label="主导航"><a href="../">文献阅读</a><a href="../#ai">AI 观察</a><strong aria-current="page">国内外政策追踪</strong></nav><label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="搜索政策" placeholder="搜索政策、机构或文号"></label></div></header>
 <main>
- <div class="pagehead"><h1>国内外政策追踪</h1><input class="search" id="q" type="search" aria-label="搜索政策" placeholder="搜索政策、机构、文号或机制"></div>
+ <h1>国内外政策追踪</h1>
  <div class="segment areas" role="group" aria-label="政策地区"><button data-area="全部" id="allArea">全部政策</button><button data-area="国内" id="cn">国内政策</button><button data-area="国际" id="intl">国际政策</button></div>
  <div class="wrap">
   <aside aria-label="浏览范围与筛选">
