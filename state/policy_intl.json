@@ -1,100 +1,88 @@
 [
   {
     "area": "国际",
-    "region": "韩国",
-    "issuer": "韩国文化体育观光部（Korea.net）",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
     "topics": [
-      "核能与核电"
+      "电价与可再生能源支持机制",
+      "电力系统与电力市场"
     ],
-    "tool": "电力规划",
-    "kind": "官方报道",
+    "tool": "容量市场",
+    "kind": "执行文件",
     "status": "已发布",
-    "date": "2026-01-27",
-    "title": "韩国第十一次电力供需基本计划：两座核电站建设安排",
-    "summary": "韩国气候能源环境部长于2026年1月26日表示，将按第十一次电力供需基本计划推进两座核电站。项目先进行选址评估，计划于2030年代初完成建设许可，两座电站预计分别于2037年和2038年建成。",
-    "url": "https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406",
-    "attachments": [],
-    "paragraphs": [
-      "By Margareth Theresia Construction of two nuclear power plants is slated for completion by 2037 and 2038. Minister of Climate, Energy and Environment Kim Sungwhan on Jan. 26 told a briefing at Government Complex-Sejong in Sejong that the project will proceed as planned under the 11th basic plan for electricity supply and demand. The venture will begin with an evaluation and selection process by Korea Hydro & Nuclear Power spanning five to six months. Construction permits will be finalized in the early 2030s, with completion expected in 2037 and 2038 and grid integration thereafter.",
-      "In two discussions on government policy and two public opinion polls, renewable energy and nuclear power were both mentioned as resources needing expansion. Over 80% of respondents said nuclear energy is necessary, while 60% backed plans to build more nuclear plants, indicating strong public support for a return to nuclear power. The Ministry of Climate, Energy and Environment will focus on maximizing operational efficiency as well as expanding power generation facilities. To this end, the plan is to expand energy storage systems and pumped storage hydroelectricity to supplement intermittent generation of renewable energy due to the weather. The idea is to resolve the rigidity of nuclear power plants through measures such as flexible operations that adjust output according to demand. \"We must reduce carbon emissions in all sectors to respond to the climate crisis,\" Minister Kim said. \"We will cut our dependence on fossil fuels while firmly pursuing power operations focused on renewable and nuclear energy.\" margareth@korea.kr"
+    "date": "2026-12-07",
+    "title": "Contracts for Difference and Capacity Market scheme update 2026",
+    "summary": "Annual update to Parliament on the progress made by government on the policy mechanisms implemented under the Electricity Market Reform programme.",
+    "summary_source": "https://www.gov.uk/government/publications/contracts-for-difference-and-capacity-market-scheme-update-2026",
+    "url": "https://www.gov.uk/government/publications/contracts-for-difference-and-capacity-market-scheme-update-2026",
+    "attachments": [
+      {
+        "title": "Contracts for Difference and Capacity Market scheme update 2026 (web-optimised PDF)",
+        "url": "https://assets.publishing.service.gov.uk/media/6b19801103ce23c9c0f8b2c9/cfd-cm-scheme-2026-web-optimised-version.pdf"
+      },
+      {
+        "title": "Contracts for Difference and Capacity Market scheme update 2026 (print-ready PDF)",
+        "url": "https://assets.publishing.service.gov.uk/media/6b197e9e25203e1d16fc44bc/cfd-cm-scheme-2026-print-ready-version.pdf"
+      },
+      {
+        "title": "Contracts for Difference and Capacity Market scheme update 2026 (large print PDF)",
+        "url": "https://assets.publishing.service.gov.uk/media/6b197f1f03ce23c9c0f8b2c6/cfd-cm-scheme-2026-large-print-version.pdf"
+      }
     ],
-    "field_reviewed": true,
-    "summary_source": "https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406"
+    "updated": "2026-12-07",
+    "paragraphs": [
+      "This is the 14th annual update outlining the progress made on policy mechanisms implemented under the Electricity Market Reform programme, which closed in 2015.",
+      "They are designed to incentivise the investment required in the UK’s energy infrastructure and to deliver low carbon and reliable energy supplies, while minimising costs to consumers."
+    ]
   },
   {
     "area": "国际",
-    "region": "美国",
-    "issuer": "美国国税局",
+    "region": "澳大利亚",
+    "issuer": "DCCEEW",
     "topics": [
-      "CCUS与碳移除"
+      "电价与可再生能源支持机制",
+      "储能与系统灵活性"
     ],
-    "tool": "税收抵免",
+    "tool": "收入保障",
     "kind": "官方指南",
-    "status": "已发布",
-    "date": "",
-    "title": "碳氧化物封存税收抵免（45Q）",
-    "summary": "The Credit for Carbon Oxide Sequestration is a credit for qualified carbon oxide captured at a qualified facility using certain carbon capture equipment, which is disposed of in secure geological storage, used as a tertiary injectant in a qualified enhanced oil or natural gas recovery project and disposed of in secure geological storage, or utilized for certain purposes.",
-    "url": "https://www.irs.gov/credits-deductions/credit-for-carbon-oxide-sequestration",
+    "status": "实施中",
+    "date": "2026-11-27",
+    "title": "澳大利亚容量投资计划（Capacity Investment Scheme）",
+    "summary": "联邦收入承保机制，支持可再生能源发电与可调度清洁容量。官方说明目标为2030年电网可再生能源电力占比82%，并在2030年前新增40吉瓦容量，其中发电26吉瓦、可调度容量14吉瓦。招标安排延续至2027年。",
+    "url": "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme",
     "attachments": [],
-    "paragraphs": [
-      "The Credit for Carbon Oxide Sequestration is a credit for qualified carbon oxide captured at a qualified facility using certain carbon capture equipment, which is disposed of in secure geological storage, used as a tertiary injectant in a qualified enhanced oil or natural gas recovery project and disposed of in secure geological storage, or utilized for certain purposes.",
-      "Only qualified carbon oxide captured and disposed of, used, or utilized within the United States or a possession of the United States is considered.",
-      "A qualified facility is any industrial facility or direct air capture facility the construction of which begins before January 1, 2033, and either the construction of carbon capture equipment begins before that date, or the original planning and design of the facility includes installation of carbon capture equipment.",
-      "A direct air capture facility must capture not less than 1000 metric tons of qualified carbon oxide during the taxable year. An electricity generating facility must capture not less than 18,750 metric tons of qualified carbon oxide during the taxable year, and the carbon capture equipment for the applicable generating unit must have a capture design capacity of not less than 75 percent of the baseline carbon oxide production of the unit.",
-      "Any other facility must capture not less than 12,500 metric tons of qualified carbon oxide during the taxable year.",
-      "These dollar amounts are increased by 5 times for qualified facilities and carbon capture equipment meeting prevailing wage and registered apprenticeship requirements.",
-      "The applicable dollar amounts are different for qualified carbon oxide that is captured using carbon capture equipment that is originally placed in service at a qualified facility before the enactment of the Bipartisan Budget Act of 2018.",
-      "The Credit for Carbon Oxide Sequestration is eligible for direct payment or transfer ."
-    ],
-    "summary_source": "https://www.irs.gov/credits-deductions/credit-for-carbon-oxide-sequestration"
+    "summary_source": "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme"
   },
   {
     "area": "国际",
-    "region": "欧盟",
-    "issuer": "欧盟委员会",
-    "topics": [
-      "碳市场与碳定价"
-    ],
-    "tool": "碳边境调节",
-    "kind": "官方指南",
-    "status": "已发布",
-    "date": "",
-    "title": "欧盟碳边境调节机制（CBAM）",
-    "summary": "The Carbon Border Adjustment Mechanism (CBAM) is the EU’s tool to address carbon leakage by ensuring that the price of imports reflects their embedded carbon emissions. CBAM complements the EU Emissions Trading System (EU ETS) and supports the EU’s climate objectives while encouraging cleaner industrial production in non-EU countries.",
-    "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
-    "attachments": [],
-    "paragraphs": [
-      "The Carbon Border Adjustment Mechanism (CBAM) is the EU’s tool to address carbon leakage by ensuring that the price of imports reflects their embedded carbon emissions. CBAM complements the EU Emissions Trading System (EU ETS) and supports the EU’s climate objectives while encouraging cleaner industrial production in non-EU countries.",
-      "In line with the gradual phase-out of free allowances under the EU ETS, CBAM operated under a transitional phase from 2023 to 2025. As of 1 January 2026, CBAM is applicable under its definitive regime.",
-      "CBAM applies in its definitive regime from 1 January 2026. It introduces obligations for importers, including authorisation requirements, reporting obligations and the purchase and surrender of CBAM certificates corresponding to the embedded carbon emissions of imported goods.",
-      "This section gathers the CBAM legal framework, implementing and delegated acts, guidance documents and technical resources.",
-      "CBAM relies on dedicated IT systems and reporting obligations. The CBAM Registry supports the submission of declarations, the management of certificates, and the monitoring of compliance by competent authorities.",
-      "CBAM applies to imports of selected goods in the following carbon-intensive sectors: cement, iron and steel, aluminium, fertilisers, electricity and hydrogen.",
-      "This section provides information on the verification rules and accreditation framework for verifiers responsible for checking embedded emissions under the CBAM definitive regime.",
-      "The price of CBAM certificates is calculated based on EU Emissions Trading System (EU ETS) allowance auction prices and is published regularly in accordance with the applicable rules."
-    ],
-    "summary_source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en"
-  },
-  {
-    "area": "国际",
-    "region": "德国",
-    "issuer": "",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
     "topics": [
       "电价与可再生能源支持机制"
     ],
-    "tool": "可再生能源支持",
-    "kind": "正式文件",
-    "status": "已发布",
-    "date": "",
-    "title": "德国可再生能源法（EEG）合并文本",
-    "summary": "德国《可再生能源法》合并文本规定可再生能源发电的并网、市场溢价及招标等制度。",
-    "url": "https://www.gesetze-im-internet.de/eeg_2014/BJNR106610014.html",
-    "attachments": [],
-    "paragraphs": [
-      "\"Erneuerbare-Energien-Gesetz vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 23 des Gesetzes vom 18. Dezember 2025 (BGBl. 2025 I Nr. 347) geändert worden ist\""
+    "tool": "差价合约",
+    "kind": "征求意见稿",
+    "status": "征求意见",
+    "date": "2026-10-28",
+    "title": "Wholesale Contracts for Difference",
+    "summary": "We are seeking views on a proposed Wholesale Contracts for Difference scheme for existing low carbon electricity generators.",
+    "summary_source": "https://www.gov.uk/government/consultations/wholesale-contracts-for-difference",
+    "url": "https://www.gov.uk/government/consultations/wholesale-contracts-for-difference",
+    "attachments": [
+      {
+        "title": "Wholesale Contracts for Difference: consultation (PDF)",
+        "url": "https://assets.publishing.service.gov.uk/media/6aea05c54bd624c77e5d68cd/wcfd-consultation.pdf"
+      },
+      {
+        "title": "Wholesale Contracts for Difference: analytical annex (PDF)",
+        "url": "https://assets.publishing.service.gov.uk/media/6aea05d4c4e9914878121f55/wcfd-analytical-annex.pdf"
+      }
     ],
-    "field_reviewed": true,
-    "summary_source": "https://www.gesetze-im-internet.de/eeg_2014/BJNR106610014.html"
+    "updated": "2026-10-28",
+    "paragraphs": [
+      "This consultation seeks views on the proposed design of a Wholesale Contracts for Difference (WCfD) scheme for existing low carbon electricity generators in Great Britain. It covers the case for intervention, scheme eligibility, allocation and auction design, commercial arrangements, potential electricity market impacts, and required legislative changes.",
+      "It also seeks views on a possible hybrid model for generators accredited under the Renewables Obligation. Responses are welcomed from electricity generators, suppliers, industry bodies, consumer groups, investors, regulators and any other interested stakeholders."
+    ]
   },
   {
     "area": "国际",
@@ -145,6 +133,36 @@
   {
     "area": "国际",
     "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "电力系统与电力市场"
+    ],
+    "tool": "容量市场",
+    "kind": "征求意见稿",
+    "status": "征求意见",
+    "date": "2026-09-02",
+    "title": "Capacity Market: changes for Prequalification 2027",
+    "summary": "We are seeking views on proposed changes to the Capacity Market for Prequalification 2027.",
+    "summary_source": "https://www.gov.uk/government/consultations/capacity-market-changes-for-prequalification-2027",
+    "url": "https://www.gov.uk/government/consultations/capacity-market-changes-for-prequalification-2027",
+    "attachments": [
+      {
+        "title": "Capacity Market: changes for Prequalification 2027 - consultation document",
+        "url": "https://assets.publishing.service.gov.uk/media/6a91395001bbff0bf8f97b16/capacity-market-changes-for-prequalification-2027-consultation-document.pdf"
+      }
+    ],
+    "updated": "2026-09-02",
+    "paragraphs": [
+      "The Capacity Market (CM) is the UK government’s main tool for ensuring continued security of electricity supply. The CM provides incentives for all forms of capacity, including generation, storage, consumer-led flexibility and interconnection to be on the system to deliver when needed. Agreements secured under CM auctions provide revenue streams which support investment in electricity capacity which in turn ensures security of supply.",
+      "Since its inception, the CM has evolved to reflect policy and market changes. Achieving clean power by 2030 will require a renewables-led, decarbonised system supported by a diverse portfolio of flexible technologies to balance supply and demand, with the CM playing a key role in securing this capacity.",
+      "To maintain security of supply, it is essential that procured capacity is reliable and deliverable. This consultation outlines proposals to strengthen assurance of delivery, improve CM Rules accessibility, and build on previous changes relating to consumer-led flexibility (CLF).",
+      "Following this consultation, the government will consider the responses received before deciding which changes, if any, to introduce ahead of Prequalification 2027 for the auctions in 2028, subject to parliamentary time.",
+      "The consultation is open to anyone to respond to, but will be of particular interest to:"
+    ]
+  },
+  {
+    "area": "国际",
+    "region": "英国",
     "issuer": "Environment Agency",
     "topics": [
       "碳市场与碳定价"
@@ -169,6 +187,151 @@
       "Under the UK ETS , you are a maritime operator of a ship if you are performing maritime activities in that ship and one of the following applies. You are either the registered owner of the ship or the International Safety Management ( ISM ) company that has taken on responsibility from the registered owner for:"
     ],
     "summary_source": "https://www.gov.uk/guidance/uk-emissions-trading-scheme-for-maritime-how-to-comply"
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "电价与可再生能源支持机制"
+    ],
+    "tool": "固定上网电价",
+    "kind": "执行文件",
+    "status": "已发布",
+    "date": "2026-03-31",
+    "title": "Feed-in Tariffs scheme: modifications to supplier licence conditions",
+    "summary": "Changes to inflation indexation for the Feed-in Tariffs (FIT) scheme.",
+    "summary_source": "https://www.gov.uk/government/publications/feed-in-tariffs-scheme-modifications-to-supplier-licence-conditions",
+    "url": "https://www.gov.uk/government/publications/feed-in-tariffs-scheme-modifications-to-supplier-licence-conditions",
+    "attachments": [],
+    "updated": "2026-03-31",
+    "paragraphs": [
+      "These modifications provide for Feed-in Tariffs to increase (or decrease, as the case may be) in line with the consumer price index instead of the retail price index from 1 April 2026."
+    ]
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "碳市场与碳定价"
+    ],
+    "tool": "排放交易",
+    "kind": "执行文件",
+    "status": "已发布",
+    "date": "2026-03-23",
+    "title": "UK Emissions Trading Scheme: Treatment of sustainable aviation fuel",
+    "summary": "The UK ETS Authority is seeking views on options for the future treatment of sustainable aviation fuels (SAF) in the UK ETS.",
+    "summary_source": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-treatment-of-sustainable-aviation-fuel",
+    "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-treatment-of-sustainable-aviation-fuel",
+    "attachments": [
+      {
+        "title": "UK Emissions Trading Scheme (ETS): Treatment of sustainable aviation fuel (SAF) consultation",
+        "url": "https://assets.publishing.service.gov.uk/media/699700cda58a315dbe72c014/treatment-of-saf-in-ukets-consultation.pdf"
+      },
+      {
+        "title": "UK Emissions Trading Scheme (ETS): Treatment of sustainable aviation fuel (SAF) consultation: analytical annex",
+        "url": "https://assets.publishing.service.gov.uk/media/69bd9e19cfa346b9d47049e5/treatment-of-saf-in-the-uk-ets-consultation-analytical-annex.pdf"
+      },
+      {
+        "title": "Cynllun Masnachu Allyriadau'r DU (ETS): Ymgynghoriad ar Drin Tanwydd Hedfan Cynaliadwy (SAF)",
+        "url": "https://assets.publishing.service.gov.uk/media/69c1741fd588c92c483e4be6/treatment-of-saf-in-the-uk-ets-consultation-welsh.pdf"
+      },
+      {
+        "title": "Cynllun Masnachu Allyriadau'r DU (ETS): Ymgynghoriad ar Drin Tanwydd Hedfan Cynaliadwy (SAF): Atodiad dadansoddol",
+        "url": "https://assets.publishing.service.gov.uk/media/69c02f4e1263ce46c3690c74/treatment-of-saf-in-the-uk-ets-consultation-analytical-annex-welsh.pdf"
+      }
+    ],
+    "updated": "2026-11-30",
+    "paragraphs": [
+      "In June 2023, the UK ETS Authority made a commitment to develop, then consult on, proposals regarding the claiming of emissions reductions from sustainable aviation fuels (SAF) by aircraft operators under the UK ETS.",
+      "The Authority is therefore seeking views on options for the future treatment of SAF in the UK ETS.",
+      "We wish to ensure that SAF is accounted for appropriately in the UK ETS, taking into account interaction with the UK government’s SAF Mandate which came into effect on 1 January 2025. This consultation also considers potential operational changes to how SAF use under the UK ETS is regulated."
+    ]
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "电价与可再生能源支持机制"
+    ],
+    "tool": "差价合约",
+    "kind": "官方指南",
+    "status": "已发布",
+    "date": "2026-02-16",
+    "title": "Contracts for Difference (CfD) Allocation Round 8: Clean Industry Bonus framework and guidance",
+    "summary": "The CfD Clean Industry Bonus will allow fixed and floating offshore wind applicants to get extra CfD revenue support if they choose to invest in more sustainable supply chains.",
+    "summary_source": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-8-clean-industry-bonus-framework-and-guidance",
+    "url": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-8-clean-industry-bonus-framework-and-guidance",
+    "attachments": [
+      {
+        "title": "Clean Industry Bonus Allocation Framework, 2026",
+        "url": "https://assets.publishing.service.gov.uk/media/69e8a8819ca985145673b823/clean-industry-bonus-AR8-allocation-framework.pdf"
+      },
+      {
+        "title": "Guidance for fixed bottom and floating offshore wind projects on monitoring the implementation of Clean Industry Bonus",
+        "url": "https://assets.publishing.service.gov.uk/media/69e8a874606c20d412163236/clean-industry-bonus-AR8-guidance.pdf"
+      },
+      {
+        "title": "Clean Industry Bonus: application form",
+        "url": "https://assets.publishing.service.gov.uk/media/69c5197393cc6e8b87a6f728/CIB-AR8-Application-Sheet.xlsx"
+      },
+      {
+        "title": "Clean Industry Bonus: supplier statement template",
+        "url": "https://assets.publishing.service.gov.uk/media/698f0bde492ea446ea7f438e/clean-industry-bonus-AR8-supplier-statement-template.docx"
+      },
+      {
+        "title": "Fair Work Charter",
+        "url": "https://assets.publishing.service.gov.uk/media/69aab7236827004e30b8a47a/fair-work-charter.pdf"
+      }
+    ],
+    "updated": "2026-09-07",
+    "paragraphs": [
+      "The CfD Clean Industry Bonus (CIB) means fixed and floating offshore wind applicants can obtain extra CfD revenue support if they choose to invest in more sustainable supply chains:",
+      "The CIB window will open on 13 May 2026 and will close on 21 May 2026.",
+      "We developed the Allocation Framework, Guidance and application documents with feedback from industry over the winter 2025-2026 period. These amendments reflect policy changes from Allocation Round 7 consulted on in summer of 2025."
+    ]
+  },
+  {
+    "area": "国际",
+    "region": "法国",
+    "issuer": "法国生态转型主管部门",
+    "topics": [
+      "顶层设计与战略规划",
+      "能源转型与能源安全"
+    ],
+    "tool": "国家能源规划",
+    "kind": "正式文件",
+    "status": "已发布",
+    "date": "2026-02-13",
+    "title": "法国第三份能源多年期规划（PPE3）",
+    "summary": "法国政府于2026年2月13日发布PPE3，作为2026—2035年能源战略，并衔接2050年碳中和路径。该页同时提供2019—2028年PPE文本及已失效的2016—2023年PPE。",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/programmations-pluriannuelles-lenergie-ppe",
+    "attachments": [],
+    "summary_source": "https://www.ecologie.gouv.fr/politiques-publiques/programmations-pluriannuelles-lenergie-ppe"
+  },
+  {
+    "area": "国际",
+    "region": "韩国",
+    "issuer": "韩国文化体育观光部（Korea.net）",
+    "topics": [
+      "核能与核电"
+    ],
+    "tool": "电力规划",
+    "kind": "官方报道",
+    "status": "已发布",
+    "date": "2026-01-27",
+    "title": "韩国第十一次电力供需基本计划：两座核电站建设安排",
+    "summary": "韩国气候能源环境部长于2026年1月26日表示，将按第十一次电力供需基本计划推进两座核电站。项目先进行选址评估，计划于2030年代初完成建设许可，两座电站预计分别于2037年和2038年建成。",
+    "url": "https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406",
+    "attachments": [],
+    "paragraphs": [
+      "By Margareth Theresia Construction of two nuclear power plants is slated for completion by 2037 and 2038. Minister of Climate, Energy and Environment Kim Sungwhan on Jan. 26 told a briefing at Government Complex-Sejong in Sejong that the project will proceed as planned under the 11th basic plan for electricity supply and demand. The venture will begin with an evaluation and selection process by Korea Hydro & Nuclear Power spanning five to six months. Construction permits will be finalized in the early 2030s, with completion expected in 2037 and 2038 and grid integration thereafter.",
+      "In two discussions on government policy and two public opinion polls, renewable energy and nuclear power were both mentioned as resources needing expansion. Over 80% of respondents said nuclear energy is necessary, while 60% backed plans to build more nuclear plants, indicating strong public support for a return to nuclear power. The Ministry of Climate, Energy and Environment will focus on maximizing operational efficiency as well as expanding power generation facilities. To this end, the plan is to expand energy storage systems and pumped storage hydroelectricity to supplement intermittent generation of renewable energy due to the weather. The idea is to resolve the rigidity of nuclear power plants through measures such as flexible operations that adjust output according to demand. \"We must reduce carbon emissions in all sectors to respond to the climate crisis,\" Minister Kim said. \"We will cut our dependence on fossil fuels while firmly pursuing power operations focused on renewable and nuclear energy.\" margareth@korea.kr"
+    ],
+    "field_reviewed": true,
+    "summary_source": "https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406"
   },
   {
     "area": "国际",
@@ -209,6 +372,179 @@
       "The information relating to successful applicants refers to contracts that have been offered. The contracts will be signed between developers and the Low Carbon Contracts Company (the CfD Counterparty)."
     ],
     "summary_source": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-7-results"
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "电力系统与电力市场"
+    ],
+    "tool": "容量市场",
+    "kind": "执行文件",
+    "status": "已发布",
+    "date": "2025-12-02",
+    "title": "Capacity Market: proposals to integrate low carbon technologies and enhance delivery assurance ahead of Prequalification 2026",
+    "summary": "We are seeking views on proposed changes to the Capacity Market (CM) for Prequalification 2026.",
+    "summary_source": "https://www.gov.uk/government/consultations/capacity-market-proposals-to-integrate-low-carbon-technologies-and-enhance-delivery-assurance-ahead-of-prequalification-2026",
+    "url": "https://www.gov.uk/government/consultations/capacity-market-proposals-to-integrate-low-carbon-technologies-and-enhance-delivery-assurance-ahead-of-prequalification-2026",
+    "attachments": [
+      {
+        "title": "Capacity Market: proposals to integrate low carbon technologies and enhance delivery assurance ahead of Prequalification 2026 - consultation document",
+        "url": "https://assets.publishing.service.gov.uk/media/692ed3b6ce50d215cae96343/capacity-market-winter-consultation-document.pdf"
+      },
+      {
+        "title": "Capacity Market: proposals to integrate low carbon technologies and enhance delivery assurance ahead of Prequalification 2026 - government response",
+        "url": "https://assets.publishing.service.gov.uk/media/6a04496ecd2e0e8b5b20b50d/CM-proposals-integrate-low-carbon-technologies-and-enhance-delivery-assurance-prequalification-2026-gov-response.pdf"
+      }
+    ],
+    "updated": "2026-05-14",
+    "paragraphs": [
+      "The Capacity Market (CM) is regularly reviewed to ensure it remains fit for purpose, reflects changing market conditions and that the CM Rules ensure effective delivery and encourage participation to create competitive auctions.",
+      "The government has recently published a consultation on proposed changes to the Capacity Market Rules and Regulations. Alongside this, a set of urgent reforms has been identified that require changes to the Capacity Market Rules and Regulations before the upcoming Auction Prequalification round commencing in July 2026, ahead of auctions in 2027.",
+      "1. Managing the transition of Existing Generating Capacity Market Units (CMUs) into alternative schemes: Ensuring that where a Contract for Difference (CfD) has been awarded following a Secretary of State direction, the relevant Generating Unit can continue participation in the CM, without allowing support from both schemes to be received at the same time. This would ensure value for money for consumers and would allow existing capacity to continue participating in the scheme. The change recognises the strategic important of these assets for the UK’s energy transition and to Security of Supply.",
+      "2. Long Duration Electricity Storage Cap and Floor (LDES C&F): Capturing the interaction between the LDES C&F and the CM by proposing CM eligibility criteria for participating LDES Cap and Floor projects. The proposals consider where any adaptations to existing CM Rules and Regulations are necessary. Proposals include mitigations to avoid market distortions and address access to mechanisms through which projects can delay becoming operational relative to CM auctions in which they participate.",
+      "3. Improving Delivery Assurance: Strengthening the CM delivery assurance framework by proposing two approaches to making the termination framework in the CM more stringent. In addition, a proposal to hold Credit Cover until a New Build CMU has completed commissioning their CMU to further incentivise Capacity Providers to build their CMUs and fulfil their obligations. It is important to strengthen the delivery assurance of new build assets in the scheme to ensure it continues to deliver on its primary objective of ensuring the security of Great Britain’s electricity supply, while also maintaining value for money for consumers.",
+      "4. Clarifying Rules around Secondary Trading entrants and CMU transferors: Updating the CM Rules around Secondary Trading, which is the CM’s mechanism which allows for the transfer of CM agreements and capacity obligations for all or part of a Delivery year to an Acceptable Transferee. The change intends to provide greater certainty on the eligibility criteria for Applicants who wish to obtain Capacity Agreements through the scheme’s Secondary Trading process. The proposal also aims to improve the clarity of the Rules.",
+      "5. Introducing additional measures to support eligibility for the Multiple Price Capacity Market (MPCM see consultation published on 2 October - Capacity Market: proposed changes for Prequalification 2026): This will ensure eligible capacity provides genuinely new capacity and offers value for money. This includes a new requirement to meet a higher capital expenditure (CapEx) threshold in order to qualify for the second, higher price cap.",
+      "The consultation is open to anyone to respond to but will be of particular interest to:"
+    ]
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "碳市场与碳定价"
+    ],
+    "tool": "排放交易",
+    "kind": "执行文件",
+    "status": "已发布",
+    "date": "2025-11-25",
+    "title": "UK ETS scope expansion: emissions from international maritime voyages",
+    "summary": "The UK ETS Authority is seeking input on proposals for expanding the UK Emissions Trading Scheme to emissions from international maritime.",
+    "summary_source": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-emissions-from-international-maritime-voyages",
+    "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-emissions-from-international-maritime-voyages",
+    "attachments": [
+      {
+        "title": "UK ETS: Scope expansion - emissions from international maritime voyages consultation",
+        "url": "https://assets.publishing.service.gov.uk/media/6925a11422424e25e6bc315a/uk-ets-international-maritime-consultation.pdf"
+      },
+      {
+        "title": "Ymgynghoriad Cynllun Masnachu Allyriadau'r DU: Ehangu Cwmpas - Allyriadau o deithiau morol rhyngwladol",
+        "url": "https://assets.publishing.service.gov.uk/media/6924ead090a8c154e902629e/uk-ets-international-maritime-consultation-welsh-.pdf"
+      }
+    ],
+    "updated": "2026-11-30",
+    "paragraphs": [
+      "The UK Emissions Trading Scheme (UK ETS) Authority (UK Government, Scottish Government, Welsh Government and the Department of Agriculture, Environment and Rural Affairs for Northern Ireland) is seeking input on a number of proposals to expand the scheme to the international maritime sector.",
+      "As part of the November 2024 consultation on UK ETS expansion to the maritime sector, we included a section and questions on the possibility of bringing a share of emissions from international voyages to and from the UK into the UK ETS. Responses were generally supportive of this expansion.",
+      "The Authority confirmed some of the technical aspects of expanding the UK ETS to cover maritime emissions in an interim Authority Response in July 2025. This included the intention to expand the UK ETS to include emissions from international voyages. This, therefore, is a full consultation on the proposed expansion of the UK ETS to a share of emissions from international voyages to and from the UK, with the aim of sourcing feedback from stakeholders to finalise policy details.",
+      "This consultation is open to anyone, but we expect it to be of greatest interest to:"
+    ]
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "电价与可再生能源支持机制"
+    ],
+    "tool": "固定上网电价",
+    "kind": "执行文件",
+    "status": "已发布",
+    "date": "2025-10-31",
+    "title": "Feed-in Tariffs (FiT) scheme: indexation changes",
+    "summary": "We're seeking views on proposed changes to inflation indexation for the Feed-in Tariffs (FiT) scheme.",
+    "summary_source": "https://www.gov.uk/government/consultations/feed-in-tariffs-fit-scheme-indexation-changes",
+    "url": "https://www.gov.uk/government/consultations/feed-in-tariffs-fit-scheme-indexation-changes",
+    "attachments": [
+      {
+        "title": "Changes to inflation indexation in the Feed-In Tariffs (FiT) scheme: consultation document (PDF)",
+        "url": "https://assets.publishing.service.gov.uk/media/6904d7c45e080b12248980d4/fits-inflation-indexation-consultation-document.pdf"
+      },
+      {
+        "title": "Analytical Annex: Impact of indexation options (PDF)",
+        "url": "https://assets.publishing.service.gov.uk/media/691370468c90b927c818ae1a/fits-inflation-indexation-analytical-annex.pdf"
+      },
+      {
+        "title": "Changes to inflation indexation in the Feed-In Tariffs (FiT) scheme: government response",
+        "url": "https://assets.publishing.service.gov.uk/media/6979f34ad6ab92f1d3a4d734/fits-inflation-indexation-consultation-response.pdf"
+      },
+      {
+        "title": "Feed-In Tariffs (FiT) scheme: Final consultation analytical annex - impact of indexation options",
+        "url": "https://assets.publishing.service.gov.uk/media/697a43e8005d288bf850df19/fit-indexation-analytical-annex.pdf"
+      }
+    ],
+    "updated": "2026-03-31",
+    "paragraphs": [
+      "The UK government is proposing changing the inflation indexation calculation for the Renewable Obligation (RO) and Feed-in Tariffs (FiT) schemes, from the Retail Price Index (RPI) to the Consumer Price Index (CPI):",
+      "The indexation change would come into effect in April 2026 and would affect all UK generators on the RO and FiT schemes.",
+      "Changes to inflation indexation would lower the annual subsidy uplifts for generators and reduce the cost of these schemes for UK consumers."
+    ]
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero、Department for Transport",
+    "topics": [
+      "碳市场与碳定价"
+    ],
+    "tool": "排放交易",
+    "kind": "执行文件",
+    "status": "已发布",
+    "date": "2025-10-28",
+    "title": "UK Emissions Trading Scheme: Regional aviation connectivity",
+    "summary": "The UK ETS Authority is seeking views on the impact of the end of aviation free allocation in 2026 on regional connectivity.",
+    "summary_source": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity",
+    "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity",
+    "attachments": [
+      {
+        "title": "UK Emissions Trading Scheme: Impact of end of aviation free allocation on regional connectivity",
+        "url": "https://assets.publishing.service.gov.uk/media/68fceb73c18f97edd2b637de/ukets-impact-end-aviation-free-allocation-regional-connectivity-consultation.pdf"
+      },
+      {
+        "title": "Cynllun Masnachu Allyriadau'r DU: Ymgynghoriad ar effaith rhoi’r gorau i ddyraniadau am ddim hedfanaeth ar gysylltedd rhanbarthol",
+        "url": "https://assets.publishing.service.gov.uk/media/68fceb9830c331c88be6f0ed/ukets-impact-end-aviation-free-allocation-regional-connectivity-consultation-welsh.pdf"
+      }
+    ],
+    "updated": "2026-11-30",
+    "paragraphs": [
+      "The UK Emissions Trading Scheme (UK ETS) Authority (UK Government, Scottish Government, Welsh Government and the Department of Agriculture, Environment and Rural Affairs for Northern Ireland) is seeking views on:",
+      "This consultation is open to all but will be of particular interest to affected aircraft operators and communities, and wider aviation sector stakeholders."
+    ]
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "电力系统与电力市场"
+    ],
+    "tool": "容量市场",
+    "kind": "执行文件",
+    "status": "已发布",
+    "date": "2025-10-02",
+    "title": "Capacity Market: proposed changes for Prequalification 2026",
+    "summary": "We are seeking views on proposed changes to the Capacity Market (CM) for Prequalification 2026.",
+    "summary_source": "https://www.gov.uk/government/consultations/capacity-market-proposed-changes-for-prequalification-2026",
+    "url": "https://www.gov.uk/government/consultations/capacity-market-proposed-changes-for-prequalification-2026",
+    "attachments": [
+      {
+        "title": "Capacity Market: proposed changes for Prequalification 2026 - consultation document",
+        "url": "https://assets.publishing.service.gov.uk/media/68db9e85c487360cc70c9efa/capacity-market-pq-2026-consultation.pdf"
+      },
+      {
+        "title": "Capacity Market: proposed changes for Prequalification 2026 - government response",
+        "url": "https://assets.publishing.service.gov.uk/media/6a0449b6e71c4cdf4026bae7/capacity-market-proposed-changes-for-prequalification-2026-gov-response.pdf"
+      }
+    ],
+    "updated": "2026-05-14",
+    "paragraphs": [
+      "The Capacity Market is at the heart of the government’s strategy for ensuring security of electricity supply in Great Britain. It was first introduced in 2014 as part of the Electricity Market Reform programme to support investment in capacity and deliver value for money for consumers. Existing and new build electricity capacity providers compete to obtain Capacity Market Agreements under which they commit to deliver capacity when needed, in return for guaranteed regular payments.",
+      "The proposals in this consultation aim to reform the Capacity Market to ensure continued security of supply, align the scheme with the government’s decarbonisation goals, and improve the functionality of the scheme. The consultation seeks views on the following areas:",
+      "The consultation is open to anyone to respond to, but will be of particular interest to:"
+    ]
   },
   {
     "area": "国际",
@@ -284,6 +620,33 @@
   },
   {
     "area": "国际",
+    "region": "日本",
+    "issuer": "经济产业省资源能源厅",
+    "topics": [
+      "顶层设计与战略规划",
+      "能源转型与能源安全"
+    ],
+    "tool": "国家能源规划",
+    "kind": "正式文件",
+    "status": "已发布",
+    "date": "2025-02-18",
+    "title": "日本第七次战略能源计划",
+    "summary": "资源能源厅公布第七次战略能源计划全文、概要及2040财年能源供需展望。内阁决定新闻稿日期为2025年2月18日。",
+    "url": "https://www.enecho.meti.go.jp/en/category/others/basic_plan/",
+    "attachments": [
+      {
+        "title": "The 7th Strategic Energy Plan (Full Text)",
+        "url": "https://www.enecho.meti.go.jp/category/others/basic_plan/pdf/2025_strategic_energy_plan.pdf"
+      },
+      {
+        "title": "The 7th Strategic Energy Plan (Outline)",
+        "url": "https://www.enecho.meti.go.jp/en/category/others/basic_plan/pdf/7th_outline.pdf"
+      }
+    ],
+    "summary_source": "https://www.enecho.meti.go.jp/en/category/others/basic_plan/"
+  },
+  {
+    "area": "国际",
     "region": "美国",
     "issuer": "Treasury Department、Internal Revenue Service",
     "topics": [
@@ -355,6 +718,65 @@
     "doc_no": "2024-31513",
     "policy_group": "美国 45V 清洁氢生产税收抵免",
     "version_label": "正式规则"
+  },
+  {
+    "area": "国际",
+    "region": "加拿大",
+    "issuer": "加拿大环境与气候变化部",
+    "topics": [
+      "电力系统与电力市场",
+      "能源转型与能源安全"
+    ],
+    "tool": "排放标准",
+    "kind": "正式文件",
+    "status": "已发布",
+    "date": "2024-12",
+    "title": "加拿大清洁电力法规（Clean Electricity Regulations）",
+    "summary": "法规于2024年12月最终确定。自2035年起，对几乎所有使用化石燃料、装机不低于25兆瓦且接入北美可靠性标准电网的发电机组设定二氧化碳排放限值，目标是到2050年实现净零电力系统。",
+    "url": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/clean-electricity.html",
+    "attachments": [],
+    "summary_source": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/clean-electricity.html"
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "碳市场与碳定价"
+    ],
+    "tool": "排放交易",
+    "kind": "执行文件",
+    "status": "已发布",
+    "date": "2024-11-28",
+    "title": "UK ETS scope expansion - CCS: non-pipeline transport of carbon dioxide",
+    "summary": "The UK ETS Authority is consulting on a regulatory framework which will aim to recognise and implement non-pipeline transport in the UK Emissions Trading Scheme.",
+    "summary_source": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-ccs-non-pipeline-transport-of-carbon-dioxide",
+    "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-ccs-non-pipeline-transport-of-carbon-dioxide",
+    "attachments": [
+      {
+        "title": " UK Emissions Trading Scheme (UK ETS): Non-pipeline transportation of carbon dioxide",
+        "url": "https://assets.publishing.service.gov.uk/media/674762df2f94bef8ff48c097/uk-ets-non-pipeline-transport-co2-consultation.pdf"
+      },
+      {
+        "title": "UK Emissions Trading Scheme (UK ETS): Non-pipeline transportation of carbon dioxide - analytical annex",
+        "url": "https://assets.publishing.service.gov.uk/media/674762be77462f7809147538/uk-ets-non-pipeline-transport-co2-consultation-analytical-annex.pdf"
+      },
+      {
+        "title": "Cynllun Masnachu Allyriadau'r DU: Cludiant di-biblinell carbon deuocsid",
+        "url": "https://assets.publishing.service.gov.uk/media/6748514224108edc3c8ceb5f/cymraeg-npt-consultation.pdf"
+      },
+      {
+        "title": "Atodiad Dadansoddol i ymgynghoriad Cynllun Masnachu Allyriadau'r DU (CMA y DU): Cludiant di-biblinell carbon deuocsid",
+        "url": "https://assets.publishing.service.gov.uk/media/6748517624108edc3c8ceb60/cymraeg-npt-analytical-annex.pdf"
+      }
+    ],
+    "updated": "2026-11-30",
+    "paragraphs": [
+      "The UK Emissions Trading Scheme (UK ETS) Authority – made up of the UK Government, Scottish Government, Welsh Government and the Department of Agriculture, Environment and Rural Affairs for Northern Ireland who jointly run the scheme – is consulting on a regulatory framework which will aim to recognise and implement non-pipeline transport (NPT) in the UK ETS.",
+      "The purpose of this consultation is to set out proposals for a regulatory model which will enable UK ETS participants to subtract CO2 sent to permanent storage via non-pipeline transport from their reportable emissions.",
+      "In particular, we are proposing options and / or seeking views on:",
+      "This consultation is open to anyone, but we expect it to be of greatest interest to:"
+    ]
   },
   {
     "area": "国际",
@@ -1011,6 +1433,51 @@
   {
     "area": "国际",
     "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "碳市场与碳定价"
+    ],
+    "tool": "排放交易",
+    "kind": "官方指南",
+    "status": "已发布",
+    "date": "2020-12-17",
+    "title": "Taking part in the UK Emissions Trading Scheme markets",
+    "summary": "This guidance explains the operation of the UK ETS markets and how to take part in auctions and in trading on the secondary market.",
+    "summary_source": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
+    "url": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
+    "attachments": [],
+    "updated": "2026-12-10",
+    "paragraphs": [
+      "This guidance explains the operation of the UK ETS markets and how to take part in auctions and in trading on the secondary market.",
+      "For background information on the UK ETS markets, see the UK Emissions Trading Scheme markets policy page.",
+      "For general guidance on participating in the scheme as an installation operator or aircraft operator, see Participating in the UK Emissions Trading Scheme."
+    ]
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "碳市场与碳定价"
+    ],
+    "tool": "排放交易",
+    "kind": "官方指南",
+    "status": "已发布",
+    "date": "2020-12-17",
+    "title": "Participating in the UK Emissions Trading Scheme (UK ETS)",
+    "summary": "This page provides an overview of the UK Emissions Trading Scheme (UK ETS), who it applies to, and the first steps for participants looking to engage with the scheme.",
+    "summary_source": "https://www.gov.uk/government/publications/participating-in-the-uk-ets",
+    "url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets",
+    "attachments": [],
+    "updated": "2026-12-22",
+    "paragraphs": [
+      "A UK Emissions Trading Scheme (UK ETS) replaced the UK’s participation in the EU ETS on 1 January 2021. The 4 governments of the UK established the scheme to increase the climate ambition of the UK’s carbon pricing policy, while protecting the competitiveness of UK businesses.",
+      "This guidance explains who the UK ETS applies to and what is required of businesses that are covered."
+    ]
+  },
+  {
+    "area": "国际",
+    "region": "英国",
     "issuer": "Department for Energy Security and Net Zero、Department for Business, Energy & Industrial Strategy",
     "topics": [
       "电价与可再生能源支持机制"
@@ -1471,83 +1938,77 @@
   },
   {
     "area": "国际",
-    "region": "日本",
-    "issuer": "经济产业省资源能源厅",
+    "region": "美国",
+    "issuer": "美国国税局",
     "topics": [
-      "顶层设计与战略规划",
-      "能源转型与能源安全"
+      "CCUS与碳移除"
     ],
-    "tool": "国家能源规划",
-    "kind": "正式文件",
-    "status": "已发布",
-    "date": "2025-02-18",
-    "title": "日本第七次战略能源计划",
-    "summary": "资源能源厅公布第七次战略能源计划全文、概要及2040财年能源供需展望。内阁决定新闻稿日期为2025年2月18日。",
-    "url": "https://www.enecho.meti.go.jp/en/category/others/basic_plan/",
-    "attachments": [
-      {
-        "title": "The 7th Strategic Energy Plan (Full Text)",
-        "url": "https://www.enecho.meti.go.jp/category/others/basic_plan/pdf/2025_strategic_energy_plan.pdf"
-      },
-      {
-        "title": "The 7th Strategic Energy Plan (Outline)",
-        "url": "https://www.enecho.meti.go.jp/en/category/others/basic_plan/pdf/7th_outline.pdf"
-      }
-    ],
-    "summary_source": "https://www.enecho.meti.go.jp/en/category/others/basic_plan/"
-  },
-  {
-    "area": "国际",
-    "region": "法国",
-    "issuer": "法国生态转型主管部门",
-    "topics": [
-      "顶层设计与战略规划",
-      "能源转型与能源安全"
-    ],
-    "tool": "国家能源规划",
-    "kind": "正式文件",
-    "status": "已发布",
-    "date": "2026-02-13",
-    "title": "法国第三份能源多年期规划（PPE3）",
-    "summary": "法国政府于2026年2月13日发布PPE3，作为2026—2035年能源战略，并衔接2050年碳中和路径。该页同时提供2019—2028年PPE文本及已失效的2016—2023年PPE。",
-    "url": "https://www.ecologie.gouv.fr/politiques-publiques/programmations-pluriannuelles-lenergie-ppe",
-    "attachments": [],
-    "summary_source": "https://www.ecologie.gouv.fr/politiques-publiques/programmations-pluriannuelles-lenergie-ppe"
-  },
-  {
-    "area": "国际",
-    "region": "加拿大",
-    "issuer": "加拿大环境与气候变化部",
-    "topics": [
-      "电力系统与电力市场",
-      "能源转型与能源安全"
-    ],
-    "tool": "排放标准",
-    "kind": "正式文件",
-    "status": "已发布",
-    "date": "2024-12",
-    "title": "加拿大清洁电力法规（Clean Electricity Regulations）",
-    "summary": "法规于2024年12月最终确定。自2035年起，对几乎所有使用化石燃料、装机不低于25兆瓦且接入北美可靠性标准电网的发电机组设定二氧化碳排放限值，目标是到2050年实现净零电力系统。",
-    "url": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/clean-electricity.html",
-    "attachments": [],
-    "summary_source": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/clean-electricity.html"
-  },
-  {
-    "area": "国际",
-    "region": "澳大利亚",
-    "issuer": "DCCEEW",
-    "topics": [
-      "电价与可再生能源支持机制",
-      "储能与系统灵活性"
-    ],
-    "tool": "收入保障",
+    "tool": "税收抵免",
     "kind": "官方指南",
-    "status": "实施中",
-    "date": "2026-11-27",
-    "title": "澳大利亚容量投资计划（Capacity Investment Scheme）",
-    "summary": "联邦收入承保机制，支持可再生能源发电与可调度清洁容量。官方说明目标为2030年电网可再生能源电力占比82%，并在2030年前新增40吉瓦容量，其中发电26吉瓦、可调度容量14吉瓦。招标安排延续至2027年。",
-    "url": "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme",
+    "status": "已发布",
+    "date": "",
+    "title": "碳氧化物封存税收抵免（45Q）",
+    "summary": "The Credit for Carbon Oxide Sequestration is a credit for qualified carbon oxide captured at a qualified facility using certain carbon capture equipment, which is disposed of in secure geological storage, used as a tertiary injectant in a qualified enhanced oil or natural gas recovery project and disposed of in secure geological storage, or utilized for certain purposes.",
+    "url": "https://www.irs.gov/credits-deductions/credit-for-carbon-oxide-sequestration",
     "attachments": [],
-    "summary_source": "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme"
+    "paragraphs": [
+      "The Credit for Carbon Oxide Sequestration is a credit for qualified carbon oxide captured at a qualified facility using certain carbon capture equipment, which is disposed of in secure geological storage, used as a tertiary injectant in a qualified enhanced oil or natural gas recovery project and disposed of in secure geological storage, or utilized for certain purposes.",
+      "Only qualified carbon oxide captured and disposed of, used, or utilized within the United States or a possession of the United States is considered.",
+      "A qualified facility is any industrial facility or direct air capture facility the construction of which begins before January 1, 2033, and either the construction of carbon capture equipment begins before that date, or the original planning and design of the facility includes installation of carbon capture equipment.",
+      "A direct air capture facility must capture not less than 1000 metric tons of qualified carbon oxide during the taxable year. An electricity generating facility must capture not less than 18,750 metric tons of qualified carbon oxide during the taxable year, and the carbon capture equipment for the applicable generating unit must have a capture design capacity of not less than 75 percent of the baseline carbon oxide production of the unit.",
+      "Any other facility must capture not less than 12,500 metric tons of qualified carbon oxide during the taxable year.",
+      "These dollar amounts are increased by 5 times for qualified facilities and carbon capture equipment meeting prevailing wage and registered apprenticeship requirements.",
+      "The applicable dollar amounts are different for qualified carbon oxide that is captured using carbon capture equipment that is originally placed in service at a qualified facility before the enactment of the Bipartisan Budget Act of 2018.",
+      "The Credit for Carbon Oxide Sequestration is eligible for direct payment or transfer ."
+    ],
+    "summary_source": "https://www.irs.gov/credits-deductions/credit-for-carbon-oxide-sequestration"
+  },
+  {
+    "area": "国际",
+    "region": "欧盟",
+    "issuer": "欧盟委员会",
+    "topics": [
+      "碳市场与碳定价"
+    ],
+    "tool": "碳边境调节",
+    "kind": "官方指南",
+    "status": "已发布",
+    "date": "",
+    "title": "欧盟碳边境调节机制（CBAM）",
+    "summary": "The Carbon Border Adjustment Mechanism (CBAM) is the EU’s tool to address carbon leakage by ensuring that the price of imports reflects their embedded carbon emissions. CBAM complements the EU Emissions Trading System (EU ETS) and supports the EU’s climate objectives while encouraging cleaner industrial production in non-EU countries.",
+    "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+    "attachments": [],
+    "paragraphs": [
+      "The Carbon Border Adjustment Mechanism (CBAM) is the EU’s tool to address carbon leakage by ensuring that the price of imports reflects their embedded carbon emissions. CBAM complements the EU Emissions Trading System (EU ETS) and supports the EU’s climate objectives while encouraging cleaner industrial production in non-EU countries.",
+      "In line with the gradual phase-out of free allowances under the EU ETS, CBAM operated under a transitional phase from 2023 to 2025. As of 1 January 2026, CBAM is applicable under its definitive regime.",
+      "CBAM applies in its definitive regime from 1 January 2026. It introduces obligations for importers, including authorisation requirements, reporting obligations and the purchase and surrender of CBAM certificates corresponding to the embedded carbon emissions of imported goods.",
+      "This section gathers the CBAM legal framework, implementing and delegated acts, guidance documents and technical resources.",
+      "CBAM relies on dedicated IT systems and reporting obligations. The CBAM Registry supports the submission of declarations, the management of certificates, and the monitoring of compliance by competent authorities.",
+      "CBAM applies to imports of selected goods in the following carbon-intensive sectors: cement, iron and steel, aluminium, fertilisers, electricity and hydrogen.",
+      "This section provides information on the verification rules and accreditation framework for verifiers responsible for checking embedded emissions under the CBAM definitive regime.",
+      "The price of CBAM certificates is calculated based on EU Emissions Trading System (EU ETS) allowance auction prices and is published regularly in accordance with the applicable rules."
+    ],
+    "summary_source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en"
+  },
+  {
+    "area": "国际",
+    "region": "德国",
+    "issuer": "",
+    "topics": [
+      "电价与可再生能源支持机制"
+    ],
+    "tool": "可再生能源支持",
+    "kind": "正式文件",
+    "status": "已发布",
+    "date": "",
+    "title": "德国可再生能源法（EEG）合并文本",
+    "summary": "德国《可再生能源法》合并文本规定可再生能源发电的并网、市场溢价及招标等制度。",
+    "url": "https://www.gesetze-im-internet.de/eeg_2014/BJNR106610014.html",
+    "attachments": [],
+    "paragraphs": [
+      "\"Erneuerbare-Energien-Gesetz vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 23 des Gesetzes vom 18. Dezember 2025 (BGBl. 2025 I Nr. 347) geändert worden ist\""
+    ],
+    "field_reviewed": true,
+    "summary_source": "https://www.gesetze-im-internet.de/eeg_2014/BJNR106610014.html"
   }
 ]
