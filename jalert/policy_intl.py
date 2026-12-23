@@ -1,4 +1,5 @@
 """Fetch official international energy policy documents; retain each successful URL."""
+import argparse
 import json
 import re
 import sys
@@ -136,21 +137,24 @@ def seeded(args):
     return [row]
 
 
-def uk(args):
+def uk(args, known=()):
     term,topic,tool=args
-    query=urlencode(dict(q=term,count=28,fields="title,link,format,public_timestamp,description,organisations"))
+    query=urlencode(dict(q=f'"{term}"',count=40,order="-public_timestamp",fields="title,link,format,public_timestamp,description,organisations"))
     results=json.loads(get(UK+"/api/search.json?"+query))["results"]
     rows=[]
     for x in results:
         title=x["title"];fmt=x.get("format","")
         if not any(k in title.lower() for k in [term.lower(),{"contracts for difference":"cfd","uk emissions trading":"uk ets","feed-in tariffs":"feed-in tariff"}.get(term.lower(),term.lower())]):continue
-        if fmt not in {"guidance","detailed_guide","publication","consultation","consultation_outcome","policy_paper","statutory_guidance","regulation"}:continue
+        consultations = {"consultation", "open_consultation", "closed_consultation"}
+        if fmt not in consultations | {"guidance","detailed_guide","publication","consultation_outcome","policy_paper","statutory_guidance","regulation"}:continue
         url=urljoin(UK,x["link"])
+        if url in known:
+            continue
         try:
             d=json.loads(get(UK+"/api/content"+urlsplit(url).path))
             details=d.get("details",{});stamp=(d.get("first_published_at") or x.get("public_timestamp") or "")[:10]
             if not stamp or stamp<"2015" or stamp>str(date.today()):continue
-            kind="征求意见稿" if fmt == "consultation" or d.get("document_type") in {"open_consultation","closed_consultation"} else "官方指南" if "guid" in d.get("document_type","") else "执行文件"
+            kind="征求意见稿" if fmt in consultations or d.get("document_type") in consultations else "官方指南" if "guid" in d.get("document_type","") else "执行文件"
             row=record("英国","、".join(o["title"] for o in x.get("organisations",[]) if o.get("title")),topic,tool,kind,title,url,stamp,d.get("description") or x.get("description"))
             row["updated"]=(d.get("public_updated_at") or "")[:10]
             for a in details.get("attachments") or []:
@@ -179,16 +183,34 @@ def us(args):
 
 
 def main():
+    ap=argparse.ArgumentParser()
+    ap.add_argument("--new-only", action="store_true", help="append new documents without replacing existing records")
+    args=ap.parse_args()
     rows={x["url"]:x for x in json.loads(OUT.read_text(encoding="utf8"))} if OUT.exists() else {}
+    known = frozenset(rows) if args.new_only else frozenset()
+    initial_count = len(rows)
     tasks=[(seeded,a) for a in SEEDS]+[(uk,a) for a in UK_TERMS]+[(us,a) for a in US_TERMS]
     def run(task):
         fn,args=task
         try:
-            result=fn(args);print(fn.__name__,args[0],len(result),flush=True);return result
-        except Exception as exc: print("FAILED",fn.__name__,args[0],str(exc)[:100],file=sys.stderr,flush=True);return []
+            if fn is seeded and args[6] in known:
+                return []
+            result = fn(args, known) if fn is uk else fn(args)
+            print(fn.__name__, args[0], len(result), flush=True)
+            return result
+        except Exception as exc:
+            print("FAILED", fn.__name__, args[0], str(exc)[:100], file=sys.stderr, flush=True)
+            return None
+    searchable = 0
     with ThreadPoolExecutor(10) as pool:
-        for group in pool.map(run,tasks):
+        for (fn, _), group in zip(tasks, pool.map(run,tasks)):
+            if group is None:
+                continue
+            if fn in (uk, us):
+                searchable += 1
             for row in group:
+                if row["url"] in known:
+                    continue
                 if row["url"] in rows:
                     previous = rows[row["url"]]
                     row["topics"]=list(dict.fromkeys(previous["topics"]+row["topics"]))
@@ -197,10 +219,13 @@ def main():
                             row[key]=previous[key]
                     row={**previous, **row}
                 rows[row["url"]]=row
-    if rows:
+    added = len(rows) - initial_count
+    if not searchable and not added:
+        raise SystemExit("No international policy search sources available")
+    if rows and (not args.new_only or added):
         tmp=OUT.with_suffix(".tmp")
         tmp.write_text(json.dumps(sorted(rows.values(),key=lambda x:(x["date"],x["title"]),reverse=True),ensure_ascii=False,indent=2)+"\n",encoding="utf8")
         tmp.replace(OUT)
-    print("International documents:",len(rows))
+    print("International documents:",len(rows),";",added,"new")
 
 if __name__=="__main__":main()

@@ -1,5 +1,9 @@
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
 
 from jalert import policy_cn, policy_intl, policy_render
 
@@ -38,8 +42,36 @@ class DomesticPolicyTests(unittest.TestCase):
         )
         self.assertEqual((issuer, number), ("", ""))
 
+    def test_daily_collection_keeps_reviewed_rows_and_skips_duplicate_numbers(self):
+        existing = {"url": "https://www.ndrc.gov.cn/old", "title": "原有能源文件", "date": "2025-01-01",
+                    "doc_no": "发改能源〔2025〕123号", "summary": "已核验摘要"}
+        duplicate = {**existing, "url": "https://www.nea.gov.cn/duplicate", "summary": "自动抓取摘要"}
+        new = {**existing, "url": "https://www.nea.gov.cn/new", "doc_no": "发改能源〔2025〕124号"}
+        source = {r["url"]: r for r in (duplicate, new)}
+        with TemporaryDirectory() as directory:
+            target = Path(directory) / "policy_cn.json"
+            target.write_text(json.dumps([existing]), encoding="utf-8")
+            with (patch.object(policy_cn, "FILE", target), patch.object(policy_cn, "SEEDS", []),
+                  patch.object(policy_cn, "catalogue", return_value=[existing["url"], *source]),
+                  patch.object(policy_cn, "record", side_effect=source.__getitem__) as collect,
+                  patch("sys.argv", ["policy_cn", "--new-only"])):
+                policy_cn.main()
+            self.assertCountEqual(json.loads(target.read_text(encoding="utf-8")), [existing, new])
+            self.assertEqual(collect.call_count, 2)
+
 
 class InternationalPolicyTests(unittest.TestCase):
+    def test_uk_search_uses_exact_phrase_and_skips_existing_urls(self):
+        known = "https://www.gov.uk/government/publications/capacity-market"
+        results = {"results": [{"title": "Capacity Market", "format": "policy_paper",
+                                "link": urlsplit(known).path}]}
+        with patch.object(policy_intl, "get", return_value=json.dumps(results)) as get:
+            self.assertEqual(policy_intl.uk(("capacity market", policy_intl.SYSTEM, "容量市场"), {known}), [])
+        get.assert_called_once()
+        query = parse_qs(urlsplit(get.call_args.args[0]).query)
+        self.assertEqual(query["q"], ['"capacity market"'])
+        self.assertEqual(query["order"], ["-public_timestamp"])
+
     def test_ignores_captions_and_related_links_but_keeps_official_attachments(self):
         row = policy_intl.record("韩国", "", "核能", "规划", "官方报道", "电力规划",
                                  "https://www.korea.net/policy")

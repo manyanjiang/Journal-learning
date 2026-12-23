@@ -71,5 +71,5 @@ def render(out_path: Path) -> Path:
 
 
 if __name__ == "__main__":
-    target = ROOT / "docs/policy/index.html"
-    print(render(target), "records", len(load_rows()))
+    for target in ("docs/policy/index.html", "docs/preview/policy/index.html"):
+        print(render(ROOT / target), "records", len(load_rows()))

@@ -1,0 +1,78 @@
+name: Policy tracker daily
+
+on:
+  schedule:
+    - cron: "15 0 * * *" # 08:15 China time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/policy-daily.yml"]
+
+permissions:
+  contents: write
+  pages: write
+
+# Share the queue with the daily literature run, which also writes to main.
+concurrency:
+  group: journal-alert
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      TZ: Asia/Shanghai
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect new policies
+        id: collect
+        run: |
+          python -m jalert.policy_cn --new-only & cn=$!
+          python -m jalert.policy_intl --new-only & intl=$!
+          cn_status=0
+          intl_status=0
+          wait "$cn" || cn_status=$?
+          wait "$intl" || intl_status=$?
+          echo "cn_status=$cn_status" >> "$GITHUB_OUTPUT"
+          echo "intl_status=$intl_status" >> "$GITHUB_OUTPUT"
+          if (( cn_status && intl_status )); then
+            echo "::error::Both policy collectors failed; existing pages were kept."
+            exit 1
+          fi
+          if (( cn_status || intl_status )); then
+            echo "::warning::One policy collector failed; results from the other collector will still be published."
+          fi
+      - name: Render and save policy pages
+        run: |
+          python -m unittest discover -s tests -p test_policy.py
+          python -m jalert.policy_render
+          git add -- state/policy_cn.json state/policy_intl.json docs/policy/index.html docs/preview/policy/index.html
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore(policy): collect policies $(date +%F)"
+            git push
+          fi
+      - name: Request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/pages/builds"
+          last_build=$(gh api "$endpoint/latest" --jq 'select(.status == "built") | .commit' || true)
+          if [[ "$last_build" != "$(git rev-parse HEAD)" ]]; then
+            gh api --method POST "$endpoint" --jq '{status, commit}'
+          fi
+      - name: Report collection status
+        if: always()
+        env:
+          CN_STATUS: ${{ steps.collect.outputs.cn_status }}
+          INTL_STATUS: ${{ steps.collect.outputs.intl_status }}
+        run: |
+          printf 'Domestic collector exit status: %s\n\nInternational collector exit status: %s\n' \
+            "${CN_STATUS:-unavailable}" "${INTL_STATUS:-unavailable}" >> "$GITHUB_STEP_SUMMARY"

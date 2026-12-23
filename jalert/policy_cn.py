@@ -205,12 +205,16 @@ def catalogue(section,pages):
             hits=re.findall(r'<a\s+href="(\./(\d{6})/t[^"]+\.shtml)"[^>]*title="([^"]+)"',html)
             if not hits:
                 print(section,n,"no official entries",flush=True)
+                if n == 0:
+                    return None
                 break
             links.extend(urljoin(url,href) for href,month,t in hits if month>="202101" and keep(unescape(t)))
             if min(m for _,m,_ in hits)<"202101":
                 break
         except (ValueError,OSError,subprocess.TimeoutExpired) as exc:
             print(section,n,exc,flush=True)
+            if n == 0:
+                return None
             break
     print(section,"matched links",len(links),flush=True)
     return links
@@ -219,12 +223,19 @@ def catalogue(section,pages):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--pages",type=int,default=1,help="catalogue pages per section; increase for historical recovery")
-    pages=ap.parse_args().pages
-    existing={r["url"]:r for r in json.loads(FILE.read_text(encoding="utf8")) if keep(r.get("title",""))} if FILE.exists() else {}
+    ap.add_argument("--new-only", action="store_true", help="append new documents without replacing existing records")
+    args=ap.parse_args()
+    existing={r["url"]:r for r in json.loads(FILE.read_text(encoding="utf8"))
+              if args.new_only or keep(r.get("title",""))} if FILE.exists() else {}
+    initial_count = len(existing)
     with ThreadPoolExecutor(5) as pool:
         links=set(SEEDS)
-        for group in pool.map(lambda s:catalogue(s,pages),SECTIONS):
-            links.update(group)
+        catalogues = list(pool.map(lambda s:catalogue(s,args.pages),SECTIONS))
+        for group in catalogues:
+            links.update(group or [])
+    if args.new_only:
+        links.difference_update(existing)
+    seen_numbers = {r["doc_no"] for r in existing.values() if r.get("doc_no")}
     def get(url):
         try:
             return record(url)
@@ -233,18 +244,26 @@ def main():
     with ThreadPoolExecutor(8) as pool:
         for row in pool.map(get,sorted(links)):
             if row:
+                if args.new_only and row["doc_no"] in seen_numbers:
+                    continue
+                if row["doc_no"]:
+                    seen_numbers.add(row["doc_no"])
                 previous=existing.get(row["url"], {})
                 for key in ("issuer", "doc_no", "summary", "summary_source", "effective_date"):
                     if previous.get(key) and (previous.get("field_reviewed") or not row[key]):
                         row[key]=previous[key]
                 existing[row["url"]]={**previous, **row}
-    if not existing:
+    added = len(existing) - initial_count
+    if not existing or (not added and all(group is None for group in catalogues)):
         raise SystemExit("No domestic policy records available")
+    if args.new_only and not added:
+        print("Domestic policies: no new documents", flush=True)
+        return
     rows=sorted(existing.values(),key=lambda r:(r["date"],r["title"]),reverse=True)
     tmp=FILE.with_suffix(".tmp")
     tmp.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     tmp.replace(FILE)
-    print("Saved",len(rows),"domestic records",flush=True)
+    print("Saved",len(rows),"domestic records;",added,"new",flush=True)
 
 if __name__=="__main__":
     main()
