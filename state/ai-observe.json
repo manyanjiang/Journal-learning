@@ -1,5 +1,85 @@
 [
   {
+    "title": "Sewer-agnostic AI-enabled urban flood prediction under climate change",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.35553v1 Announce Type: new Abstract: Operational urban pluvial-flood prediction remains difficult because three barriers are rarely solved together: hydraulically complex urban terrain, unavailable or non-shareable sewer-network data, and the high computational cost of two-dimensional simulations. Here we address these barriers through a sewer-agnostic, physics-supervised framework for city-scale flood forecasting. First, we reconstruct a 1 m urban surface from GF-7 stereo imagery and convert the visible DSM into a hydraulically effective terrain by restoring road- and river-connected flow pathways while preserving dominant building barriers. This provides a scalable alternative to case-specific manual terrain correction. Second, we replace explicit sewer-network hydraulics with interpretable spatial parameter fields that represent net drainage, infiltration and surface-loss c",
+    "url": "https://arxiv.org/abs/2612.35553",
+    "pubdate": "2026-12-23",
+    "authors": [
+      "Ao Xu, Tsering Namgyal, Lina Yuan, Jingjie Lu, Ting Liu, Zijiang Song, Min Liu"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-24",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+    "journal": "MIT News",
+    "jabbr": "MIT News",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVN5Y29ycG84cWlkcnRjWkRMVzc0dGlxZUN1WXE0bF9zaDduNXJYdFBteUh0Q3gxN1J4c1lrd01VRVhaZjYwMmwtejl2WjFnZmFPZjdMNXlvUlg4NHNXVUNxZEx2bm1mZVZ0elNNT1NjWVNDbmI4bVRXc3JZZGhwcWxIakxNV0tiX1hXTjN6NXJRMmFSTEY3dkJxaDFGN00?oc=5",
+    "pubdate": "2026-12-22",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-24",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "中国农业大学农经AI智能体1.0正式发布 探索人工智能赋能农林经济管理学科建设新路径",
+    "journal": "中国农业大学新闻网",
+    "jabbr": "中国农业大学新闻网",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zZlVtSHZwWUR6WGlBSU1Uc1VpMDBBQ08wREJkb2toQnNGd0ZobDc0enBFOHRIcXUzMzI0LVNXRXdHSGNMMmc0THp0MGRRZjkwWWRjRzhGdWNoYU1WZk5tRkFTQTF1ek01aHd3bE9XR1RLaVd0YTFZ?oc=5",
+    "pubdate": "2026-12-23",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-24",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
+    "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+    "journal": "量子位",
+    "jabbr": "量子位",
+    "abstract": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+    "url": "https://www.qbitai.com/2026/12/519046.html",
+    "pubdate": "2026-12-23",
+    "authors": [
+      "思邈"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-24",
+    "topic": "科学发现",
+    "topics": [
+      "科学发现"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 1,
+    "tkey": "other"
+  },
+  {
     "title": "Grey Swan Tropical Cyclone Risk in an AI Climate Emulator",
     "journal": "arXiv 预印本",
     "jabbr": "arXiv 预印本",
