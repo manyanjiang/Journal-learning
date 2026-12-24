@@ -905,6 +905,64 @@
   },
   {
     "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "碳市场与碳定价"
+    ],
+    "tool": "排放交易",
+    "kind": "执行文件",
+    "status": "已发布",
+    "date": "2024-05-23",
+    "title": "UK Emissions Trading Scheme scope expansion: waste",
+    "summary": "The UK ETS Authority is seeking views on the implementation of the expansion of the UK Emissions Trading Scheme to energy from waste and waste incineration.",
+    "summary_source": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-scope-expansion-waste",
+    "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-scope-expansion-waste",
+    "attachments": [
+      {
+        "title": "UK Emissions Trading Scheme scope expansion: waste",
+        "url": "https://assets.publishing.service.gov.uk/media/6669a60c9d27ae501186db79/ukets-scope-expansion-consultation-waste.pdf"
+      },
+      {
+        "title": "UK Emissions Trading Scheme scope expansion: waste - analytical annex",
+        "url": "https://assets.publishing.service.gov.uk/media/664dfb7d4f29e1d07fadccde/ukets-scope-expansion-consultation-waste-analytical-annex.pdf"
+      },
+      {
+        "title": "Ehangu cwmpas Cynllun Masnachu Allyriadau’r DU: gwastraff",
+        "url": "https://assets.publishing.service.gov.uk/media/6669a6246c5954022e760e0d/ehangu-cwmpas-cynllun-masnachu-allyriadaur-du-gwastraff.pdf"
+      },
+      {
+        "title": "Ehangu cwmpas Cynllun Masnachu Allyriadau’r DU: gwastraff - atodiad dadansoddol",
+        "url": "https://assets.publishing.service.gov.uk/media/664dfbe9993111924d9d3a00/ehangu-cwmpas-cynllun-masnachu-allyriadau-ets-du-gwastraff-atodiad-dadansoddol.pdf"
+      },
+      {
+        "title": "UK ETS scope expansion to waste: interim Authority response",
+        "url": "https://assets.publishing.service.gov.uk/media/687de90da8ee0c6e06f452d6/uk-ets-energy-from-waste-interim-authority-response.pdf"
+      },
+      {
+        "title": "UK ETS scope expansion to waste: interim Authority response - Analytical annex",
+        "url": "https://assets.publishing.service.gov.uk/media/68760573a8d0255f9fe28e4d/uk-ets-energy-from-waste-analytical-annex.pdf"
+      },
+      {
+        "title": "Ehangu cwmpas Cynllun Masnachu Allyriadau’r DU i wastraff: Ymateb interim yr Awdurdod",
+        "url": "https://assets.publishing.service.gov.uk/media/687e70ea9914d1f63267c62c/uk-ets-energy-from-waste-interim-authority-response-welsh.pdf"
+      },
+      {
+        "title": "Atodiad dadansoddol i ehangu cwmpas Cynllun Masnachu Allyriadau’r DU (CMA): gwastraff – Ymateb interim yr Awdurdod",
+        "url": "https://assets.publishing.service.gov.uk/media/687e71eb9914d1f63267c62d/uk-ets-atodiad-dadansoddol-ehangu-cwmpas-cynllun-masnachu-allyriadaur-du-gwastraff-ymateb.pdf"
+      }
+    ],
+    "updated": "2026-08-26",
+    "paragraphs": [
+      "We have extended the consultation deadline by 2 weeks to allow for further engagement with stakeholders after the election. It will now close on 2 August 2024.",
+      "The UK Emissions Trading Scheme (UK ETS) Authority (UK Government, Scottish Government, Welsh Government and the Department of Agriculture, Environment and Rural Affairs for Northern Ireland) is seeking input on a number of proposals to expand the scheme to include energy from waste and waste incineration.",
+      "The purpose of this consultation is to provide more detail and consult on the implementation of how waste incineration and energy from waste will be included in the scheme from 2026 for the Monitoring, Reporting and Verification (MRV) only period, with full surrender obligations from 2028.",
+      "We would like your views on our proposed approach to expanding the scope of the UK ETS, whether the proposed policy changes are feasible in practice, and whether they will achieve our objectives. In particular, we’re proposing options and / or seeking views on:",
+      "This consultation is open to anyone, but we expect it to be of greatest interest to:"
+    ]
+  },
+  {
+    "area": "国际",
     "region": "美国",
     "issuer": "Treasury Department、Internal Revenue Service",
     "topics": [
@@ -1271,6 +1329,27 @@
       "If you have any questions or would like to liaise regarding the nuclear RAB designation process, then please contact rabdesignation@beis.gov.uk ."
     ],
     "summary_source": "https://www.gov.uk/government/publications/nuclear-regulated-asset-base-rab-model-statement-on-procedure-and-criteria-for-designation"
+  },
+  {
+    "area": "国际",
+    "region": "英国",
+    "issuer": "Department for Energy Security and Net Zero",
+    "topics": [
+      "碳市场与碳定价"
+    ],
+    "tool": "排放交易",
+    "kind": "官方指南",
+    "status": "已发布",
+    "date": "2021-11-29",
+    "title": "Determinations of the UK ETS carbon price",
+    "summary": "Determinations made by the UK ETS Authority under article 46 of the Greenhouse Gas Emission Trading Scheme Order 2020.",
+    "summary_source": "https://www.gov.uk/government/publications/determinations-of-the-uk-ets-carbon-price",
+    "url": "https://www.gov.uk/government/publications/determinations-of-the-uk-ets-carbon-price",
+    "attachments": [],
+    "updated": "2026-11-27",
+    "paragraphs": [
+      "These determinations enable regulators to calculate a number of civil penalties for non-compliance with the UK Emissions Trading Scheme (UK ETS)."
+    ]
   },
   {
     "area": "国际",
