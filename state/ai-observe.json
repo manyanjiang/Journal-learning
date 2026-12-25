@@ -1,5 +1,87 @@
 [
   {
+    "title": "Generative sea ice forecasting with data-driven weather ensembles",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.37961v1 Announce Type: new Abstract: Ships in polar waters plan their routes around and among sea ice features that can shift by several kilometres overnight. Yet operational high-resolution sea ice forecasts are scarce, often deterministic and mostly limited to the Arctic, leaving ships outside well-travelled waters largely in the dark. Here we present Nilas, a generative flow matching model that produces 16-member, 15-day ensemble forecasts of daily sea ice concentration at 6.25 km resolution. Trained on two decades of satellite sea ice observations and atmospheric reanalysis, Nilas is driven at inference time by an AI weather ensemble and runs in minutes on a single GPU. Over two years of forecasts in the Barents and Weddell regions, Nilas reduces the continuous ranked probability score (CRPS) by 29-57% relative to operational systems when verified against the satellite ret",
+    "url": "https://arxiv.org/abs/2612.37961",
+    "pubdate": "2026-12-24",
+    "authors": [
+      "Andrew McDonald, Jonathan Smith, J. Scott Hosking, Andrew Fleming, Richard E. Turner"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-25",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "Show Me the Maths: How Calliope Makes Energy System Models Transparent and Understandable",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.38533v1 Announce Type: new Abstract: Efforts to make energy system optimisation models more transparent have long focused on opening up only code and data. Yet a model's behaviour depends just as much on its mathematical formulation, which most frameworks mix with program code that is used for model building and solving, making the mathematics hard to interpret and modify. The few frameworks with user-readable mathematics depend on proprietary modelling languages or are unable to state when a constraint applies. Here, we present a declarative, YAML-based maths syntax, implemented in version 0.7 of the open-source Calliope framework. It is the sole source of truth for a model's entire formulation: input metadata and data checks, variables, constraints, the objective function, and post-processing. The syntax is human-readable, works with differently indexed input data, is readil",
+    "url": "https://arxiv.org/abs/2612.38533",
+    "pubdate": "2026-12-24",
+    "authors": [
+      "Bryn Pickering, Ivan Ruiz Manuel, Antonio De Padova, Stefan Pfenninger-Lee"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-25",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.38912v1 Announce Type: new Abstract: Accurate prediction of high-impact weather requires capturing both large-scale atmospheric conditions and the energy cascade processes that shape fine-scale atmospheric structures. This requirement challenges existing global AI weather forecasting models and motivates the development of high-resolution regional models. Here, we constructed a 0.1{\\deg} dataset through dynamical downscaling and developed Tianxing-RHRES, a regional AI model that efficiently integrates information associated with cross-scale energy transport to predict atmospheric states at 0.1{\\deg} spatial resolution and 6-h intervals. Compared with ERA5, the downscaled dataset better represents extreme weather events and fine-scale atmospheric structures. Tianxing-RHRES outperforms Aurora and IFS-HRES for most variables and lead times and better reproduces the intensity and ",
+    "url": "https://arxiv.org/abs/2612.38912",
+    "pubdate": "2026-12-24",
+    "authors": [
+      "Shijin Yuan, Ao Li, Bin Mu, Bo Qin, Tianyu Shen, Yuxuan Chen, Xingzhou Wang"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-25",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "地方动态 | 西安交通大学发布人工智能创新发展行动计划，成立数据科学研究院",
+    "journal": "国家数据局",
+    "jabbr": "国家数据局",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jbTZWRmF4a3NsVTZ4eloxd0QwVHVuYW5XQTFOMXNzb1NQcm81eUlWT3NXZFJES25kSENoMTBmOEFXbk1YVHE5WHVVTENMVVFkTmsyd3VBYllZMXp0MGFRQ1MtVEFPOUY1amY4dFRKNC1ZVXBycE55WDVPU3E5QQ?oc=5",
+    "pubdate": "2026-12-24",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-25",
+    "topic": "科学发现",
+    "topics": [
+      "科学发现"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 1,
+    "tkey": "other"
+  },
+  {
     "title": "Sewer-agnostic AI-enabled urban flood prediction under climate change",
     "journal": "arXiv 预印本",
     "jabbr": "arXiv 预印本",
