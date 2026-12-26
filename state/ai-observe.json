@@ -1,5 +1,123 @@
 [
   {
+    "title": "Weather Emulators at the Frontier of Heat Extremes Predictability",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2607.28220v2 Announce Type: replace Abstract: Atmospheric predictability declines rapidly beyond the next ten days, such that forecasts at longer lead times primarily convey large-scale trends rather than specific states. Yet in a warming world, improving early warnings of extreme heat is an increasingly critical challenge. Here we evaluate six state-of-the-art deterministic deep learning weather emulators - Pangu-Weather, FuXi, ArchesWeather, AIFS, GraphCast and Aurora - alongside leading dynamical systems and statistical baselines in forecasting global near-surface temperature and extreme heat at lead times of 10--15 days. We find that several emulators rival or even surpass physics-based forecasts in temperature skill, but do so at the cost of reduced spectral fidelity, in a process widely known as blurring. While all models show some degree of predictive skill for extreme heat,",
+    "url": "https://arxiv.org/abs/2607.28220",
+    "pubdate": "2026-12-25",
+    "authors": [
+      "Cas Decancq, Thomas Mortier, Jessica Keune, Diego G. Miralles"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-26",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "Artificial intelligence, energy demand, and territorial governance: A cybernetic threshold framework for data center expansion",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.40050v1 Announce Type: new Abstract: Artificial intelligence (AI) data centers place growing strain on urban and peri-urban power grids, municipal water supplies, and land, yet current siting forecasts and sustainability checklists remain largely static, leaving local planners blind to nonlinear tipping points. This study develops a coupled nonlinear dynamical framework for territorial data-center governance that integrates Lotka-Volterra community-infrastructure dynamics, saturating Ashby regulatory buffers, shock-recovery simulations, and empirical siting diagnostics. The analysis establishes four results for sustainable urban and regional planning: coupled governance yields superlinear marginal returns rather than diluting as AI scales whenever net local support exceeds resource interference; a critical saturation damping bound stabilizes municipal infrastructure after abru",
+    "url": "https://arxiv.org/abs/2612.40050",
+    "pubdate": "2026-12-25",
+    "authors": [
+      "Francisco Reyne-Pugh"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-26",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 3,
+    "tkey": "other"
+  },
+  {
+    "title": "学校获批2项2026年山东省“人工智能+教育”揭榜挂帅项目",
+    "journal": "青岛农业大学",
+    "jabbr": "青岛农业大学",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OVFh5dlJETzUxcWdhWVpjYXZMYS14SXREZ0ptVDl5VDZuQTJNdVZEZ29TRGJQV21sVjFoSlRTdGd4djVfWkVLcnVpbmV6cWZwcEdvNl9oRTMteTZiQWdhVlFZVmJoQVhDb0g1T3lFaFROVTAydDR1amlfdw?oc=5",
+    "pubdate": "2026-12-25",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-26",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
+    "title": "中国科技云牵头建设国家算力互联互通科研行业节点",
+    "journal": "中国科学院",
+    "jabbr": "中国科学院",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuSE1lY3V1OHFRaFNpNFJMLUZpYnFMR3lyMWlpU0d6RGdfaWZCaXRFN2Uwb2FYbUZkcDVwMnNqcTYxeWs4TVpQUGVPZmVmbHJJMU1sSW9NbV9SYUdMVWlPVUhR?oc=5",
+    "pubdate": "2026-12-25",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-26",
+    "topic": "科学发现",
+    "topics": [
+      "科学发现"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 1,
+    "tkey": "other"
+  },
+  {
+    "title": "【新闻直播间】 国家算力互联互通科研行业节点启动建设",
+    "journal": "中国科学院",
+    "jabbr": "中国科学院",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NaXNrQnp0Z0d2RFYyczJlU1hKZW05bnU4UE5Ud3N3aU1ybVpPTGxjN05aWHc5bnh5ZkZZWE9nemh1LVFrdFV0WUlCOF9MNFdORTJXeC0teEFNOXFhZ1Jmei12dw?oc=5",
+    "pubdate": "2026-12-25",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-26",
+    "topic": "科学发现",
+    "topics": [
+      "科学发现"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 1,
+    "tkey": "other"
+  },
+  {
+    "title": "管理学院成功承办中国管理现代化研究会人工智能与大数据分析专委会年会",
+    "journal": "广东工业大学管理学院",
+    "jabbr": "广东工业大学管理学院",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VWHJqdjViZ2ZQT0J1cFNpTGtWQ0VZV05rU1NPT3ZWOUlxNjEwNW5EdmJ4aFpkdm54Tkk5ajh5VzJIVWJHT3lNb1g4NnhuMkZVaGhrZXVfVQ?oc=5",
+    "pubdate": "2026-12-25",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-26",
+    "topic": "科研实践",
+    "topics": [
+      "科研实践"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 1,
+    "tkey": "other"
+  },
+  {
     "title": "Generative sea ice forecasting with data-driven weather ensembles",
     "journal": "arXiv 预印本",
     "jabbr": "arXiv 预印本",
