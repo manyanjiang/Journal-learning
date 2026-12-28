@@ -3,7 +3,7 @@
     "url": "https://new.tzxm.gov.cn/zckd/fzgh/202612/t20261214_1410554.shtml",
     "source_version": "v-06708d069522",
     "status": "待审核",
-    "coverage": "rules",
+    "coverage": "full",
     "candidates": [
       {
         "parameter_key": "target_share",
@@ -58,7 +58,7 @@
   "p-f6ec6b8e037ae268": {
     "url": "https://new.tzxm.gov.cn/zckd/gfxwj/202611/t20261126_1409092.shtml",
     "source_version": "v-200519582be5",
-    "status": "待审核",
+    "status": "提取异常",
     "coverage": "rules",
     "candidates": [
       {
@@ -90,7 +90,7 @@
   "p-1dcdebd9560a80b3": {
     "url": "https://www.mee.gov.cn/zcwj/gwywj/202610/t20261010_1175967.shtml",
     "source_version": "v-2bd59077a115",
-    "status": "待审核",
+    "status": "提取异常",
     "coverage": "rules",
     "candidates": [
       {
@@ -147,41 +147,41 @@
     "url": "https://new.tzxm.gov.cn/zckd/fzgh/202607/t20260727_1406683.shtml",
     "source_version": "v-48305d4fe2a9",
     "status": "待审核",
-    "coverage": "rules",
+    "coverage": "full",
     "candidates": []
   },
   "p-745ab8cd5b3ca955": {
     "url": "https://new.tzxm.gov.cn/zckd/fzgh/202606/t20260630_1406160.shtml",
     "source_version": "v-05709ec0e186",
     "status": "待审核",
-    "coverage": "rules",
+    "coverage": "full",
     "candidates": []
   },
   "p-5712d4bcd86588f5": {
     "url": "https://new.tzxm.gov.cn/zckd/cyzc/202509/t20250915_1400468.shtml",
     "source_version": "v-a7589d91cf34",
-    "status": "待审核",
-    "coverage": "rules",
+    "status": "提取异常",
+    "coverage": "none",
     "candidates": []
   },
   "p-e926b7bcad7b732e": {
     "url": "https://new.tzxm.gov.cn/zckd/cyzc/202502/t20250219_1396234.shtml",
     "source_version": "v-02ed0a595adc",
     "status": "待审核",
-    "coverage": "rules",
+    "coverage": "full",
     "candidates": []
   },
   "p-2655a2985b75059b": {
     "url": "https://new.tzxm.gov.cn/zckd/cyzc/202411/t20241111_1394404.shtml",
     "source_version": "v-0e7ef79ee461",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-f2c85fc802d514ba": {
     "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202311/t20231110_1361897.html",
     "source_version": "v-02aa5d792b67",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": [
       {
@@ -237,7 +237,7 @@
   "p-478638f18a396b15": {
     "url": "https://new.tzxm.gov.cn/zckd/cyzc/202212/t20221215_1343582.shtml",
     "source_version": "v-6a38bec55da1",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": [
       {
@@ -269,28 +269,28 @@
   "p-74a0aa32220f35ef": {
     "url": "https://new.tzxm.gov.cn/zckd/fzgh/202205/t20220526_1325632.shtml",
     "source_version": "v-6cec1b9c59a9",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-e6bb37f3947403d3": {
     "url": "https://new.tzxm.gov.cn/zckd/fzgh/202204/t20220418_1322302.shtml",
     "source_version": "v-dbc4711c8a2a",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-b5b1e70f8e2bb4fc": {
     "url": "https://new.tzxm.gov.cn/zckd/jdhy/202203/t20220328_1320715.shtml",
     "source_version": "v-b48e5f0fae94",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-e532869af317f718": {
     "url": "https://new.tzxm.gov.cn/zckd/jdhy/202203/t20220328_1320716.shtml",
     "source_version": "v-586bcf1912f2",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": [
       {
@@ -394,14 +394,14 @@
   "p-afba59afa81ee3ef": {
     "url": "https://new.tzxm.gov.cn/zckd/jdhy/202203/t20220328_1320718.shtml",
     "source_version": "v-b0a60c935472",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-ef0e94ef86012615": {
     "url": "https://new.tzxm.gov.cn/zckd/jdhy/202203/t20220324_1320181.shtml",
     "source_version": "v-22c67e012b8b",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": [
       {
@@ -461,21 +461,21 @@
   "p-700fb9c540ffadb4": {
     "url": "https://new.tzxm.gov.cn/zckd/fzgh/202203/t20220328_1320719.shtml",
     "source_version": "v-26841376d85b",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-0b8fbc87c09cf2b1": {
     "url": "https://new.tzxm.gov.cn/zckd/fzgh/202203/t20220324_1320183.shtml",
     "source_version": "v-11a37c081659",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-a86c34c09927afe2": {
     "url": "https://new.tzxm.gov.cn/zckd/jdhy/202203/t20220314_1319303.shtml",
     "source_version": "v-51104cf75dac",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
@@ -492,14 +492,14 @@
   "p-47faf64e68399d21": {
     "url": "https://new.tzxm.gov.cn/zckd/cyzc/202103/t20210312_1269440.shtml",
     "source_version": "v-00d720e59bde",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-a5f5365e3e61c0d2": {
     "url": "https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406",
     "source_version": "v-75a87063071c",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": [
       {
@@ -555,63 +555,63 @@
   "p-eb09c5d2a83d33df": {
     "url": "https://www.irs.gov/credits-deductions/credit-for-carbon-oxide-sequestration",
     "source_version": "v-599d0ecca008",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-87b882d1af107081": {
     "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
     "source_version": "v-1d9e7d01190f",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-6f239bc8f80a6afe": {
     "url": "https://www.gesetze-im-internet.de/eeg_2014/BJNR106610014.html",
     "source_version": "v-ad6c8ac9eec6",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-ed721cd7b502ea36": {
     "url": "https://www.gov.uk/government/publications/renewables-obligation-level-calculations-2027-to-2028",
     "source_version": "v-bca34ea3b97d",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-abea8943179f1b7c": {
     "url": "https://www.gov.uk/government/consultations/capacity-market-new-technologies-2026",
     "source_version": "v-77fc358ac035",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-0077de441ec823db": {
     "url": "https://www.gov.uk/guidance/uk-emissions-trading-scheme-for-maritime-how-to-comply",
     "source_version": "v-6b772744571a",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-d0781d6f3fd1a6a9": {
     "url": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-7-results",
     "source_version": "v-9a9b2a41732c",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-56ebc2bda47687e2": {
     "url": "https://www.gov.uk/government/publications/renewables-obligation-level-calculations-2026-to-2027",
     "source_version": "v-d3079bbc0740",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-b7cba801b59b2621": {
     "url": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview",
     "source_version": "v-7415c2396d22",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": [
       {
@@ -643,7 +643,7 @@
   "p-df23739ade91bcad": {
     "url": "https://www.gov.uk/government/publications/capacity-market-guidance-concerning-the-definition-of-capital-expenditure",
     "source_version": "v-d709b752736a",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
@@ -665,7 +665,7 @@
   "p-78ec1d1e018ec886": {
     "url": "https://www.gov.uk/government/publications/renewables-obligation-level-calculations-2025-to-2026",
     "source_version": "v-fe3c2524f8c8",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
@@ -677,7 +677,7 @@
   "p-f336025ed513309c": {
     "url": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-6-results",
     "source_version": "v-d5640346146e",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
@@ -709,63 +709,63 @@
   "p-f66df03971044bd0": {
     "url": "https://www.gov.uk/government/consultations/modifications-to-the-sizewell-c-regulated-asset-base-licence",
     "source_version": "v-3a66ff501306",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-b8dcfc5350b7c985": {
     "url": "https://www.gov.uk/government/consultations/nuclear-regulated-asset-base-rab-industry-code-and-licence-modifications",
     "source_version": "v-57e75cf4ce9f",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-3e79db6ce54c3669": {
     "url": "https://www.gov.uk/government/consultations/capacity-market-2023-phase-2-proposals-and-10-year-review",
     "source_version": "v-5a47edb62e64",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-2da4c15601e8fba4": {
     "url": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-5-results",
     "source_version": "v-746e357aa0b5",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-775110b75f59d6e5": {
     "url": "https://www.gov.uk/government/publications/development-costs-and-the-nuclear-regulated-asset-base-rab-model",
     "source_version": "v-6088da2f7a33",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-7cb072cc57ae7ac5": {
     "url": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-4-results",
     "source_version": "v-768a054ec875",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-69979c25ad2b48ea": {
     "url": "https://www.gov.uk/government/consultations/revenue-stream-for-the-nuclear-regulated-asset-base-rab-model",
     "source_version": "v-9b81b0b8c881",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-0b829fe068b2fb18": {
     "url": "https://www.gov.uk/government/publications/nuclear-regulated-asset-base-rab-model-statement-on-procedure-and-criteria-for-designation",
     "source_version": "v-c4cc91c96c27",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-e5dcab772e399139": {
     "url": "https://www.gov.uk/government/publications/renewables-obligation-level-calculations-2022-to-2023",
     "source_version": "v-f797f945d223",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
@@ -777,7 +777,7 @@
   "p-abad3c007efd51ca": {
     "url": "https://www.gov.uk/guidance/uk-emissions-trading-scheme-for-aviation-how-to-comply",
     "source_version": "v-567a17d72730",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
@@ -789,28 +789,28 @@
   "p-ff738764ef6b7be7": {
     "url": "https://www.gov.uk/guidance/uk-ets-apply-for-free-allocation",
     "source_version": "v-88fdea511b1b",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-882b475df54aeca6": {
     "url": "https://www.gov.uk/guidance/uk-ets-apply-for-an-emissions-monitoring-plan-emp",
     "source_version": "v-04eb94e94210",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-8a66e94ae3606e4b": {
     "url": "https://www.gov.uk/government/publications/renewables-obligation-level-calculations-2021-to-2022",
     "source_version": "v-be489a5293f2",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-3976d6a14a974c7a": {
     "url": "https://www.gov.uk/government/publications/carbon-emissions-limits-in-the-capacity-market",
     "source_version": "v-d357af1e5a11",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
@@ -832,63 +832,63 @@
   "p-8ad4423547c755c9": {
     "url": "https://www.gov.uk/government/publications/legislation-for-a-uk-emissions-trading-system",
     "source_version": "v-9c65687c4ea2",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-a112a1aebb9084fa": {
     "url": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-3-results",
     "source_version": "v-1c0e01def931",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-e28aaf50691f6b67": {
     "url": "https://www.gov.uk/government/consultations/regulated-asset-base-rab-model-for-nuclear",
     "source_version": "v-7df27676a575",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-48ac23bf266bb43c": {
     "url": "https://www.gov.uk/government/consultations/capacity-market-carbon-dioxide-emissions-limits",
     "source_version": "v-2c211bee2345",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-3123e6375bb8f090": {
     "url": "https://www.gov.uk/government/publications/renewables-obligation-and-small-scale-feed-in-tariffs-companies-awarded-compensation",
     "source_version": "v-955809dea414",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-41c7a7ccb6f7f6d5": {
     "url": "https://www.gov.uk/government/publications/contracts-for-difference-standard-terms-and-conditions-version-2-march-2017",
     "source_version": "v-621504235525",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-c6b093339e9a6782": {
     "url": "https://www.gov.uk/government/publications/roles-and-responsibilities-under-the-capacity-market",
     "source_version": "v-6106fd7a466c",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-6d91474d4e496888": {
     "url": "https://www.gov.uk/government/publications/guidance-on-community-ownership-models-under-the-feed-in-tariffs-scheme",
     "source_version": "v-58c35e992330",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-ba5fd887af90bb7d": {
     "url": "https://www.gov.uk/government/consultations/draft-renewables-obligation-order-2015",
     "source_version": "v-7b57018ea57e",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
@@ -975,7 +975,7 @@
   "p-65c7009c92beac32": {
     "url": "https://www.gov.uk/government/publications/contracts-for-difference-and-capacity-market-scheme-update-2026",
     "source_version": "v-0f9463b28299",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
@@ -987,105 +987,105 @@
   "p-eed67db97c502498": {
     "url": "https://www.gov.uk/government/consultations/wholesale-contracts-for-difference",
     "source_version": "v-f68727214bbe",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-bc6ff5d081932c23": {
     "url": "https://www.gov.uk/government/consultations/capacity-market-changes-for-prequalification-2027",
     "source_version": "v-475eb9fe3650",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-7e4ae79772e2cd17": {
     "url": "https://www.gov.uk/government/publications/feed-in-tariffs-scheme-modifications-to-supplier-licence-conditions",
     "source_version": "v-80428abdd698",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-a48494b64df4b5ef": {
     "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-treatment-of-sustainable-aviation-fuel",
     "source_version": "v-bad2bab6d53f",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-30d2956dd08b8e38": {
     "url": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-8-clean-industry-bonus-framework-and-guidance",
     "source_version": "v-8628d779743f",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-8428f79d834f4337": {
     "url": "https://www.gov.uk/government/consultations/capacity-market-proposals-to-integrate-low-carbon-technologies-and-enhance-delivery-assurance-ahead-of-prequalification-2026",
     "source_version": "v-663768a11559",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-e9df3c5de3f9e4e0": {
     "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-emissions-from-international-maritime-voyages",
     "source_version": "v-d2137da00690",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-fdfa00d910f1dedc": {
     "url": "https://www.gov.uk/government/consultations/feed-in-tariffs-fit-scheme-indexation-changes",
     "source_version": "v-e1ce35a3cf6b",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-af8f58356c376b1d": {
     "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity",
     "source_version": "v-5be9888c2cb6",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-d5707c80171152af": {
     "url": "https://www.gov.uk/government/consultations/capacity-market-proposed-changes-for-prequalification-2026",
     "source_version": "v-a3f1bc5fe781",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-02681070a4602ec1": {
     "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-ccs-non-pipeline-transport-of-carbon-dioxide",
     "source_version": "v-146bf5755fac",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-dde752716bd32da4": {
     "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-scope-expansion-waste",
     "source_version": "v-dc436a264935",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-b0e31a8c4b3559be": {
     "url": "https://www.gov.uk/government/publications/determinations-of-the-uk-ets-carbon-price",
     "source_version": "v-77e1d082bbbb",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-bbe300b4de8142ac": {
     "url": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
     "source_version": "v-f2fd9afc689a",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   },
   "p-f884b180b9d279e5": {
     "url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets",
     "source_version": "v-3afa35ecb451",
-    "status": "待审核",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": []
   }

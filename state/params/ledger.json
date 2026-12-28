@@ -1,8 +1,69 @@
 {
   "utc_date": "2026-12-28",
-  "neurons": 0.0,
-  "requests": 0,
+  "neurons": 1547.8629099999998,
+  "requests": 12,
   "stopped": false,
   "stop_reason": "",
-  "calls": []
+  "calls": [
+    {
+      "ok": true,
+      "neurons": 224.422,
+      "reason": ""
+    },
+    {
+      "ok": true,
+      "neurons": 306.088,
+      "reason": ""
+    },
+    {
+      "ok": true,
+      "neurons": 306.088,
+      "reason": ""
+    },
+    {
+      "ok": false,
+      "neurons": 0,
+      "reason": "'str' object has no attribute 'get'"
+    },
+    {
+      "ok": true,
+      "neurons": 154.905,
+      "reason": ""
+    },
+    {
+      "ok": true,
+      "neurons": 153.676,
+      "reason": ""
+    },
+    {
+      "ok": true,
+      "neurons": 41.793,
+      "reason": ""
+    },
+    {
+      "ok": true,
+      "neurons": 35.885,
+      "reason": ""
+    },
+    {
+      "ok": true,
+      "neurons": 38.343,
+      "reason": ""
+    },
+    {
+      "ok": true,
+      "neurons": 122.965,
+      "reason": ""
+    },
+    {
+      "ok": true,
+      "neurons": 122.965,
+      "reason": ""
+    },
+    {
+      "ok": true,
+      "neurons": 40.735,
+      "reason": ""
+    }
+  ]
 }
