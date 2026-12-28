@@ -1,270 +1,7 @@
 {
-  "updated": "2026-12-28T04:37:47.570398+00:00",
+  "updated": "2026-12-28T04:41:17.672066+00:00",
   "label": "机器候选，未经核实",
   "policies": [
-    {
-      "policy_id": "p-65c7009c92beac32",
-      "url": "https://www.gov.uk/government/publications/contracts-for-difference-and-capacity-market-scheme-update-2026",
-      "title": "英国电力容量市场：机制更新与容量提供方义务",
-      "source_version": "v-0f9463b28299",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-eed67db97c502498",
-      "url": "https://www.gov.uk/government/consultations/wholesale-contracts-for-difference",
-      "title": "Wholesale Contracts for Difference",
-      "source_version": "v-f68727214bbe",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-bc6ff5d081932c23",
-      "url": "https://www.gov.uk/government/consultations/capacity-market-changes-for-prequalification-2027",
-      "title": "Capacity Market: changes for Prequalification 2027",
-      "source_version": "v-475eb9fe3650",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-7e4ae79772e2cd17",
-      "url": "https://www.gov.uk/government/publications/feed-in-tariffs-scheme-modifications-to-supplier-licence-conditions",
-      "title": "Feed-in Tariffs scheme: modifications to supplier licence conditions",
-      "source_version": "v-80428abdd698",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-a48494b64df4b5ef",
-      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-treatment-of-sustainable-aviation-fuel",
-      "title": "UK Emissions Trading Scheme: Treatment of sustainable aviation fuel",
-      "source_version": "v-bad2bab6d53f",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-30d2956dd08b8e38",
-      "url": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-8-clean-industry-bonus-framework-and-guidance",
-      "title": "Contracts for Difference (CfD) Allocation Round 8: Clean Industry Bonus framework and guidance",
-      "source_version": "v-8628d779743f",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-a5f5365e3e61c0d2",
-      "url": "https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406",
-      "title": "韩国第十一次电力供需基本计划：两座核电站建设安排",
-      "source_version": "v-75a87063071c",
-      "status": "需复核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [
-        {
-          "candidate_id": "run-2026-12-28-61c0d2-c001",
-          "parameter_key": "target_share",
-          "name": null,
-          "subject": null,
-          "region": "韩国",
-          "modality": "说明",
-          "operator": "=",
-          "raw_value": "80%",
-          "value": 0.8,
-          "unit": "ratio",
-          "numerator": null,
-          "denominator": null,
-          "period": null,
-          "effective_from": null,
-          "effective_to": null,
-          "date_precision": null,
-          "exceptions": [],
-          "conditions": [],
-          "evidence": [
-            {
-              "segment_id": "P02",
-              "quote": "80%"
-            }
-          ],
-          "source_type": "规则提取",
-          "review_state": "待审核",
-          "label": "机器候选，未经核实"
-        },
-        {
-          "candidate_id": "run-2026-12-28-61c0d2-c002",
-          "parameter_key": "target_share",
-          "name": null,
-          "subject": null,
-          "region": "韩国",
-          "modality": "说明",
-          "operator": "=",
-          "raw_value": "60%",
-          "value": 0.6,
-          "unit": "ratio",
-          "numerator": null,
-          "denominator": null,
-          "period": null,
-          "effective_from": null,
-          "effective_to": null,
-          "date_precision": null,
-          "exceptions": [],
-          "conditions": [],
-          "evidence": [
-            {
-              "segment_id": "P02",
-              "quote": "60%"
-            }
-          ],
-          "source_type": "规则提取",
-          "review_state": "待审核",
-          "label": "机器候选，未经核实"
-        }
-      ],
-      "historical": []
-    },
-    {
-      "policy_id": "p-8428f79d834f4337",
-      "url": "https://www.gov.uk/government/consultations/capacity-market-proposals-to-integrate-low-carbon-technologies-and-enhance-delivery-assurance-ahead-of-prequalification-2026",
-      "title": "Capacity Market: proposals to integrate low carbon technologies and enhance delivery assurance ahead of Prequalification 2026",
-      "source_version": "v-663768a11559",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-e9df3c5de3f9e4e0",
-      "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-emissions-from-international-maritime-voyages",
-      "title": "UK ETS scope expansion: emissions from international maritime voyages",
-      "source_version": "v-d2137da00690",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-fdfa00d910f1dedc",
-      "url": "https://www.gov.uk/government/consultations/feed-in-tariffs-fit-scheme-indexation-changes",
-      "title": "Feed-in Tariffs (FiT) scheme: indexation changes",
-      "source_version": "v-e1ce35a3cf6b",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-af8f58356c376b1d",
-      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity",
-      "title": "UK Emissions Trading Scheme: Regional aviation connectivity",
-      "source_version": "v-5be9888c2cb6",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-d5707c80171152af",
-      "url": "https://www.gov.uk/government/consultations/capacity-market-proposed-changes-for-prequalification-2026",
-      "title": "Capacity Market: proposed changes for Prequalification 2026",
-      "source_version": "v-a3f1bc5fe781",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-02681070a4602ec1",
-      "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-ccs-non-pipeline-transport-of-carbon-dioxide",
-      "title": "UK ETS scope expansion - CCS: non-pipeline transport of carbon dioxide",
-      "source_version": "v-146bf5755fac",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-dde752716bd32da4",
-      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-scope-expansion-waste",
-      "title": "UK Emissions Trading Scheme scope expansion: waste",
-      "source_version": "v-dc436a264935",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-b0e31a8c4b3559be",
-      "url": "https://www.gov.uk/government/publications/determinations-of-the-uk-ets-carbon-price",
-      "title": "Determinations of the UK ETS carbon price",
-      "source_version": "v-77e1d082bbbb",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-bbe300b4de8142ac",
-      "url": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
-      "title": "Taking part in the UK Emissions Trading Scheme markets",
-      "source_version": "v-f2fd9afc689a",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-f884b180b9d279e5",
-      "url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets",
-      "title": "Participating in the UK Emissions Trading Scheme (UK ETS)",
-      "source_version": "v-3afa35ecb451",
-      "status": "待审核",
-      "coverage": "rules",
-      "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
     {
       "policy_id": "p-d28969186caf9a88",
       "url": "https://new.tzxm.gov.cn/zckd/fzgh/202612/t20261214_1410554.shtml",
@@ -273,7 +10,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-af9a88-c001",
@@ -344,7 +81,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-7ae268-c001",
@@ -386,7 +123,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-0a80b3-c001",
@@ -457,7 +194,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -469,7 +206,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -481,7 +218,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -493,7 +230,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -505,7 +242,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -517,7 +254,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-d514ba-c001",
@@ -588,7 +325,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-396b15-c001",
@@ -630,7 +367,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -642,7 +379,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -654,7 +391,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -666,7 +403,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-17f718-c001",
@@ -795,7 +532,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -807,7 +544,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-012615-c001",
@@ -878,7 +615,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -890,7 +627,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -902,31 +639,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-1c0fd7e91c612102",
-      "url": "https://www.gov.cn/zhengce/zhengceku/2021-10/26/content_5644984.htm",
-      "title": "国务院关于印发2030年前碳达峰行动方案的通知",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-2de14b6a53db6831",
-      "url": "https://www.gov.cn/zhengce/2021-10/24/content_5644613.htm",
-      "title": "中共中央 国务院关于完整准确全面贯彻新发展理念做好碳达峰碳中和工作的意见",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -938,19 +651,31 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
     {
-      "policy_id": "p-fed953130b4c2c36",
-      "url": "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme",
-      "title": "澳大利亚容量投资计划（Capacity Investment Scheme）",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "policy_id": "p-65c7009c92beac32",
+      "url": "https://www.gov.uk/government/publications/contracts-for-difference-and-capacity-market-scheme-update-2026",
+      "title": "英国电力容量市场：机制更新与容量提供方义务",
+      "source_version": "v-0f9463b28299",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-eed67db97c502498",
+      "url": "https://www.gov.uk/government/consultations/wholesale-contracts-for-difference",
+      "title": "Wholesale Contracts for Difference",
+      "source_version": "v-f68727214bbe",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -962,7 +687,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -974,7 +699,19 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-bc6ff5d081932c23",
+      "url": "https://www.gov.uk/government/consultations/capacity-market-changes-for-prequalification-2027",
+      "title": "Capacity Market: changes for Prequalification 2027",
+      "source_version": "v-475eb9fe3650",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -986,20 +723,115 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
     {
-      "policy_id": "p-aca2b87da4e933a4",
-      "url": "https://www.ecologie.gouv.fr/politiques-publiques/programmations-pluriannuelles-lenergie-ppe",
-      "title": "法国第三份能源多年期规划（PPE3）",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "policy_id": "p-7e4ae79772e2cd17",
+      "url": "https://www.gov.uk/government/publications/feed-in-tariffs-scheme-modifications-to-supplier-licence-conditions",
+      "title": "Feed-in Tariffs scheme: modifications to supplier licence conditions",
+      "source_version": "v-80428abdd698",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-a48494b64df4b5ef",
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-treatment-of-sustainable-aviation-fuel",
+      "title": "UK Emissions Trading Scheme: Treatment of sustainable aviation fuel",
+      "source_version": "v-bad2bab6d53f",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-30d2956dd08b8e38",
+      "url": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-8-clean-industry-bonus-framework-and-guidance",
+      "title": "Contracts for Difference (CfD) Allocation Round 8: Clean Industry Bonus framework and guidance",
+      "source_version": "v-8628d779743f",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-a5f5365e3e61c0d2",
+      "url": "https://www.korea.net/NewsFocus/policies/view?articleId=286433&koreanId=286406",
+      "title": "韩国第十一次电力供需基本计划：两座核电站建设安排",
+      "source_version": "v-75a87063071c",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [
+        {
+          "candidate_id": "run-2026-12-28-61c0d2-c001",
+          "parameter_key": "target_share",
+          "name": null,
+          "subject": null,
+          "region": "韩国",
+          "modality": "说明",
+          "operator": "=",
+          "raw_value": "80%",
+          "value": 0.8,
+          "unit": "ratio",
+          "numerator": null,
+          "denominator": null,
+          "period": null,
+          "effective_from": null,
+          "effective_to": null,
+          "date_precision": null,
+          "exceptions": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "segment_id": "P02",
+              "quote": "80%"
+            }
+          ],
+          "source_type": "规则提取",
+          "review_state": "待审核",
+          "label": "机器候选，未经核实"
+        },
+        {
+          "candidate_id": "run-2026-12-28-61c0d2-c002",
+          "parameter_key": "target_share",
+          "name": null,
+          "subject": null,
+          "region": "韩国",
+          "modality": "说明",
+          "operator": "=",
+          "raw_value": "60%",
+          "value": 0.6,
+          "unit": "ratio",
+          "numerator": null,
+          "denominator": null,
+          "period": null,
+          "effective_from": null,
+          "effective_to": null,
+          "date_precision": null,
+          "exceptions": [],
+          "conditions": [],
+          "evidence": [
+            {
+              "segment_id": "P02",
+              "quote": "60%"
+            }
+          ],
+          "source_type": "规则提取",
+          "review_state": "待审核",
+          "label": "机器候选，未经核实"
+        }
+      ],
       "historical": []
     },
     {
@@ -1010,7 +842,67 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-8428f79d834f4337",
+      "url": "https://www.gov.uk/government/consultations/capacity-market-proposals-to-integrate-low-carbon-technologies-and-enhance-delivery-assurance-ahead-of-prequalification-2026",
+      "title": "Capacity Market: proposals to integrate low carbon technologies and enhance delivery assurance ahead of Prequalification 2026",
+      "source_version": "v-663768a11559",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-e9df3c5de3f9e4e0",
+      "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-emissions-from-international-maritime-voyages",
+      "title": "UK ETS scope expansion: emissions from international maritime voyages",
+      "source_version": "v-d2137da00690",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-fdfa00d910f1dedc",
+      "url": "https://www.gov.uk/government/consultations/feed-in-tariffs-fit-scheme-indexation-changes",
+      "title": "Feed-in Tariffs (FiT) scheme: indexation changes",
+      "source_version": "v-e1ce35a3cf6b",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-af8f58356c376b1d",
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity",
+      "title": "UK Emissions Trading Scheme: Regional aviation connectivity",
+      "source_version": "v-5be9888c2cb6",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-d5707c80171152af",
+      "url": "https://www.gov.uk/government/consultations/capacity-market-proposed-changes-for-prequalification-2026",
+      "title": "Capacity Market: proposed changes for Prequalification 2026",
+      "source_version": "v-a3f1bc5fe781",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1022,7 +914,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1034,7 +926,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-9b2621-c001",
@@ -1076,67 +968,19 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
     {
-      "policy_id": "p-92406d70abaa21f6",
-      "url": "https://www.enecho.meti.go.jp/en/category/others/basic_plan/",
-      "title": "日本第七次战略能源计划",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-8c8c230c91b8fcf9",
-      "url": "https://www.federalregister.gov/documents/2025/01/15/2025-00196/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit",
-      "title": "Section 45Y Clean Electricity Production Credit and Section 48E Clean Electricity Investment Credit",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-03acc89108aa4bfc",
-      "url": "https://www.federalregister.gov/documents/2025/01/13/2025-00331/guidance-on-clean-electricity-low-income-communities-bonus-credit-amount-program",
-      "title": "Guidance on Clean Electricity Low-Income Communities Bonus Credit Amount Program",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-ef4b163525c2f7fc",
-      "url": "https://www.federalregister.gov/documents/2025/01/10/2024-31513/credit-for-production-of-clean-hydrogen-and-energy-credit",
-      "title": "Credit for Production of Clean Hydrogen and Energy Credit",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-6b95b4721d411df8",
-      "url": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/clean-electricity.html",
-      "title": "加拿大清洁电力法规（Clean Electricity Regulations）",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "policy_id": "p-02681070a4602ec1",
+      "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-ccs-non-pipeline-transport-of-carbon-dioxide",
+      "title": "UK ETS scope expansion - CCS: non-pipeline transport of carbon dioxide",
+      "source_version": "v-146bf5755fac",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1148,19 +992,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-cdffc02ea4e7b1f8",
-      "url": "https://www.federalregister.gov/documents/2024/09/03/2024-19617/guidance-on-clean-electricity-low-income-communities-bonus-credit-amount-program",
-      "title": "Guidance on Clean Electricity Low-Income Communities Bonus Credit Amount Program",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1172,67 +1004,19 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
     {
-      "policy_id": "p-896fc0dab6d987c0",
-      "url": "https://www.federalregister.gov/documents/2024/07/18/2024-15718/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit",
-      "title": "Section 45Y Clean Electricity Production Credit and Section 48E Clean Electricity Investment Credit; Correction",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-50b3be1018a2a261",
-      "url": "https://www.federalregister.gov/documents/2024/06/03/2024-11719/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit",
-      "title": "Section 45Y Clean Electricity Production Credit and Section 48E Clean Electricity Investment Credit",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-71e7f4888a276036",
-      "url": "https://www.federalregister.gov/documents/2024/04/11/2024-07644/section-45v-credit-for-production-of-clean-hydrogen-section-48a15-election-to-treat-clean-hydrogen",
-      "title": "Section 45V Credit for Production of Clean Hydrogen; Section 48(a)(15) Election To Treat Clean Hydrogen Production Facilities as Energy Property",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-b536c12560a7922d",
-      "url": "https://www.federalregister.gov/documents/2024/03/04/2024-04304/section-45v-credit-for-production-of-clean-hydrogen-section-48a15-election-to-treat-clean-hydrogen",
-      "title": "Section 45V Credit for Production of Clean Hydrogen; Section 48(a)(15) Election To Treat Clean Hydrogen Production Facilities as Energy Property; Correction",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-542072089881e76b",
-      "url": "https://www.federalregister.gov/documents/2023/12/26/2023-28359/section-45v-credit-for-production-of-clean-hydrogen-section-48a15-election-to-treat-clean-hydrogen",
-      "title": "Section 45V Credit for Production of Clean Hydrogen; Section 48(a)(15) Election To Treat Clean Hydrogen Production Facilities as Energy Property",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "policy_id": "p-dde752716bd32da4",
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-scope-expansion-waste",
+      "title": "UK Emissions Trading Scheme scope expansion: waste",
+      "source_version": "v-dc436a264935",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1244,7 +1028,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1256,7 +1040,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1268,7 +1052,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1280,7 +1064,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1292,7 +1076,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1304,7 +1088,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1316,7 +1100,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1328,7 +1112,19 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-b0e31a8c4b3559be",
+      "url": "https://www.gov.uk/government/publications/determinations-of-the-uk-ets-carbon-price",
+      "title": "Determinations of the UK ETS carbon price",
+      "source_version": "v-77e1d082bbbb",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1340,19 +1136,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-b041303adbbbc2fb",
-      "url": "https://www.federalregister.gov/documents/2021/03/30/2021-05156/credit-for-carbon-oxide-sequestration-correction",
-      "title": "Credit for Carbon Oxide Sequestration; Correction",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1364,19 +1148,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-153a18483f2f2206",
-      "url": "https://www.federalregister.gov/documents/2021/01/15/2021-00302/credit-for-carbon-oxide-sequestration",
-      "title": "Credit for Carbon Oxide Sequestration",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1388,7 +1160,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1400,7 +1172,31 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-bbe300b4de8142ac",
+      "url": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
+      "title": "Taking part in the UK Emissions Trading Scheme markets",
+      "source_version": "v-f2fd9afc689a",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-f884b180b9d279e5",
+      "url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets",
+      "title": "Participating in the UK Emissions Trading Scheme (UK ETS)",
+      "source_version": "v-3afa35ecb451",
+      "status": "待审核",
+      "coverage": "rules",
+      "missing_source": false,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1412,7 +1208,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1424,43 +1220,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-462ab7a4939ed271",
-      "url": "https://www.federalregister.gov/documents/2020/07/22/2020-15237/credit-for-carbon-oxide-sequestration-hearing",
-      "title": "Credit for Carbon Oxide Sequestration; Hearing",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-2cea9e10689ddbe1",
-      "url": "https://www.federalregister.gov/documents/2020/06/30/2020-14033/credit-for-carbon-oxide-sequestration-correction",
-      "title": "Credit for Carbon Oxide Sequestration; Correction",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-aaee487f42bea8ca",
-      "url": "https://www.federalregister.gov/documents/2020/06/02/2020-11907/credit-for-carbon-oxide-sequestration",
-      "title": "Credit for Carbon Oxide Sequestration",
-      "source_version": "",
-      "status": "待补原文",
-      "coverage": "none",
-      "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1472,7 +1232,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1484,7 +1244,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1496,7 +1256,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1508,7 +1268,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1520,7 +1280,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1532,7 +1292,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1544,7 +1304,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1556,7 +1316,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1568,7 +1328,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1580,7 +1340,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1592,7 +1352,7 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1604,7 +1364,247 @@
       "status": "待审核",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-1c0fd7e91c612102",
+      "url": "https://www.gov.cn/zhengce/zhengceku/2021-10/26/content_5644984.htm",
+      "title": "国务院关于印发2030年前碳达峰行动方案的通知",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-2de14b6a53db6831",
+      "url": "https://www.gov.cn/zhengce/2021-10/24/content_5644613.htm",
+      "title": "中共中央 国务院关于完整准确全面贯彻新发展理念做好碳达峰碳中和工作的意见",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-fed953130b4c2c36",
+      "url": "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme",
+      "title": "澳大利亚容量投资计划（Capacity Investment Scheme）",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-aca2b87da4e933a4",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/programmations-pluriannuelles-lenergie-ppe",
+      "title": "法国第三份能源多年期规划（PPE3）",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-92406d70abaa21f6",
+      "url": "https://www.enecho.meti.go.jp/en/category/others/basic_plan/",
+      "title": "日本第七次战略能源计划",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-8c8c230c91b8fcf9",
+      "url": "https://www.federalregister.gov/documents/2025/01/15/2025-00196/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit",
+      "title": "Section 45Y Clean Electricity Production Credit and Section 48E Clean Electricity Investment Credit",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-03acc89108aa4bfc",
+      "url": "https://www.federalregister.gov/documents/2025/01/13/2025-00331/guidance-on-clean-electricity-low-income-communities-bonus-credit-amount-program",
+      "title": "Guidance on Clean Electricity Low-Income Communities Bonus Credit Amount Program",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-ef4b163525c2f7fc",
+      "url": "https://www.federalregister.gov/documents/2025/01/10/2024-31513/credit-for-production-of-clean-hydrogen-and-energy-credit",
+      "title": "Credit for Production of Clean Hydrogen and Energy Credit",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-6b95b4721d411df8",
+      "url": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/clean-electricity.html",
+      "title": "加拿大清洁电力法规（Clean Electricity Regulations）",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-cdffc02ea4e7b1f8",
+      "url": "https://www.federalregister.gov/documents/2024/09/03/2024-19617/guidance-on-clean-electricity-low-income-communities-bonus-credit-amount-program",
+      "title": "Guidance on Clean Electricity Low-Income Communities Bonus Credit Amount Program",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-896fc0dab6d987c0",
+      "url": "https://www.federalregister.gov/documents/2024/07/18/2024-15718/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit",
+      "title": "Section 45Y Clean Electricity Production Credit and Section 48E Clean Electricity Investment Credit; Correction",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-50b3be1018a2a261",
+      "url": "https://www.federalregister.gov/documents/2024/06/03/2024-11719/section-45y-clean-electricity-production-credit-and-section-48e-clean-electricity-investment-credit",
+      "title": "Section 45Y Clean Electricity Production Credit and Section 48E Clean Electricity Investment Credit",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-71e7f4888a276036",
+      "url": "https://www.federalregister.gov/documents/2024/04/11/2024-07644/section-45v-credit-for-production-of-clean-hydrogen-section-48a15-election-to-treat-clean-hydrogen",
+      "title": "Section 45V Credit for Production of Clean Hydrogen; Section 48(a)(15) Election To Treat Clean Hydrogen Production Facilities as Energy Property",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-b536c12560a7922d",
+      "url": "https://www.federalregister.gov/documents/2024/03/04/2024-04304/section-45v-credit-for-production-of-clean-hydrogen-section-48a15-election-to-treat-clean-hydrogen",
+      "title": "Section 45V Credit for Production of Clean Hydrogen; Section 48(a)(15) Election To Treat Clean Hydrogen Production Facilities as Energy Property; Correction",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-542072089881e76b",
+      "url": "https://www.federalregister.gov/documents/2023/12/26/2023-28359/section-45v-credit-for-production-of-clean-hydrogen-section-48a15-election-to-treat-clean-hydrogen",
+      "title": "Section 45V Credit for Production of Clean Hydrogen; Section 48(a)(15) Election To Treat Clean Hydrogen Production Facilities as Energy Property",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-b041303adbbbc2fb",
+      "url": "https://www.federalregister.gov/documents/2021/03/30/2021-05156/credit-for-carbon-oxide-sequestration-correction",
+      "title": "Credit for Carbon Oxide Sequestration; Correction",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-153a18483f2f2206",
+      "url": "https://www.federalregister.gov/documents/2021/01/15/2021-00302/credit-for-carbon-oxide-sequestration",
+      "title": "Credit for Carbon Oxide Sequestration",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-462ab7a4939ed271",
+      "url": "https://www.federalregister.gov/documents/2020/07/22/2020-15237/credit-for-carbon-oxide-sequestration-hearing",
+      "title": "Credit for Carbon Oxide Sequestration; Hearing",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-2cea9e10689ddbe1",
+      "url": "https://www.federalregister.gov/documents/2020/06/30/2020-14033/credit-for-carbon-oxide-sequestration-correction",
+      "title": "Credit for Carbon Oxide Sequestration; Correction",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-aaee487f42bea8ca",
+      "url": "https://www.federalregister.gov/documents/2020/06/02/2020-11907/credit-for-carbon-oxide-sequestration",
+      "title": "Credit for Carbon Oxide Sequestration",
+      "source_version": "",
+      "status": "待补原文",
+      "coverage": "none",
+      "missing_source": true,
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1616,7 +1616,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1645,7 +1645,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1674,7 +1674,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1703,7 +1703,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1732,7 +1732,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1744,7 +1744,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1781,7 +1781,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1793,7 +1793,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1805,7 +1805,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1817,7 +1817,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1854,7 +1854,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1866,7 +1866,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1895,100 +1895,100 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T04:37:47.570398+00:00",
+      "updated": "2026-12-28T04:41:17.672066+00:00",
       "candidates": [],
       "historical": []
     }
   ],
   "report": {
-    "new": 17,
+    "new": 0,
     "queued": 33,
     "calls": 0,
     "neurons": 0.0,
     "errors": [
       {
-        "policy_id": "p-65c7009c92beac32",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-1c0fd7e91c612102",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-eed67db97c502498",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-2de14b6a53db6831",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-bc6ff5d081932c23",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-fed953130b4c2c36",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-7e4ae79772e2cd17",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-aca2b87da4e933a4",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-a48494b64df4b5ef",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-92406d70abaa21f6",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-30d2956dd08b8e38",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-8c8c230c91b8fcf9",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-a5f5365e3e61c0d2",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-03acc89108aa4bfc",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-8428f79d834f4337",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-ef4b163525c2f7fc",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-e9df3c5de3f9e4e0",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-6b95b4721d411df8",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-fdfa00d910f1dedc",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-cdffc02ea4e7b1f8",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-af8f58356c376b1d",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-896fc0dab6d987c0",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-d5707c80171152af",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-50b3be1018a2a261",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-02681070a4602ec1",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-71e7f4888a276036",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-dde752716bd32da4",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-b536c12560a7922d",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-b0e31a8c4b3559be",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-542072089881e76b",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-bbe300b4de8142ac",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-b041303adbbbc2fb",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-f884b180b9d279e5",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-153a18483f2f2206",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-d28969186caf9a88",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-462ab7a4939ed271",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-f6ec6b8e037ae268",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-2cea9e10689ddbe1",
+        "reason": "待补原文"
       },
       {
-        "policy_id": "p-1dcdebd9560a80b3",
-        "reason": "未确认免费计划，云端调用关闭"
+        "policy_id": "p-aaee487f42bea8ca",
+        "reason": "待补原文"
       }
     ],
     "mock": false,
-    "model_enabled": false,
-    "reason": "未确认免费计划，云端调用关闭"
+    "model_enabled": true,
+    "reason": ""
   }
 }
