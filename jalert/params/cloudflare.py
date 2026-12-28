@@ -66,6 +66,8 @@ def default_transport(url: str, headers: dict, payload: dict) -> tuple[int, dict
 def _error_codes(body: dict) -> list[int]:
     codes = []
     for item in body.get("errors") or []:
+        if not isinstance(item, dict):
+            continue
         try:
             codes.append(int(item.get("code")))
         except (TypeError, ValueError):
@@ -75,7 +77,7 @@ def _error_codes(body: dict) -> list[int]:
 
 def classify_error(status: int, body: dict) -> ModelError:
     codes = _error_codes(body)
-    message = "; ".join(str(e.get("message") or e) for e in (body.get("errors") or [])) or f"HTTP {status}"
+    message = "; ".join(str((e.get("message") if isinstance(e, dict) else e) or e) for e in (body.get("errors") or [])) or f"HTTP {status}"
     if status in {401, 403} and 5035 not in codes:
         if 5035 in codes or "paid" in message.lower():
             return ModelError("模型要求付费计划，已停止云端调用", code=5035, http_status=status, paid=True)
@@ -104,7 +106,9 @@ def extract_text(body: dict) -> str:
 
 def usage_tokens(body: dict, prompt: str, output: str) -> tuple[int, int]:
     result = body.get("result") if isinstance(body.get("result"), dict) else {}
-    usage = result.get("usage") or body.get("usage") or {}
+    usage = result.get("usage") if isinstance(result.get("usage"), dict) else body.get("usage")
+    if not isinstance(usage, dict):
+        usage = {}
     inp = usage.get("prompt_tokens") or usage.get("input_tokens")
     out = usage.get("completion_tokens") or usage.get("output_tokens")
     return int(inp or estimate_tokens(prompt)), int(out or estimate_tokens(output))

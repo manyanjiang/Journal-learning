@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from jalert.params.budget import can_spend, empty_ledger, estimate_neurons, record_call, roll_ledger, stop_day
-from jalert.params.cloudflare import ModelError, classify_error, run_model
+from jalert.params.cloudflare import ModelError, classify_error, run_model, usage_tokens
 from jalert.params.gate import hash_password
 from jalert.params.ids import policy_id, source_version
 from jalert.params.pipeline import run_pipeline
@@ -143,6 +143,11 @@ class BudgetAndCloudflareTests(unittest.TestCase):
         auth = classify_error(401, {"errors": [{"code": 10000, "message": "auth"}]})
         self.assertTrue(auth.auth)
 
+    def test_usage_tokens_ignores_non_object_usage(self):
+        inp, out = usage_tokens({"result": {"usage": "n/a"}}, "abcd", "efgh")
+        self.assertGreaterEqual(inp, 1)
+        self.assertGreaterEqual(out, 1)
+
     def test_mock_does_not_need_token(self):
         with patch.dict(os.environ, {"CEPE_AI_MOCK": "1"}, clear=False):
             result = run_model("prompt", mock_payload={"status": "no_match", "rules": []})
@@ -193,6 +198,39 @@ class PipelineTests(unittest.TestCase):
         self.assertGreater(second["calls"], 0)
         self.assertEqual(second["index"]["policies"][0]["coverage"], "full")
         self.assertEqual(third["calls"], 0)
+
+    def test_model_ids_are_rewritten_to_current_document(self):
+        store.save("versions.json", {"seed": {"source_version": "v-seed"}})
+        policies = [row("https://example.test/p01", P01)]
+        doc = document_state(policies[0])
+        payload = {
+            "run_id": "wrong",
+            "policy_id": "other-policy",
+            "source_version": "v-other",
+            "scope_id": "full",
+            "status": "ok",
+            "rules": [{
+                "parameter_key": "self_use_generation_min",
+                "subject": "新增示范项目",
+                "region": "甲区",
+                "modality": "强制",
+                "operator": ">=",
+                "value": 0.6,
+                "raw_value": "60%",
+                "unit": "ratio",
+                "denominator": "项目年发电量",
+                "effective_from": "2030",
+                "exceptions": ["离网项目"],
+                "evidence": [{"segment_id": "P01", "quote": "年度自用电量占项目年发电量不得低于 60%"}],
+            }],
+        }
+        with patch.dict(os.environ, {"CEPE_AI_MOCK": "1", "CEPE_AI_FREE_ENABLED": "true"}, clear=False):
+            report = run_pipeline(policies=policies, mock_payloads={policies[0]["url"]: payload}, persist=True)
+        item = report["index"]["policies"][0]
+        self.assertEqual(item["status"], "待审核")
+        self.assertEqual(item["coverage"], "full")
+        self.assertTrue(any(c.get("source_type") == "模型提取" for c in item["candidates"]))
+        self.assertEqual(item["source_version"], doc["source_version"])
 
     def test_missing_token_keeps_rule_candidates(self):
         store.save("versions.json", {"seed": {"source_version": "v-seed"}})

@@ -158,9 +158,11 @@ def process_one(row: dict, *, versions: dict, queue: dict, ledger: dict, runs: l
                     called = True
                     record_call(ledger, neurons=result["neurons"], ok=True)
                     parsed = result["parsed"]
-                    parsed.setdefault("run_id", run_id)
-                    parsed.setdefault("policy_id", pid)
-                    parsed.setdefault("source_version", doc["source_version"])
+                    if not isinstance(parsed, dict):
+                        raise ValueError("模型返回不是 JSON 对象")
+                    parsed["run_id"] = run_id
+                    parsed["policy_id"] = pid
+                    parsed["source_version"] = doc["source_version"]
                     parsed.setdefault("scope_id", "full")
                     errors = validate_payload(
                         parsed,
