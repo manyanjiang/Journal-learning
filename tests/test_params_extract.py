@@ -180,6 +180,20 @@ class PipelineTests(unittest.TestCase):
         self.assertTrue(all(c.get("label") == "机器候选，未经核实" for c in p01["candidates"]))
         self.assertEqual(second["calls"], 0)
 
+    def test_rules_only_queue_retries_when_model_becomes_available(self):
+        store.save("versions.json", {"seed": {"source_version": "v-seed"}})
+        policies = [row("https://example.test/p01", P01)]
+        with patch.dict(os.environ, {"CEPE_AI_FREE_ENABLED": "true", "CF_ACCOUNT_ID": "", "CF_API_TOKEN": "", "CEPE_AI_MOCK": ""}, clear=False):
+            first = run_pipeline(policies=policies, persist=True)
+        self.assertEqual(first["calls"], 0)
+        self.assertEqual(first["index"]["policies"][0]["coverage"], "rules")
+        with patch.dict(os.environ, {"CEPE_AI_MOCK": "1", "CEPE_AI_FREE_ENABLED": "true"}, clear=False):
+            second = run_pipeline(policies=policies, persist=True)
+            third = run_pipeline(policies=policies, persist=True)
+        self.assertGreater(second["calls"], 0)
+        self.assertEqual(second["index"]["policies"][0]["coverage"], "full")
+        self.assertEqual(third["calls"], 0)
+
     def test_missing_token_keeps_rule_candidates(self):
         store.save("versions.json", {"seed": {"source_version": "v-seed"}})
         env = {"CEPE_AI_FREE_ENABLED": "true", "CF_ACCOUNT_ID": "", "CF_API_TOKEN": "", "CEPE_AI_MOCK": ""}

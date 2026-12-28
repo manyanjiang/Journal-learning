@@ -6,7 +6,12 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/policy-daily.yml"]
+    paths:
+      - ".github/workflows/policy-daily.yml"
+      - "jalert/params/**"
+      - "jalert/params_ui.js"
+      - "jalert/policy.html"
+      - "jalert/policy_render.py"
 
 permissions:
   contents: write

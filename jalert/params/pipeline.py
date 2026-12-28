@@ -286,12 +286,20 @@ def run_pipeline(*, policies: list[dict] | None = None, mock_payloads: dict | No
         for row in rows:
             doc = document_state(row)
             prev = versions.get(doc["policy_id"]) or {}
-            qstat = (queue.get(doc["policy_id"]) or {}).get("status")
+            qinfo = queue.get(doc["policy_id"]) or {}
+            qstat = qinfo.get("status")
+            unfinished_model = allow_model and qstat in {"待审核", "需复核"} and not qinfo.get("called") and not qinfo.get("task_key")
             if not prev:
                 (historical if first_run else fresh).append(row)
             elif prev.get("source_version") != doc["source_version"]:
                 fresh.append(row)
-            elif qstat in {"待额度", "提取异常", "待补原文", "待补提", ""}:
+            elif qstat in {"待额度", "提取异常", "待补原文", ""}:
+                backlog.append(row)
+            elif qstat == "待补提" and backfill_on:
+                backlog.append(row)
+            elif qstat == "待补提":
+                docs.append(process_one(row, versions=versions, queue=queue, ledger=ledger, runs=runs, mock_payloads=mock_payloads, allow_model=False, reason="历史补提默认关闭，仅保留规则候选", backfill=True))
+            elif unfinished_model:
                 backlog.append(row)
             else:
                 docs.append(process_one(row, versions=versions, queue=queue, ledger=ledger, runs=runs, mock_payloads=mock_payloads, allow_model=False, reason="已完成，跳过", backfill=False))
