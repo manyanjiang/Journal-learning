@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:06:59.002315+00:00",
+  "updated": "2026-12-28T05:13:35.488970+00:00",
   "label": "机器候选，未经核实",
   "policies": [
     {
@@ -10,7 +10,7 @@
       "status": "待审核",
       "coverage": "full",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-af9a88-c001",
@@ -74,14 +74,50 @@
       "historical": []
     },
     {
+      "policy_id": "p-973c2da85e62c163",
+      "url": "https://new.tzxm.gov.cn/zckd/fzgh/202607/t20260727_1406683.shtml",
+      "title": "关于印发《可再生能源发展“十五五”规划》的通知",
+      "source_version": "v-48305d4fe2a9",
+      "status": "待审核",
+      "coverage": "full",
+      "missing_source": false,
+      "updated": "2026-12-28T05:13:35.488970+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-745ab8cd5b3ca955",
+      "url": "https://new.tzxm.gov.cn/zckd/fzgh/202606/t20260630_1406160.shtml",
+      "title": "关于印发《新型能源体系建设“十五五”规划》的通知",
+      "source_version": "v-05709ec0e186",
+      "status": "待审核",
+      "coverage": "full",
+      "missing_source": false,
+      "updated": "2026-12-28T05:13:35.488970+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
+      "policy_id": "p-e926b7bcad7b732e",
+      "url": "https://new.tzxm.gov.cn/zckd/cyzc/202502/t20250219_1396234.shtml",
+      "title": "工业和信息化部等八部门关于印发《新型储能制造业高质量发展行动方案》的通知",
+      "source_version": "v-02ed0a595adc",
+      "status": "待审核",
+      "coverage": "full",
+      "missing_source": false,
+      "updated": "2026-12-28T05:13:35.488970+00:00",
+      "candidates": [],
+      "historical": []
+    },
+    {
       "policy_id": "p-f6ec6b8e037ae268",
       "url": "https://new.tzxm.gov.cn/zckd/gfxwj/202611/t20261126_1409092.shtml",
       "title": "关于印发北京市政府固定资产投资支持氢能基础设施建设有关政策措施的通知",
       "source_version": "v-200519582be5",
-      "status": "提取异常",
+      "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-7ae268-c001",
@@ -120,10 +156,10 @@
       "url": "https://www.mee.gov.cn/zcwj/gwywj/202610/t20261010_1175967.shtml",
       "title": "碳排放权交易管理暂行条例",
       "source_version": "v-2bd59077a115",
-      "status": "提取异常",
+      "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-0a80b3-c001",
@@ -187,50 +223,14 @@
       "historical": []
     },
     {
-      "policy_id": "p-973c2da85e62c163",
-      "url": "https://new.tzxm.gov.cn/zckd/fzgh/202607/t20260727_1406683.shtml",
-      "title": "关于印发《可再生能源发展“十五五”规划》的通知",
-      "source_version": "v-48305d4fe2a9",
-      "status": "待审核",
-      "coverage": "full",
-      "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-745ab8cd5b3ca955",
-      "url": "https://new.tzxm.gov.cn/zckd/fzgh/202606/t20260630_1406160.shtml",
-      "title": "关于印发《新型能源体系建设“十五五”规划》的通知",
-      "source_version": "v-05709ec0e186",
-      "status": "待审核",
-      "coverage": "full",
-      "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
       "policy_id": "p-5712d4bcd86588f5",
       "url": "https://new.tzxm.gov.cn/zckd/cyzc/202509/t20250915_1400468.shtml",
       "title": "国家发展改革委 国家能源局关于推进“人工智能+”能源高质量发展的实施意见",
       "source_version": "v-a7589d91cf34",
-      "status": "提取异常",
-      "coverage": "none",
+      "status": "待额度",
+      "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
-      "candidates": [],
-      "historical": []
-    },
-    {
-      "policy_id": "p-e926b7bcad7b732e",
-      "url": "https://new.tzxm.gov.cn/zckd/cyzc/202502/t20250219_1396234.shtml",
-      "title": "工业和信息化部等八部门关于印发《新型储能制造业高质量发展行动方案》的通知",
-      "source_version": "v-02ed0a595adc",
-      "status": "待审核",
-      "coverage": "full",
-      "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -242,7 +242,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -254,7 +254,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-d514ba-c001",
@@ -325,7 +325,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-396b15-c001",
@@ -367,7 +367,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -379,7 +379,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -391,7 +391,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -403,7 +403,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-17f718-c001",
@@ -532,7 +532,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -544,7 +544,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-012615-c001",
@@ -615,7 +615,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -627,7 +627,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -639,7 +639,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -651,7 +651,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -663,7 +663,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -675,7 +675,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -687,7 +687,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -699,7 +699,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -711,7 +711,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -723,7 +723,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -735,7 +735,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -747,7 +747,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -759,7 +759,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -771,7 +771,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -783,7 +783,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -795,7 +795,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -807,7 +807,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -819,7 +819,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-61c0d2-c001",
@@ -890,7 +890,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -902,7 +902,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -914,7 +914,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -926,7 +926,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -938,7 +938,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -950,7 +950,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -962,7 +962,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -974,7 +974,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [
         {
           "candidate_id": "run-2026-12-28-9b2621-c001",
@@ -1016,7 +1016,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1028,7 +1028,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1040,7 +1040,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1052,7 +1052,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1064,7 +1064,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1076,7 +1076,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1088,7 +1088,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1100,7 +1100,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1112,7 +1112,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1124,7 +1124,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1136,7 +1136,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1148,7 +1148,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1160,7 +1160,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1172,7 +1172,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1184,7 +1184,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1196,7 +1196,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1208,7 +1208,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1220,7 +1220,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1232,7 +1232,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1244,7 +1244,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1256,7 +1256,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1268,7 +1268,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1280,7 +1280,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1292,7 +1292,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1304,7 +1304,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1316,7 +1316,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1328,7 +1328,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1340,7 +1340,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1352,7 +1352,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1364,7 +1364,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1376,7 +1376,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1388,7 +1388,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1400,7 +1400,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1412,7 +1412,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1424,7 +1424,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1436,7 +1436,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1448,7 +1448,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1460,7 +1460,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1472,7 +1472,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1484,7 +1484,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1496,7 +1496,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1508,7 +1508,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1520,7 +1520,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1532,7 +1532,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1544,7 +1544,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1556,7 +1556,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1568,7 +1568,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1580,7 +1580,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1592,7 +1592,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1604,7 +1604,7 @@
       "status": "待额度",
       "coverage": "rules",
       "missing_source": false,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1616,7 +1616,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1645,7 +1645,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1674,7 +1674,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1703,7 +1703,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1732,7 +1732,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1744,7 +1744,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1781,7 +1781,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1793,7 +1793,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1805,7 +1805,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1817,7 +1817,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1854,7 +1854,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     },
@@ -1866,7 +1866,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": [
         {
@@ -1895,7 +1895,7 @@
       "status": "待补原文",
       "coverage": "none",
       "missing_source": true,
-      "updated": "2026-12-28T05:06:59.002315+00:00",
+      "updated": "2026-12-28T05:13:35.488970+00:00",
       "candidates": [],
       "historical": []
     }
@@ -1903,20 +1903,20 @@
   "report": {
     "new": 0,
     "queued": 101,
-    "calls": 12,
+    "calls": 0,
     "neurons": 1547.863,
     "errors": [
       {
         "policy_id": "p-f6ec6b8e037ae268",
-        "reason": "模型输出无效"
+        "reason": "已达每日最多 12 次模型请求"
       },
       {
         "policy_id": "p-1dcdebd9560a80b3",
-        "reason": "policy_id 与当前文件不一致；source_version 与当前正文版本不一致"
+        "reason": "已达每日最多 12 次模型请求"
       },
       {
         "policy_id": "p-5712d4bcd86588f5",
-        "reason": "policy_id 与当前文件不一致；source_version 与当前正文版本不一致"
+        "reason": "已达每日最多 12 次模型请求"
       },
       {
         "policy_id": "p-2655a2985b75059b",

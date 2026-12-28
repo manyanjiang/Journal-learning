@@ -58,7 +58,7 @@
   "p-f6ec6b8e037ae268": {
     "url": "https://new.tzxm.gov.cn/zckd/gfxwj/202611/t20261126_1409092.shtml",
     "source_version": "v-200519582be5",
-    "status": "提取异常",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": [
       {
@@ -90,7 +90,7 @@
   "p-1dcdebd9560a80b3": {
     "url": "https://www.mee.gov.cn/zcwj/gwywj/202610/t20261010_1175967.shtml",
     "source_version": "v-2bd59077a115",
-    "status": "提取异常",
+    "status": "待额度",
     "coverage": "rules",
     "candidates": [
       {
@@ -160,8 +160,8 @@
   "p-5712d4bcd86588f5": {
     "url": "https://new.tzxm.gov.cn/zckd/cyzc/202509/t20250915_1400468.shtml",
     "source_version": "v-a7589d91cf34",
-    "status": "提取异常",
-    "coverage": "none",
+    "status": "待额度",
+    "coverage": "rules",
     "candidates": []
   },
   "p-e926b7bcad7b732e": {

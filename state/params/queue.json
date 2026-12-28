@@ -8,19 +8,19 @@
     "backfill": false
   },
   "p-f6ec6b8e037ae268": {
-    "status": "提取异常",
+    "status": "待额度",
     "source_version": "v-200519582be5",
     "task_key": "",
-    "reason": "模型输出无效",
-    "called": true,
+    "reason": "已达每日最多 12 次模型请求",
+    "called": false,
     "backfill": false
   },
   "p-1dcdebd9560a80b3": {
-    "status": "提取异常",
+    "status": "待额度",
     "source_version": "v-2bd59077a115",
     "task_key": "",
-    "reason": "policy_id 与当前文件不一致；source_version 与当前正文版本不一致",
-    "called": true,
+    "reason": "已达每日最多 12 次模型请求",
+    "called": false,
     "backfill": false
   },
   "p-973c2da85e62c163": {
@@ -40,11 +40,11 @@
     "backfill": false
   },
   "p-5712d4bcd86588f5": {
-    "status": "提取异常",
+    "status": "待额度",
     "source_version": "v-a7589d91cf34",
     "task_key": "",
-    "reason": "policy_id 与当前文件不一致；source_version 与当前正文版本不一致",
-    "called": true,
+    "reason": "已达每日最多 12 次模型请求",
+    "called": false,
     "backfill": false
   },
   "p-e926b7bcad7b732e": {
