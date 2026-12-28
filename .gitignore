@@ -29,6 +29,11 @@ Thumbs.db
 Desktop.ini
 ~$*
 
+# ---- 参数研究：私有审核、原始模型返回、本机口令不入库 --------------------
+state/params/private/
+state/params/raw/
+state/params/*.local.json
+
 # ---- 笔记库（本机个人笔记，绝不进公开仓库）--------------------------------
 # 工作流里那步 "git add -A" 会把未跟踪目录一起提交上去，所以这里必须显式忽略。
 Journal-alert/

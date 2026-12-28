@@ -1,0 +1,31 @@
+{
+  "version": "dict-v1",
+  "fields": [
+    {"key": "target_share", "name": "目标占比", "kind": "数值", "units": ["ratio", "%"], "topics": ["通用能源政策", "弃电 DACCS 青基专题"]},
+    {"key": "capacity_target", "name": "装机或产能目标", "kind": "数值", "units": ["MW", "GW", "万千瓦", "亿千瓦", "吨"], "topics": ["通用能源政策"]},
+    {"key": "eligibility", "name": "适用或准入条件", "kind": "文本", "units": [], "topics": ["通用能源政策", "CCUS 与碳移除"]},
+    {"key": "compliance_deadline", "name": "达标或完成期限", "kind": "文本", "units": [], "topics": ["通用能源政策"]},
+    {"key": "self_use_generation_min", "name": "自用电量占发电量下限", "kind": "数值", "units": ["ratio"], "topics": ["电力市场与新能源消纳", "弃电 DACCS 青基专题"]},
+    {"key": "self_use_load_min", "name": "自用电量占用电量下限", "kind": "数值", "units": ["ratio"], "topics": ["电力市场与新能源消纳", "弃电 DACCS 青基专题"]},
+    {"key": "grid_capacity_fee", "name": "接网或容量费用", "kind": "数值", "units": ["currency_per_kw_year", "currency_per_kwh"], "topics": ["电力市场与新能源消纳", "弃电 DACCS 青基专题"]},
+    {"key": "trade_scope", "name": "交易或市场范围", "kind": "文本", "units": [], "topics": ["电力市场与新能源消纳"]},
+    {"key": "carbon_price_floor", "name": "碳价或碳价下限", "kind": "数值", "units": ["currency_per_t"], "topics": ["碳市场与清洁能源激励"]},
+    {"key": "subsidy_rate", "name": "补贴或抵免比例", "kind": "数值", "units": ["ratio"], "topics": ["碳市场与清洁能源激励"]},
+    {"key": "support_years", "name": "支持年限", "kind": "数值", "units": ["year"], "topics": ["碳市场与清洁能源激励"]},
+    {"key": "eligible_technology", "name": "合格技术", "kind": "文本", "units": [], "topics": ["碳市场与清洁能源激励"]},
+    {"key": "storage_power_ratio", "name": "储能功率配置比例", "kind": "数值", "units": ["ratio"], "topics": ["储能与系统灵活性"]},
+    {"key": "storage_duration_h", "name": "储能持续放电时长", "kind": "数值", "units": ["h"], "topics": ["储能与系统灵活性"]},
+    {"key": "storage_eligibility", "name": "封存准入", "kind": "文本", "units": [], "topics": ["CCUS 与碳移除", "弃电 DACCS 青基专题"]},
+    {"key": "monitoring_years", "name": "监测年限", "kind": "数值", "units": ["year"], "topics": ["CCUS 与碳移除"]},
+    {"key": "transport_permit", "name": "运输许可", "kind": "文本", "units": [], "topics": ["CCUS 与碳移除", "弃电 DACCS 青基专题"]}
+  ],
+  "topics": [
+    "通用能源政策",
+    "电力市场与新能源消纳",
+    "碳市场与清洁能源激励",
+    "储能与系统灵活性",
+    "CCUS 与碳移除",
+    "弃电 DACCS 青基专题"
+  ],
+  "match_fields": ["parameter_key", "subject", "region", "modality", "operator", "value", "unit", "denominator", "effective_from", "exceptions"]
+}

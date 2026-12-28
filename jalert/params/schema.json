@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "required": ["run_id", "policy_id", "source_version", "scope_id", "status", "rules"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "policy_id": {"type": "string"},
+    "source_version": {"type": "string"},
+    "scope_id": {"type": "string"},
+    "status": {"type": "string", "enum": ["ok", "no_match", "partial", "failed"]},
+    "rules": {"type": "array"}
+  }
+}

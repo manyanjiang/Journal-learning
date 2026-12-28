@@ -1,0 +1,7 @@
+{
+  "configured": true,
+  "algo": "pbkdf2-sha256",
+  "iterations": 120000,
+  "salt": "e6e225ce01f80a2a7b0d62eda7d3aa0d",
+  "hash": "f14b19499d08e0c9d0dcc5079d8ebfc0345021cb90b9d02ad169dc8d7f5b36cb"
+}

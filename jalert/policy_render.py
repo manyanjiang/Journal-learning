@@ -6,8 +6,13 @@ import json
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from jalert.params.gate import public_gate
+from jalert.params.store import load
+
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = Path(__file__).with_name("policy.html")
+DICT = Path(__file__).with_name("params") / "dictionary.json"
+UI = Path(__file__).with_name("params_ui.js")
 SOURCES = [
     ROOT / "state/policy_cn.json",
     ROOT / "state/policy_intl.json",
@@ -60,10 +65,20 @@ def load_rows() -> list[dict]:
     return sorted(rows.values(), key=lambda r: (r.get("date") or "", r.get("title") or ""), reverse=True)
 
 
+def _embed(data) -> str:
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    return payload.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+
+
 def render(out_path: Path) -> Path:
-    payload = json.dumps(load_rows(), ensure_ascii=False, separators=(",", ":"))
-    payload = payload.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
-    html = TEMPLATE.read_text(encoding="utf-8").replace("__POLICIES__", payload)
+    html = TEMPLATE.read_text(encoding="utf-8")
+    html = html.replace("__POLICIES__", _embed(load_rows()))
+    html = html.replace("__PARAMS__", _embed(load("index.json", {"updated": "", "label": "机器候选，未经核实", "policies": [], "report": {}})))
+    html = html.replace("__GATE__", _embed(public_gate()))
+    html = html.replace("__DICT__", _embed(json.loads(DICT.read_text(encoding="utf-8"))))
+    html = html.replace("__PARAMS_UI__", UI.read_text(encoding="utf-8"))
+    preview = "preview" in Path(out_path).as_posix().replace("\\", "/")
+    html = html.replace("__PREVIEW__", "true" if preview else "false")
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(html, encoding="utf-8", newline="\n")

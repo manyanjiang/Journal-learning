@@ -104,11 +104,26 @@ textarea{width:100%;min-height:78px;border:1px solid var(--line);border-radius:7
  .filters{grid-template-columns:repeat(2,minmax(0,1fr))}.titleline{margin-bottom:6px}.titleline h2{font-size:17px}
  .titleline,.tools{gap:5px}.sort select{font-size:13px;padding:4px}.card{padding:9px 11px}
 }
+.gatebox{max-width:520px;margin:32px auto;padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--white)}
+.gatebox label,.reviewgrid label{display:block;margin:12px 0}
+.gatebox input,.reviewgrid input,.reviewgrid select,#paramBody input,#paramBody select{border:1px solid var(--line);border-radius:7px;padding:8px 10px;width:min(100%,360px)}
+.paramhead{margin:16px 0}.tablewrap{overflow:auto}
+.lib{width:100%;border-collapse:collapse}.lib th,.lib td{border-top:1px solid var(--line);padding:8px 6px;text-align:left;font-size:13px}
+.reviewgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px}
+.seg{padding:6px 8px;border-radius:6px}.seg.on{background:#efe6c9}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+#paramsApp[hidden]{display:none}
+#paramsApp .hero{margin:18px 0 8px}
+#paramsApp .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#paramsApp .tabs button{border:1px solid var(--line);border-radius:8px;padding:6px 12px;background:#fff}
+#paramsApp .tabs .active{border-color:#d8cbe4;background:#ece4f3;color:var(--accent);font-weight:650}
+#paramsApp .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+@media(max-width:750px){.reviewgrid{grid-template-columns:1fr}}
 </style>
 <header><div class="bar"><a class="brand" href="../"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#386456"/><path d="M8 11q7 0 12 4 5-4 12-4v17q-7 0-12 3-5-3-12-3zM20 15v16" stroke="#fff" stroke-width="2" fill="none"/></svg><span class="brandtype"><b><em>Jane</em>气候能源政策经济文献追踪</b><small>CEPE tracker</small></span></a><nav aria-label="主导航"><a href="../">文献阅读</a><a href="../#ai">AI 观察</a><strong aria-current="page">国内外政策追踪</strong></nav><label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="搜索政策" placeholder="搜索政策、机构或文号"></label></div></header>
 <main>
  <h1>国内外政策追踪</h1>
- <div class="segment areas" role="group" aria-label="政策与阅读记录"><button data-area="全部" id="allArea">全部政策</button><button data-area="国内" id="cn">国内政策</button><button data-area="国际" id="intl">国际政策</button><button id="readingTab" aria-pressed="false">阅读记录</button></div>
+ <div class="segment areas" role="group" aria-label="政策与阅读记录"><button data-area="全部" id="allArea">全部政策</button><button data-area="国内" id="cn">国内政策</button><button data-area="国际" id="intl">国际政策</button><button id="readingTab" aria-pressed="false">阅读记录</button><button id="paramsTab" aria-pressed="false">参数研究</button></div>
  <div class="wrap" id="policyBrowse">
   <aside aria-label="浏览范围与筛选">
    <div class="segment" id="side" role="group" aria-label="浏览范围">
@@ -134,8 +149,13 @@ textarea{width:100%;min-height:78px;border:1px solid var(--line);border-radius:7
   <form id="relationForm"><label>来源政策<input id="relationFrom" list="readingPolicies" required></label><label>关联政策<input id="relationTo" list="readingPolicies" required></label><label>关系说明<input id="relationLabel" placeholder="例如：地方落实" required></label><button>添加关联</button></form>
   <datalist id="readingPolicies"></datalist><div id="readingRelations"></div>
  </section>
+ <div id="paramsApp" hidden></div>
 </main><dialog id="dlg" aria-labelledby="policyTitle"></dialog>
 <script type="application/json" id="policyData">__POLICIES__</script>
+<script type="application/json" id="paramsData">__PARAMS__</script>
+<script type="application/json" id="paramsGate">__GATE__</script>
+<script type="application/json" id="paramsDict">__DICT__</script>
+<script type="application/json" id="paramsPreview">__PREVIEW__</script>
 <script>
 const rows=JSON.parse(document.getElementById('policyData').textContent)
 const el=id=>document.getElementById(id)
@@ -204,7 +224,7 @@ function render(){
  el('count').textContent=matches.length+(view==='history'?' 项机制':' 份文件')
  el('grid').className='grid'+(layout==='list'?' list':'')
  el('grid').innerHTML=matches.slice(0,limit).map(r=>`<article class="card" data-i="${rows.indexOf(r)}"><div class="meta"><b>${esc(r.region)}</b> · ${esc(r.kind)} <span class="status" data-status="${esc(r.status)}">${esc(r.status)}</span>${record(r).saved?' · 已收藏':''}${record(r).read?' · 已读':''}</div><h3><button>${esc(r.title)}</button></h3><p>${esc(r.summary||'摘要待核验')}</p><div class="bottom"><small>${[r.issuer||'发文机关待核验',r.date,r.doc_no].filter(Boolean).map(esc).join(' · ')}</small><div class="tags">${[...new Set([...list(r.topics),...list(r.tool)])].filter(Boolean).map(t=>'<span>'+esc(t)+'</span>').join('')}</div></div></article>`).join('')||'<div class="empty">当前范围内无匹配政策。</div>'
- el('grid').querySelectorAll('article').forEach(card=>card.onclick=()=>openRow(rows[Number(card.dataset.i)]))
+ el('grid').querySelectorAll('article').forEach(card=>{const row=rows[Number(card.dataset.i)]; card.onclick=()=>openRow(row); if(window.CEPEParams) CEPEParams.enhanceCard(card,row)})
  if(matches.length>limit){const more=document.createElement('button');more.className='more';more.textContent='查看更多';more.onclick=()=>{const previous=limit;limit+=24;render();el('grid').children[previous]?.querySelector('button').focus()};el('grid').append(more)}
 }
 function openRow(r){
@@ -224,6 +244,7 @@ function openRow(r){
   const b=el(id);b.textContent=record(r)[field]?yes:no;b.onclick=()=>{store(r,{[field]:!record(r)[field]});b.textContent=record(r)[field]?yes:no;if(el('reading').hidden)render()}
  }
  el('policyNote').value=record(r).note||'';el('policyNote').oninput=e=>el('noteHint').textContent=store(r,{note:e.target.value})?'已保存到此浏览器':'浏览器存储不可用'
+ if(window.CEPEParams) CEPEParams.enhanceDetail(dlg,r)
  dlg.showModal()
 }
 document.querySelectorAll('[data-area]').forEach(b=>b.onclick=()=>choose(b.dataset.area))
@@ -367,4 +388,6 @@ el('exportMd').onclick=()=>{
 el('q').oninput=()=>{if(el('reading').hidden){limit=24;render()}else renderReading()}
 if(location.hash==='#reading')openReading()
 else choose(location.hash==='#history'||location.hash==='#international'?'国际':location.hash==='#domestic'?'国内':'全部',location.hash==='#history'?'history':'all')
-</script></html>
+</script>
+<script>__PARAMS_UI__</script>
+</html>

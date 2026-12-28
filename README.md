@@ -928,6 +928,26 @@ Nature RSS 中的新闻/评论/播客通过 DOI 前缀 `10.1038/d41586` 排除�
 - 阅读状态、收藏和网页内笔记保存在当前浏览器的 `localStorage`，不会跨浏览器或设备同步；重要内容可用网页上的“导出笔记”下载为 Markdown，或另存到 `notes/`。
 
 ---
+
+## 13. 政策参数提取与个人审核
+
+政策页的「参数研究」是个人入口，需密码。公开浏览政策不需要密码。
+
+日常使用：等待每日任务生成待审核记录，打开政策页，进入「参数研究」，输入密码，逐条通过、修正、驳回或补漏。不必每天上传或下载 JSON。审核记录保存在当前浏览器，请定期用页面上的「导出研究备份」。
+
+本机命令：
+
+```powershell
+python -m jalert.policy_cn --new-only
+python -m jalert.policy_intl --new-only
+python -m jalert.params.pipeline
+python -m jalert.policy_render
+python -m jalert.params.gate
+```
+
+`python -m jalert.params.gate` 只写入密码哈希。云端模型默认关闭；只有仓库变量 `CEPE_AI_FREE_ENABLED=true` 且配置了 `CF_ACCOUNT_ID`、`CF_API_TOKEN` 时才会调用 Cloudflare 免费模型。测试可设 `CEPE_AI_MOCK=1`。历史全库模型补提默认关闭，需要时再设 `CEPE_BACKFILL_ENABLED=true`。
+
+---
 ## 许可证
 
 MIT，见 [LICENSE](LICENSE)。
