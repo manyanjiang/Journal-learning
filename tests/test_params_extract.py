@@ -232,6 +232,19 @@ class PipelineTests(unittest.TestCase):
         self.assertTrue(any(c.get("source_type") == "模型提取" for c in item["candidates"]))
         self.assertEqual(item["source_version"], doc["source_version"])
 
+    def test_selected_files_are_analyzed_and_others_kept(self):
+        store.save("versions.json", {"seed": {"source_version": "v-seed"}})
+        first = row("https://example.test/p01", P01)
+        second = row("https://example.test/p02", P02, region="乙区")
+        with patch.dict(os.environ, {"CEPE_AI_MOCK": "1", "CEPE_AI_FREE_ENABLED": "true"}, clear=False):
+            run_pipeline(policies=[first, second], persist=True)
+            report = run_pipeline(policies=[first, second], persist=True, selected=[first["url"]])
+        by_url = {item["url"]: item for item in report["index"]["policies"]}
+        self.assertEqual(set(by_url), {first["url"], second["url"]})
+        self.assertEqual(by_url[first["url"]]["coverage"], "full")
+        self.assertIn(by_url[second["url"]]["coverage"], {"full", "rules"})
+        self.assertGreaterEqual(report["calls"], 1)
+
     def test_missing_token_keeps_rule_candidates(self):
         store.save("versions.json", {"seed": {"source_version": "v-seed"}})
         env = {"CEPE_AI_FREE_ENABLED": "true", "CF_ACCOUNT_ID": "", "CF_API_TOKEN": "", "CEPE_AI_MOCK": ""}

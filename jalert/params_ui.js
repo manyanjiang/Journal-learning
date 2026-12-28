@@ -12,6 +12,7 @@ const fieldName = key => (dict.fields||[]).find(f=>f.key===key)?.name || key || 
 let research = {schema:1, annotations:{}, extras:[], gold:{}, datasets:[], mappings:[], history:[], lastImport:null}
 let unlocked = sessionStorage.getItem(UNLOCK)==='1'
 let sub = 'lib'
+let libFilter = {q:'', status:'', topic:'', pkey:''}
 let currentUrl = ''
 let currentCid = ''
 let blind = false
@@ -53,8 +54,20 @@ function counts(){
     pending: list.reduce((n,p)=>n+pendingCount(p.url),0),
     quota: list.filter(p=>p.status==='待额度').length,
     source: list.filter(p=>p.status==='待补原文').length,
-    error: list.filter(p=>p.status==='提取异常').length
+    error: list.filter(p=>p.status==='提取异常').length,
+    idle: (typeof rows!=='undefined'?rows:[]).filter(r=>needsAnalysis(r)).length
   }
+}
+function hasBody(r){
+  return !!String(r.body|| (r.paragraphs||[]).join('\n') || '').trim()
+}
+function needsAnalysis(r){
+  const item=byUrl[r.url]
+  if(!hasBody(r)) return false
+  if(!item) return true
+  if(item.missing_source || item.status==='待补原文') return false
+  if(item.status==='需复核' || item.status==='未分析' || item.status==='待额度' || item.status==='提取异常') return true
+  return item.coverage!=='full'
 }
 function app(){ return document.getElementById('paramsApp') }
 function showBrowse(on){
@@ -89,9 +102,10 @@ function pct(v){ return v==null||v===''?'—':(Number(v)<=1 && Number(v)>=0 ? (N
 function renderLib(){
   const c=counts()
   const report=paramsIndex.report||{}
-  const q=(document.getElementById('pq')||{}).value||''
-  const status=(document.getElementById('pstatus')||{}).value||''
-  const topic=(document.getElementById('ptopic')||{}).value||''
+  const q=libFilter.q
+  const status=libFilter.status
+  const topic=libFilter.topic
+  const pkey=libFilter.pkey
   const rowsHtml=[]
   for(const p of paramsIndex.policies||[]){
     if(status && p.status!==status) continue
@@ -100,14 +114,16 @@ function renderLib(){
       const blob=[p.title,name,rule.subject,rule.region,rule.raw_value,p.status].join(' ')
       if(q && !blob.toLowerCase().includes(q.toLowerCase())) continue
       if(topic && !(dict.fields||[]).find(f=>f.key===rule.parameter_key)?.topics?.includes(topic)) continue
+      if(pkey && rule.parameter_key!==pkey) continue
       const ann=annotation(p.url, rule.candidate_id)
       rowsHtml.push(`<tr data-url="${esc(p.url)}" data-cid="${esc(rule.candidate_id)}"><td>${esc(p.title)}</td><td>${esc(rule.region||'')}</td><td>${esc(rule.subject||'')}</td><td>${esc(name)}</td><td>${esc(rule.operator||'')} ${esc(rule.raw_value||pct(rule.value))} ${esc(rule.unit||'')}</td><td>${esc(rule.effective_from||'')}</td><td>${esc(ann?ann.decision:'待审核')}</td><td>${esc((rule.evidence||[])[0]?.segment_id||'')}</td></tr>`)
     }
   }
-  return `<div class="paramhead"><div><b>今日待审 ${c.today}</b> · 待审核 ${c.pending} · 待额度 ${c.quota} · 待补原文 ${c.source} · 提取异常 ${c.error}</div>
-    <small>更新 ${esc(paramsIndex.updated||'尚未提取')} · ${esc(paramsIndex.label||'机器候选，未经核实')} · 调用 ${esc(report.calls??0)} 次 · 额度估算 ${esc(report.neurons??0)}</small></div>
-    <div class="filters"><input id="pq" placeholder="搜索参数或政策"><select id="pstatus"><option value="">全部状态</option>${['待审核','需复核','待额度','待补原文','提取异常','待补提'].map(s=>`<option>${s}</option>`).join('')}</select>
-    <select id="ptopic"><option value="">全部专题</option>${(dict.topics||[]).map(t=>`<option>${esc(t)}</option>`).join('')}</select>
+  return `<div class="paramhead"><div><b>今日待审 ${c.today}</b> · 待审核 ${c.pending} · 待分析 ${c.idle} · 待额度 ${c.quota} · 待补原文 ${c.source} · 提取异常 ${c.error}</div>
+    <small>更新 ${esc(paramsIndex.updated||'尚未提取')} · ${esc(paramsIndex.label||'机器候选，未经核实')} · 调用 ${esc(report.calls??0)} 次 · 额度估算 ${esc(report.neurons??0)} · 每日采集不再自动分析</small></div>
+    <div class="filters"><input id="pq" placeholder="搜索参数或政策" value="${esc(q)}"><select id="pstatus"><option value="">全部状态</option>${['待审核','需复核','待额度','待补原文','提取异常','待补提','未分析'].map(s=>`<option${s===status?' selected':''}>${s}</option>`).join('')}</select>
+    <select id="ptopic"><option value="">全部专题</option>${(dict.topics||[]).map(t=>`<option${t===topic?' selected':''}>${esc(t)}</option>`).join('')}</select>
+    <select id="pkey"><option value="">全部参数</option>${(dict.fields||[]).map(f=>`<option value="${esc(f.key)}"${f.key===pkey?' selected':''}>${esc(f.name)}</option>`).join('')}</select>
     <button class="saveBtn" id="exportJson">导出研究备份</button><button class="saveBtn" id="importJson">恢复研究备份</button><button class="saveBtn" id="exportCsv">导出参数表</button></div>
     <p class="hint">研究数据仅保存在当前浏览器，请定期备份。公开页上的候选均为机器结果，未经核实。正式与预览分开保存，不会自动同步到其他设备。</p>
     <div class="tablewrap"><table class="params lib"><thead><tr><th>政策</th><th>地区</th><th>对象</th><th>参数</th><th>值</th><th>有效期</th><th>状态</th><th>定位</th></tr></thead><tbody>${rowsHtml.join('')||'<tr><td colspan="8">暂无候选。缺原文的文件会显示待补原文，不会记为无政策参数。</td></tr>'}</tbody></table></div>`
@@ -179,13 +195,29 @@ function blindHtml(){
     <p><button class="saveBtn" id="addGold">加入标准答案草稿</button> <button class="saveBtn" id="noRule">确认该范围无规则</button></p>
     <ul>${((research.gold.draft||{}).rules||[]).map(r=>'<li>'+esc(r.parameter_key)+' '+esc(r.raw_value)+'</li>').join('')}</ul></section></div>`
 }
+const ANALYZE_URL='https://github.com/manyanjiang/Journal-learning/actions/workflows/params-analyze.yml'
+function renderRun(){
+  const list=(typeof rows!=='undefined'?rows:[])
+  const items=list.map(r=>{
+    const item=itemOf(r.url)
+    const checked=needsAnalysis(r)?' checked':''
+    const disabled=hasBody(r)?'':' disabled'
+    const state=item.status || (hasBody(r)?'未分析':'待补原文')
+    return `<label class="pick"><input type="checkbox" data-url="${esc(r.url)}"${checked}${disabled}> <span>${esc(r.title)}</span> <small>${esc(r.region||'')} · ${esc(state)} · ${esc(item.coverage||'未提取')}</small></label>`
+  }).join('')
+  return `<div class="paramhead"><div><b>运行分析</b></div>
+    <p class="hint">默认勾选新增、正文有改动、以及尚未完成模型提取的文件。缺原文的文件不能分析。点按钮后会复制清单并打开 GitHub Actions，请把清单贴进 files 输入框再运行。每日政策采集不会自动调用模型。</p></div>
+    <div class="filters"><button class="saveBtn" id="pickPending">勾选待分析</button><button class="saveBtn" id="pickNone">全不选</button><button class="saveBtn" id="runAnalyze">运行分析</button></div>
+    <p class="hint" id="runHint"></p>
+    <div class="picklist">${items||'<p class="empty">当前没有可列出的政策。</p>'}</div>`
+}
 function renderParams(){
   showBrowse(false)
   app().innerHTML=`<div class="hero"><div><h1>参数研究</h1><p>机器候选须经人工审核后才能用于研究</p></div></div>
-    <div class="tabs subtabs"><button data-sub="lib">参数库</button><button data-sub="review">标注审核</button><button data-sub="eval">质量评价</button><button class="saveBtn" id="lockAgain">锁定</button></div>
+    <div class="tabs subtabs"><button data-sub="lib">参数库</button><button data-sub="review">标注审核</button><button data-sub="eval">质量评价</button><button data-sub="run">运行分析</button><button class="saveBtn" id="lockAgain">锁定</button></div>
     <section id="paramBody"></section>`
   const body=document.getElementById('paramBody')
-  body.innerHTML = sub==='review'?renderReview(): sub==='eval'?renderEval(): renderLib()
+  body.innerHTML = sub==='review'?renderReview(): sub==='eval'?renderEval(): sub==='run'?renderRun(): renderLib()
   app().querySelectorAll('[data-sub]').forEach(b=>{ b.className=b.dataset.sub===sub?'active':''; b.onclick=()=>{sub=b.dataset.sub; renderParams()} })
   document.getElementById('lockAgain').onclick=()=>{sessionStorage.removeItem(UNLOCK); unlocked=false; showLock()}
   bindParamEvents()
@@ -194,9 +226,29 @@ function download(name, text, type){
   const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([text],{type})); a.download=name; a.click()
 }
 function bindParamEvents(){
-  const pq=document.getElementById('pq'); if(pq) pq.oninput=()=>renderParams()
-  const ps=document.getElementById('pstatus'); if(ps) ps.onchange=()=>renderParams()
-  const pt=document.getElementById('ptopic'); if(pt) pt.onchange=()=>renderParams()
+  const pq=document.getElementById('pq'); if(pq) pq.oninput=()=>{libFilter.q=pq.value; renderParams()}
+  const ps=document.getElementById('pstatus'); if(ps) ps.onchange=()=>{libFilter.status=ps.value; renderParams()}
+  const pt=document.getElementById('ptopic'); if(pt) pt.onchange=()=>{libFilter.topic=pt.value; renderParams()}
+  const pk=document.getElementById('pkey'); if(pk) pk.onchange=()=>{libFilter.pkey=pk.value; renderParams()}
+  const pickPending=document.getElementById('pickPending')
+  if(pickPending) pickPending.onclick=()=>{
+    document.querySelectorAll('.pick input[type=checkbox]').forEach(box=>{
+      const row=(typeof rows!=='undefined'?rows:[]).find(r=>r.url===box.dataset.url)
+      box.checked=!!(row && needsAnalysis(row))
+    })
+  }
+  const pickNone=document.getElementById('pickNone')
+  if(pickNone) pickNone.onclick=()=>{ document.querySelectorAll('.pick input[type=checkbox]').forEach(box=>{ box.checked=false }) }
+  const runAnalyze=document.getElementById('runAnalyze')
+  if(runAnalyze) runAnalyze.onclick=async()=>{
+    const urls=[...document.querySelectorAll('.pick input[type=checkbox]:checked')].map(box=>box.dataset.url)
+    const hint=document.getElementById('runHint')
+    if(!urls.length){ if(hint) hint.textContent='请先勾选要分析的文件'; return }
+    const text=urls.join('\n')
+    try{ await navigator.clipboard.writeText(text) }catch{ }
+    window.open(ANALYZE_URL, '_blank', 'noopener')
+    if(hint) hint.textContent='已复制 '+urls.length+' 个文件。请在打开的 GitHub Actions 页面点 Run workflow，把清单贴进 files 后运行。完成后刷新本页。'
+  }
   document.querySelectorAll('table.lib tbody tr[data-url]').forEach(tr=>tr.onclick=()=>{currentUrl=tr.dataset.url; currentCid=tr.dataset.cid; sub='review'; renderParams()})
   const exp=document.getElementById('exportJson'); if(exp) exp.onclick=()=>download('cepe-params-backup.json', JSON.stringify({schema:1, store:STORE, research, exported:new Date().toISOString()},null,2),'application/json')
   const imp=document.getElementById('importJson'); if(imp) imp.onclick=()=>{

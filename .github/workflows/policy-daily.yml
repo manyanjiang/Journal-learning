@@ -25,7 +25,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 24
+    timeout-minutes: 12
     env:
       TZ: Asia/Shanghai
     steps:
@@ -53,15 +53,6 @@ jobs:
           if (( cn_status || intl_status )); then
             echo "::warning::One policy collector failed; results from the other collector will still be published."
           fi
-      - name: Extract policy parameters
-        continue-on-error: true
-        timeout-minutes: 12
-        env:
-          CEPE_AI_FREE_ENABLED: ${{ vars.CEPE_AI_FREE_ENABLED }}
-          CEPE_AI_MOCK: ${{ github.event_name == 'pull_request' && '1' || '' }}
-          CF_ACCOUNT_ID: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && secrets.CF_ACCOUNT_ID || '' }}
-          CF_API_TOKEN: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && secrets.CF_API_TOKEN || '' }}
-        run: python -m jalert.params.pipeline
       - name: Render and save policy pages
         run: |
           python -m unittest discover -s tests -p test_policy.py

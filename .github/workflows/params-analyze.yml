@@ -1,0 +1,58 @@
+name: Policy parameter analysis
+
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "要分析的政策 URL 或 policy_id，每行一个"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: journal-alert
+  cancel-in-progress: false
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    env:
+      TZ: Asia/Shanghai
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Extract selected policy parameters
+        timeout-minutes: 12
+        env:
+          CEPE_AI_FREE_ENABLED: ${{ vars.CEPE_AI_FREE_ENABLED }}
+          CEPE_ANALYZE_FILES: ${{ inputs.files }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: python -m jalert.params.pipeline
+      - name: Render and save parameter pages
+        run: |
+          python -m jalert.policy_render
+          git add -- state/params docs/policy/index.html docs/preview/policy/index.html
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore(params): analyze selected policies $(date +%F)"
+            git push
+          fi
+      - name: Request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/pages/builds"
+          last_build=$(gh api "$endpoint/latest" --jq 'select(.status == "built") | .commit' || true)
+          if [[ "$last_build" != "$(git rev-parse HEAD)" ]]; then
+            gh api --method POST "$endpoint" --jq '{status, commit}'
+          fi

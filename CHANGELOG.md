@@ -2,6 +2,14 @@
 
 按发布日期倒序记录页面、阅读功能和数据来源的变化。点击每条记录中的提交编号，可以查看当次修改的文件和代码。日常新增论文见[文献日报](reports/)，完整记录见[提交历史](https://github.com/manyanjiang/Journal-learning/commits/main/)。
 
+## 2026-12-28 · 参数分析改为手动运行
+
+[打开政策追踪](https://manyanjiang.github.io/Journal-learning/policy/)
+
+- 每天北京时间 08:15 仍只采集政策并更新政策页，不再自动调用模型分析参数。
+- 「参数研究」新增「运行分析」。可勾选要分析的文件，默认勾选新增、正文有改动和尚未完成模型提取的文件。点按钮后复制清单，再到 GitHub Actions 手动运行。
+- 参数库可按参数名称筛选。网页仍展示「机器候选，未经核实」。
+
 ## 2026-12-28 · 政策参数自动提取与个人审核入口
 
 [打开政策追踪](https://manyanjiang.github.io/Journal-learning/policy/)

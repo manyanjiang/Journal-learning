@@ -1,6 +1,7 @@
-"""Daily parameter extraction after policy collection. Failures never block policy updates."""
+"""Manual parameter extraction for selected policies. Failures never block policy updates."""
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import traceback
@@ -87,7 +88,52 @@ def should_call_model() -> tuple[bool, str]:
     return True, ""
 
 
-def process_one(row: dict, *, versions: dict, queue: dict, ledger: dict, runs: list, mock_payloads: dict | None, allow_model: bool, reason: str, backfill: bool) -> dict:
+def parse_selection(text: str) -> list[str]:
+    items = []
+    for part in (text or "").replace(",", "\n").splitlines():
+        value = part.strip()
+        if value and value not in items:
+            items.append(value)
+    return items
+
+
+def selected_match(row: dict, selected: set[str]) -> bool:
+    url = (row.get("url") or "").strip()
+    return url in selected or policy_id(url) in selected
+
+
+def kept_record(row: dict, versions: dict, queue: dict) -> dict:
+    doc = document_state(row)
+    prev = versions.get(doc["policy_id"]) or {}
+    missing = classify_source(doc, row)
+    if prev.get("source_version") == doc["source_version"]:
+        return {
+            "policy_id": doc["policy_id"],
+            "url": doc["url"],
+            "title": doc["title"],
+            "source_version": doc["source_version"],
+            "missing_source": bool(missing),
+            "historical": historical_params(row),
+            "candidates": prev.get("candidates") or [],
+            "status": (queue.get(doc["policy_id"]) or {}).get("status") or prev.get("status") or "未分析",
+            "coverage": prev.get("coverage") or "none",
+        }
+    status = missing or ("需复核" if prev else "未分析")
+    return {
+        "policy_id": doc["policy_id"],
+        "url": doc["url"],
+        "title": doc["title"],
+        "source_version": doc["source_version"],
+        "missing_source": bool(missing),
+        "historical": historical_params(row),
+        "candidates": prev.get("candidates") or [],
+        "status": status,
+        "coverage": prev.get("coverage") or "none",
+        "reason": missing or "",
+    }
+
+
+def process_one(row: dict, *, versions: dict, queue: dict, ledger: dict, runs: list, mock_payloads: dict | None, allow_model: bool, reason: str, backfill: bool, force: bool = False) -> dict:
     doc = document_state(row)
     pid = doc["policy_id"]
     previous = versions.get(pid) or {}
@@ -113,7 +159,7 @@ def process_one(row: dict, *, versions: dict, queue: dict, ledger: dict, runs: l
 
     key = task_key(pid, doc["source_version"], "full", MODEL_ID, PROMPT_VERSION, DICT_VERSION)
     done = (queue.get(pid) or {}).get("task_key") == key and (queue.get(pid) or {}).get("status") in {"待审核", "已完成规则"}
-    if done and previous.get("source_version") == doc["source_version"]:
+    if not force and done and previous.get("source_version") == doc["source_version"]:
         old = previous.get("candidates") or []
         record["candidates"] = old
         record["status"] = previous.get("status") or "待审核"
@@ -264,7 +310,7 @@ def process_one(row: dict, *, versions: dict, queue: dict, ledger: dict, runs: l
     return record
 
 
-def run_pipeline(*, policies: list[dict] | None = None, mock_payloads: dict | None = None, persist: bool = True) -> dict:
+def run_pipeline(*, policies: list[dict] | None = None, mock_payloads: dict | None = None, persist: bool = True, selected: list[str] | None = None) -> dict:
     report = {
         "new": 0,
         "queued": 0,
@@ -285,6 +331,60 @@ def run_pipeline(*, policies: list[dict] | None = None, mock_payloads: dict | No
         docs = []
         fresh, backlog, historical = [], [], []
         first_run = not versions
+        if selected is not None:
+            wanted = set(selected)
+            chosen = []
+            for row in rows:
+                if selected_match(row, wanted):
+                    chosen.append(row)
+                else:
+                    docs.append(kept_record(row, versions, queue))
+            if not chosen:
+                report["errors"].append({"reason": "没有匹配到要分析的文件"})
+            start_requests = int(ledger.get("requests") or 0)
+            for row in chosen:
+                item = process_one(
+                    row,
+                    versions=versions,
+                    queue=queue,
+                    ledger=ledger,
+                    runs=runs,
+                    mock_payloads=mock_payloads,
+                    allow_model=allow_model,
+                    reason=reason,
+                    backfill=False,
+                    force=True,
+                )
+                docs.append(item)
+                if item.get("is_new"):
+                    report["new"] += 1
+                if item.get("status") in {"待额度", "待补原文", "提取异常", "待补提", "未分析"}:
+                    report["queued"] += 1
+                if item.get("reason"):
+                    report["errors"].append({"policy_id": item["policy_id"], "reason": item["reason"]})
+            report["neurons"] = ledger.get("neurons", 0)
+            report["calls"] = int(ledger.get("requests") or 0) - start_requests
+            index = public_index(docs, report["updated"])
+            index["report"] = {
+                "new": report["new"],
+                "queued": report["queued"],
+                "calls": report["calls"],
+                "neurons": round(float(report["neurons"] or 0), 3),
+                "errors": report["errors"][:20],
+                "mock": report["mock"],
+                "model_enabled": allow_model,
+                "reason": reason,
+            }
+            if persist:
+                save("versions.json", versions)
+                save("queue.json", queue)
+                save("ledger.json", ledger)
+                save("runs.json", runs[-500:])
+                save("index.json", index)
+            report["index"] = index
+            report["ledger"] = ledger
+            report["queue"] = queue
+            return report
         for row in rows:
             doc = document_state(row)
             prev = versions.get(doc["policy_id"]) or {}
@@ -386,7 +486,18 @@ def run_pipeline(*, policies: list[dict] | None = None, mock_payloads: dict | No
 
 
 def main() -> int:
-    report = run_pipeline()
+    parser = argparse.ArgumentParser(description="Analyze selected policy files")
+    parser.add_argument("--files", default="", help="政策 URL 或 policy_id，逗号或换行分隔")
+    parser.add_argument("--files-from", default="", help="包含待分析文件清单的文本路径")
+    args = parser.parse_args()
+    text = args.files or os.environ.get("CEPE_ANALYZE_FILES", "")
+    if args.files_from:
+        text = Path(args.files_from).read_text(encoding="utf-8")
+    selected = parse_selection(text) if (args.files or args.files_from or os.environ.get("CEPE_ANALYZE_FILES")) else None
+    if selected is not None and not selected:
+        print("params extract: no files selected", flush=True)
+        return 1
+    report = run_pipeline(selected=selected)
     print(
         "params extract:",
         "new", report.get("new"),
