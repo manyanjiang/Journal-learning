@@ -1,5 +1,87 @@
 [
   {
+    "title": "Improving tropical cyclone representation in training data for global machine-learning weather prediction",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.41805v1 Announce Type: new Abstract: Global machine learning weather prediction (MLWP) models predict tropical cyclone (TC) tracks with high skill. However, they often oversmooth inner core vortex structures and underestimate extreme TC intensities. This limitation may stem from systematic vortex damping in training reanalyses and the diluted weight of rare extremes during global optimization. Here we improve TC representation in the fifth generation ECMWF atmospheric reanalysis (ERA5) via observation constrained vortex reconstruction on a global 0.25 grid. We also strengthen model learning on extreme TC samples to build HITS-G, a global MLWP model based on a graph neural network (GNN) and Transformer architecture. Evaluations across 2024 and 2025 western North Pacific TCs show that HITS-G outperforms the ECMWF Integrated Forecasting System (ECMWF-IFS) in track skill and match",
+    "url": "https://arxiv.org/abs/2612.41805",
+    "pubdate": "2026-12-29",
+    "authors": [
+      "Zeyi Niu, Wei Huang, Zhuo Wang, Bo Qin, Yongqiang Sun, Zhaoyang Huo, Haofei Sun, Xinhai Han, Renlong Hang, Mu Mu"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-30",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "Physics-Guided Machine Learning for Grid-Scale Prediction of Indian Summer Monsoon Rainfall",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.44662v1 Announce Type: new Abstract: Seasonal forecasts of Indian summer monsoon rainfall (ISMR) are usually issued for spatial averages, which can hide regional variability that matters for agriculture and water management. We test how well machine-learning models predict June-September (JJAS) rainfall at each of 4,964 0.25 degree cells of India Meteorological Department (IMD) gridded data from information available on 15 May: pre-monsoon ERA5 fields, 22 climate indices and MERRA-2 surface aerosol. Various model configurations, from linear regression to vision transformers, are evaluated by leave-one-year-out cross-validation over 1980-2025 with every preprocessing step fitted inside the training fold, and 2026 is forecast retrospectively as an independent test year. A small vision transformer has an all-India anomaly correlation of 0.57 and a mean-squared-error skill score (",
+    "url": "https://arxiv.org/abs/2612.44662",
+    "pubdate": "2026-12-29",
+    "authors": [
+      "Naimish Mani B, James A. Baskaradas, Akhilesh Raja"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-30",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "Results of NEST’s Mass Education Programme Summarised: 1193 Graduates, Practical and Theoretical Training, AI Literacy and New Skills",
+    "journal": "United Nations Development Programme",
+    "jabbr": "United Nations Development Programme",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMXBiZnc0LWhORzNEaHpXX0lQcklLdzR4NkJ5V1dwVktQOFN1RzZES1NKV2pjRVpsSTY1X005LTFrSHplWWJtODR1T0djUElBbHRxeFhzeXhtajFSRGJ5d21HWV8zYU1vRXA1SXF2NzAyaGQzZXlmelNJd1VRcEJJUUh0SE5rTUlnZGlndlczaUhJSzVQcGV6ZG05WUNEWWR3Rk40ZUlTOXEtM2F3T0Z2S1BlUlNHVEkwTkhGV1NwYjhfbUg0V2ttdVItdHhBSWhVZ2UzRE9jeEhLQmkwMnduRWFNN1Y3NTA5QnF2Snd6VU5nUQ?oc=5",
+    "pubdate": "2026-12-29",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-30",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
+    "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+    "journal": "量子位",
+    "jabbr": "量子位",
+    "abstract": "",
+    "url": "https://www.qbitai.com/2026/12/519961.html",
+    "pubdate": "2026-12-28",
+    "authors": [
+      "量子位的朋友们"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-30",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
     "title": "《迈向“更好人工智能”的未来——前沿人工智能国际治理十大问题》报告发布会（2026年12月29日 星期二",
     "journal": "清华大学公共管理学院",
     "jabbr": "清华大学公共管理学院",
