@@ -1,5 +1,102 @@
 [
   {
+    "title": "Rescene-ESM: an Earth system model built around a frozen AI weather model",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2611.11066v3 Announce Type: replace Abstract: Earth system models underpin climate projections, but their cost limits how many scenarios, ensemble members and impact pathways can be explored. Machine-learning weather models forecast as skillfully as physics-based models at a fraction of the cost, yet coupled to an ocean they have produced weak El Nino variability or have learned it from climate-model output, and none carries the climate through rivers to the people exposed to it. Here we present Rescene-ESM, an Earth system model whose coupler, YAHO, yokes a frozen 20.8-million-parameter AI weather model to physically formulated ocean, sea-ice, land, river, carbon and energy components constrained by observations. Adding the couplings one at a time shows what each contributes: over a climatological ocean the AI atmosphere varies from year to year by a third of the observed amount o",
+    "url": "https://arxiv.org/abs/2611.11066",
+    "pubdate": "2026-12-30",
+    "authors": [
+      "Minjong Cheon, Kaoru Kakinuma"
+    ],
+    "doi": "",
+    "reportDate": "2026-12-31",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "“一带一路”能源合作伙伴关系合作网络“人工智能+能源”工作组启动会在清华大学举行",
+    "journal": "清华大学电机系",
+    "jabbr": "清华大学电机系",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Yb0NOOU0yN09DaFY5UWN3cEZRdWpqWVI0Yy1IV3ZNMWxCOUowbE5jUm5zbGx5cGxsZndNU3FTTm1DZkRVOHdsdTh6bS1NamZtdmhNc2M2b2I2QVFpbkRJ?oc=5",
+    "pubdate": "2026-12-30",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-31",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "美众议院能源和商业委员会定于 2027 年 2 月 9 日举行听证会，五大 AI 公司 CEO 将出席作证",
+    "journal": "智源社区",
+    "jabbr": "智源社区",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zeVpZeVdRdEhoM3djV3ZtQ1NJOTdBSzE5QVliUUtlRlVSSFg4WHhXMGFFQ1JXWEE0aXRwcnlMcWJLRFZJWFRUcA?oc=5",
+    "pubdate": "2026-12-29",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-31",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "全国首个脑机接口学科教育大模型“脑语者”正式上线国家教育智慧平台",
+    "journal": "天津大学新闻网",
+    "jabbr": "天津大学新闻网",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Za1BQcTVseFJfZlc3R0VQVEU2LUxTZVd0SGpVSzloWlZwZ19fRmY4bzNMY3Z2TGlKVTNKN0NRTlBWUVRYcmNpMXJGOWRqb1pod21BWVpqZw?oc=5",
+    "pubdate": "2026-12-30",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-31",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
+    "title": "【中国新闻网】 中国国家算力互联互通科研行业节点工程建设启动",
+    "journal": "中国科学院",
+    "jabbr": "中国科学院",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xa3h5dHppUXo5a0FId2hmNElkaERNQmVyZU5QNk9OYnlsVGFsSDYzdjRwOHVxc29pN25sTUVpWU5uZGdOMzduUXhOZ0FwTjZmOEVkLVZWZU40SzRyM1dvT1ZR?oc=5",
+    "pubdate": "2026-12-28",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2026-12-31",
+    "topic": "科学发现",
+    "topics": [
+      "科学发现"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 1,
+    "tkey": "other"
+  },
+  {
     "title": "Improving tropical cyclone representation in training data for global machine-learning weather prediction",
     "journal": "arXiv 预印本",
     "jabbr": "arXiv 预印本",
