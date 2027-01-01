@@ -1,5 +1,142 @@
 [
   {
+    "title": "An AI Emulator of State-of-the-Art Climate Models with Increased Agilities",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.48496v1 Announce Type: new Abstract: Climate projections from Earth system models remain computationally expensive, limiting exploration of emission scenarios and mechanistic understanding. Here we develop an AI-based climate emulator that replicates core capabilities of Coupled Model Intercomparison Project 6 (CMIP6) models through a predict-constrain framework. A supervised predictor advances the coupled climate state forward in time, while a diffusion-based constrainer trained on climatological priors refines outputs toward climatically coherent configurations conditioned on greenhouse gas forcings and the formulation of each CMIP6 model. Trained on 10 CMIP6 models, the emulator maintains stable multi-century integrations, reproduces model-specific climatologies and inter-model structural differences, and exhibits reasonable climate sensitivity. It projects twenty-first-cen",
+    "url": "https://arxiv.org/abs/2612.48496",
+    "pubdate": "2026-12-31",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2027-01-01",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.49145v2 Announce Type: new Abstract: A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state of the atmosphere four times through the same few blocks: two Transformer blocks that connect all places on the globe, and two convolutional blocks that refine the fine detail. It predicts 69 variables on a global 1.4{\\deg} grid with only 9.9 million parameters. In controlled experiments, training the loop with a fixed number of passes gives 3 to 5% lower errors than drawing the number at random. At equal size, the looped model is about 2% more ac",
+    "url": "https://arxiv.org/abs/2612.49145",
+    "pubdate": "2026-12-31",
+    "authors": [
+      "Zhanxiang Hua, Chengqian Ma"
+    ],
+    "doi": "",
+    "reportDate": "2027-01-01",
+    "topic": "能源与气候",
+    "topics": [
+      "能源与气候"
+    ],
+    "tier": "must_read",
+    "tierLabel": "重点关注",
+    "score": 4,
+    "tkey": "other"
+  },
+  {
+    "title": "Security and Integrity: The Boundary Dynamics of Research Governance",
+    "journal": "arXiv 预印本",
+    "jabbr": "arXiv 预印本",
+    "abstract": "arXiv:2612.48104v1 Announce Type: new Abstract: Research security and research integrity are often discussed together, sometimes as near-synonyms or points on a single scale. Yet conflating them obscures the real issue. Academia judges integrity by universal norms it sets and upholds across borders. Security judgements vary with the community those borders define. These binary assessments on orthogonal axes define four quadrants. One quadrant captures many cases policymakers cite: disclosure failures coincide with security concerns. Another poses a harder, easily overlooked challenge: integrity is upheld, yet security concerns arise. Individually legitimate choices can add up to 'silent erosion'. As researchers gravitate towards more attractive environments, one community gains an advantage over another with different security interests. Where the latter struggles to develop and retain t",
+    "url": "https://arxiv.org/abs/2612.48104",
+    "pubdate": "2026-12-31",
+    "authors": [
+      "Keisuke Okamura"
+    ],
+    "doi": "",
+    "reportDate": "2027-01-01",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
+    "title": "“人工智能时代的新职业与就业新机遇”专题研讨会在京举行",
+    "journal": "智源社区",
+    "jabbr": "智源社区",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EXzJrUENQZWZscFB4ZThRVmM5SVBzLU9yWlhkb3hVYzFZLUwzaTc2MzBySlN0UU5GVkxFbkswaG9tSFc5aEVDeg?oc=5",
+    "pubdate": "2026-12-31",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2027-01-01",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
+    "title": "教学工作-计算机（大数据）学院在2026全国高校人工智能赋能教育大会斩获多项大奖",
+    "journal": "安徽信息工程学院",
+    "jabbr": "安徽信息工程学院",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzX1NvV2g5TjBmdXp3OXdkNHhiaG1jSEpOOTY4bTY4MWY4TVRTT3MwYUpuWkxURkZnTEVhTkNOa0gtMkN3Uk5CT0FQaw?oc=5",
+    "pubdate": "2026-12-31",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2027-01-01",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
+    "title": "人工智能已成教育变革重要引擎",
+    "journal": "神州学人",
+    "jabbr": "神州学人",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qb29iaW9WS0VTMVVXMHphd3V6Y21ZcDg1VmdULWtHWFVaMF9lSXlCZXlSd185TWIxR3puckt1T3JMUFFaeXRQbUJTa2FlOGZUWGs2S3Zta2dMX1hFSURTY0R4aGpHQWNQZkE5eDN3SmpCaXl6?oc=5",
+    "pubdate": "2026-12-31",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2027-01-01",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
+    "title": "全球AI创新治理｜大西洋理事会：美欧人工智能安全合作如何从对话走向行动",
+    "journal": "复旦发展研究院",
+    "jabbr": "复旦发展研究院",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Jb2pRUzhaU2U0MUdNdll4dWswcE0walV4dlEtQnhOUEdUY0dTeGNPRUZCdElxQ1hFQWp0TDV4Y3NWRC1qREZPcGEzd2FHR1dxc0hvR2Z2X2dRcHI0UXYybzd2aWQ?oc=5",
+    "pubdate": "2026-12-31",
+    "authors": [],
+    "doi": "",
+    "reportDate": "2027-01-01",
+    "topic": "政策与社会",
+    "topics": [
+      "政策与社会"
+    ],
+    "tier": "worth_reading",
+    "tierLabel": "值得了解",
+    "score": 2,
+    "tkey": "other"
+  },
+  {
     "title": "Rescene-ESM: an Earth system model built around a frozen AI weather model",
     "journal": "arXiv 预印本",
     "jabbr": "arXiv 预印本",
